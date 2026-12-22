@@ -6,8 +6,11 @@
 """
 import html as html_mod
 import os
+import random
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
@@ -117,16 +120,31 @@ def process_content(name, text):
 def download(item):
     name, filename, url = item
     last_err = None
-    for _ in range(3):  # 首试 + 重试 2 次
+    rate_limit_waits = [5, 15, 30]  # HTTP 429 退避：共最多 4 次尝试
+    other_retries = 2  # 其他错误重试 2 次
+    while True:
+        time.sleep(random.uniform(0.2, 0.5))  # 请求间隔随机延迟，防限流
         try:
             text = fetch(url, timeout=20)
             result = process_content(name, text)
             if result is None:
                 return filename, None, "内容无 payload 或规则数为 0"
             return filename, result[0], None
+        except urllib.error.HTTPError as e:
+            last_err = str(e)
+            if e.code == 429 and rate_limit_waits:
+                time.sleep(rate_limit_waits.pop(0))
+                continue
+            if e.code != 429 and other_retries > 0:
+                other_retries -= 1
+                continue
+            return filename, None, last_err
         except Exception as e:  # noqa: BLE001
             last_err = str(e)
-    return filename, None, last_err
+            if other_retries > 0:
+                other_retries -= 1
+                continue
+            return filename, None, last_err
 
 
 def part_of(filename):
@@ -143,7 +161,7 @@ def main():
 
     results = {}
     failures = []
-    with ThreadPoolExecutor(max_workers=16) as pool:
+    with ThreadPoolExecutor(max_workers=3) as pool:
         futures = {pool.submit(download, item): item for item in items}
         for fut in as_completed(futures):
             filename, content, err = fut.result()
