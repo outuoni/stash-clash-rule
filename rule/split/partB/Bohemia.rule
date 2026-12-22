@@ -1,0 +1,13 @@
+# Bohemia游戏
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 9
+payload:
+  - DOMAIN-SUFFIX,arma3.com
+  - DOMAIN-SUFFIX,armaplatform.com
+  - DOMAIN-SUFFIX,bistudio.com
+  - DOMAIN-SUFFIX,bohemia.net
+  - DOMAIN-SUFFIX,dayz.com
+  - DOMAIN-SUFFIX,makearmanotwar.com
+  - DOMAIN-SUFFIX,silicagame.com
+  - DOMAIN-SUFFIX,vigorgame.com
+  - DOMAIN-SUFFIX,ylands.com

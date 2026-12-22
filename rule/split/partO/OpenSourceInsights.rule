@@ -1,0 +1,8 @@
+# 开源分析
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN-SUFFIX,deps.dev
+  - DOMAIN-SUFFIX,deps.info
+  - DOMAIN-SUFFIX,opensourceinsight.dev
+  - DOMAIN-SUFFIX,opensourceinsights.dev

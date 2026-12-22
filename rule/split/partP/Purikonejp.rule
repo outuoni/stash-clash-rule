@@ -1,0 +1,9 @@
+# 公主连结
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 5
+payload:
+  - DOMAIN,prd-priconne-redive.akamaized.net
+  - DOMAIN-SUFFIX,api-priconne-redive.cygames.jp
+  - DOMAIN-SUFFIX,omotenashi.cygames.jp
+  - DOMAIN-SUFFIX,prd-priconne-redive.akamaized.net
+  - DOMAIN-SUFFIX,priconne-redive.jp

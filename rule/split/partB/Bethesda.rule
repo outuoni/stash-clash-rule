@@ -1,0 +1,10 @@
+# Bethesda游戏
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 6
+payload:
+  - DOMAIN-SUFFIX,beth.games
+  - DOMAIN-SUFFIX,bethesda.net
+  - DOMAIN-SUFFIX,bethesdagamestudios.com
+  - DOMAIN-SUFFIX,bethsoft.com
+  - DOMAIN-SUFFIX,doom.com
+  - DOMAIN-SUFFIX,elderscrolls.com

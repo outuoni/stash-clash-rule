@@ -1,0 +1,8 @@
+# 香港科技大学
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN-SUFFIX,hkust.edu.hk
+  - DOMAIN-SUFFIX,hkust.hk
+  - DOMAIN-SUFFIX,xn--pssu7ci2j23mp9ny48b.hk
+  - DOMAIN-SUFFIX,xn--pssu7ci2j23mp9ny48b.xn--j6w193g

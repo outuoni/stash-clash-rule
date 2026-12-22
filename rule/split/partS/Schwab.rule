@@ -1,0 +1,13 @@
+# 嘉信理财
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 9
+payload:
+  - DOMAIN-SUFFIX,aboutschwab.com
+  - DOMAIN-SUFFIX,schwab.co.uk
+  - DOMAIN-SUFFIX,schwab.com
+  - DOMAIN-SUFFIX,schwab.com.hk
+  - DOMAIN-SUFFIX,schwab.com.sg
+  - DOMAIN-SUFFIX,schwabassetmanagement.com
+  - DOMAIN-SUFFIX,schwabcdn.com
+  - DOMAIN-SUFFIX,schwabplan.com
+  - DOMAIN-SUFFIX,thinkorswim.com

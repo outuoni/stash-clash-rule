@@ -1,0 +1,6 @@
+# 科创
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 2
+payload:
+  - DOMAIN-SUFFIX,kechuang.org
+  - DOMAIN-SUFFIX,kexinshe.com

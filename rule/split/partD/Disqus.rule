@@ -1,0 +1,8 @@
+# Disqus
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN-SUFFIX,disq.us
+  - DOMAIN-SUFFIX,disqus.com
+  - DOMAIN-SUFFIX,disquscdn.com
+  - DOMAIN-SUFFIX,disqusservice.com

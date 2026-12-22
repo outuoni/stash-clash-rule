@@ -1,0 +1,14 @@
+# AcFun弹幕视频网
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 10
+payload:
+  - DOMAIN,apilog-web.acfun.cn
+  - DOMAIN-SUFFIX,ac.fun
+  - DOMAIN-SUFFIX,acfun.cn
+  - DOMAIN-SUFFIX,acfun.com
+  - DOMAIN-SUFFIX,acfun.net
+  - DOMAIN-SUFFIX,acfun.tv
+  - DOMAIN-SUFFIX,acfunchina.cn
+  - DOMAIN-SUFFIX,acfunchina.com
+  - DOMAIN-SUFFIX,acfunchina.net
+  - DOMAIN-SUFFIX,aixifan.com

@@ -1,0 +1,9 @@
+# YY 直播
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 5
+payload:
+  - DOMAIN-SUFFIX,duowan.com
+  - DOMAIN-SUFFIX,dwstatic.com
+  - DOMAIN-SUFFIX,yy.com
+  - DOMAIN-SUFFIX,yyeshop.cn
+  - DOMAIN-SUFFIX,yystatic.com

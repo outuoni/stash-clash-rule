@@ -1,0 +1,8 @@
+# 渣打银行
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN,standchartbank.sc.omtrdc.net
+  - DOMAIN,standchartbank.tt.omtrdc.net
+  - DOMAIN-SUFFIX,sc.com
+  - DOMAIN-SUFFIX,standardchartered.com

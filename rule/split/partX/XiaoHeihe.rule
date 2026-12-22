@@ -1,0 +1,12 @@
+# 小黑盒
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 8
+payload:
+  - DOMAIN-SUFFIX,1xhh.cn
+  - DOMAIN-SUFFIX,accxiaoheihe.com
+  - DOMAIN-SUFFIX,chat.top
+  - DOMAIN-SUFFIX,debugmode.cn
+  - DOMAIN-SUFFIX,max-c.com
+  - DOMAIN-SUFFIX,maxadmin.cn
+  - DOMAIN-SUFFIX,maxjia.com
+  - DOMAIN-SUFFIX,xiaoheihe.cn

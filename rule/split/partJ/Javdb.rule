@@ -1,0 +1,8 @@
+# Javdb
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN-SUFFIX,jav.app
+  - DOMAIN-SUFFIX,javdb.com
+  - DOMAIN-SUFFIX,jdbimgs.com
+  - DOMAIN-SUFFIX,jdbstatic.com

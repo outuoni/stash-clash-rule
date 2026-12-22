@@ -1,0 +1,13 @@
+# iCloud Private Relay
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 9
+payload:
+  - DOMAIN,canary.mask.apple-dns.net
+  - DOMAIN,mask-api.icloud.com
+  - DOMAIN,mask-canary.icloud.com
+  - DOMAIN,mask-h2.icloud.com
+  - DOMAIN,mask.apple-dns.net
+  - DOMAIN,mask.icloud.com
+  - DOMAIN-SUFFIX,mask-api.icloud.com
+  - DOMAIN-SUFFIX,mask-h2.icloud.com
+  - DOMAIN-SUFFIX,mask.icloud.com

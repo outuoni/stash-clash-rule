@@ -1,0 +1,22 @@
+# IBM
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 18
+payload:
+  - DOMAIN-SUFFIX,appdomain.cloud
+  - DOMAIN-SUFFIX,bluemix.com
+  - DOMAIN-SUFFIX,bluemix.net
+  - DOMAIN-SUFFIX,consul.io
+  - DOMAIN-SUFFIX,hashicorp.com
+  - DOMAIN-SUFFIX,ibm.com
+  - DOMAIN-SUFFIX,ibm.eu
+  - DOMAIN-SUFFIX,ibm.net
+  - DOMAIN-SUFFIX,ibm.us
+  - DOMAIN-SUFFIX,nic.ibm
+  - DOMAIN-SUFFIX,nomadproject.io
+  - DOMAIN-SUFFIX,packer.io
+  - DOMAIN-SUFFIX,s-bluemix.net
+  - DOMAIN-SUFFIX,s81c.com
+  - DOMAIN-SUFFIX,terraform.io
+  - DOMAIN-SUFFIX,vagrantcloud.com
+  - DOMAIN-SUFFIX,vagrantup.com
+  - DOMAIN-SUFFIX,vaultproject.io

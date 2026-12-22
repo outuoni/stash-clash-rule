@@ -1,0 +1,7 @@
+# 德邦快递
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 3
+payload:
+  - DOMAIN-SUFFIX,deppon.com
+  - DOMAIN-SUFFIX,deppon.com.cn
+  - DOMAIN-SUFFIX,dpma.cc

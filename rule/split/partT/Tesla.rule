@@ -1,0 +1,17 @@
+# 特斯拉
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 13
+payload:
+  - DOMAIN-SUFFIX,solarcity.com
+  - DOMAIN-SUFFIX,tesla-cdn.thron.cn
+  - DOMAIN-SUFFIX,tesla-cdn.thron.com
+  - DOMAIN-SUFFIX,tesla.cn
+  - DOMAIN-SUFFIX,tesla.com
+  - DOMAIN-SUFFIX,tesla.com.cn
+  - DOMAIN-SUFFIX,tesla.services
+  - DOMAIN-SUFFIX,teslaenergy.services
+  - DOMAIN-SUFFIX,teslamotors.cn
+  - DOMAIN-SUFFIX,teslamotors.com
+  - DOMAIN-SUFFIX,teslamotors.com.cn
+  - DOMAIN-SUFFIX,teslazta.net
+  - DOMAIN-SUFFIX,ts.la

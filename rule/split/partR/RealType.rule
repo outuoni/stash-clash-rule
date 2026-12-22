@@ -1,0 +1,6 @@
+# RealType字体
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 2
+payload:
+  - DOMAIN-SUFFIX,realtype.co.jp
+  - DOMAIN-SUFFIX,realtype.jp

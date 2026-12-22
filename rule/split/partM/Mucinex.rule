@@ -1,0 +1,12 @@
+# Mucinex感冒药
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 8
+payload:
+  - DOMAIN-SUFFIX,mucinex.ca
+  - DOMAIN-SUFFIX,mucinex.cn
+  - DOMAIN-SUFFIX,mucinex.co.nz
+  - DOMAIN-SUFFIX,mucinex.com
+  - DOMAIN-SUFFIX,mucinex.com.cn
+  - DOMAIN-SUFFIX,mucinex.net
+  - DOMAIN-SUFFIX,mucinex.tv
+  - DOMAIN-SUFFIX,mucinexprofessional.com

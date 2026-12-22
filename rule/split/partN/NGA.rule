@@ -1,0 +1,8 @@
+# NGA
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN-SUFFIX,178.com
+  - DOMAIN-SUFFIX,nga.cn
+  - DOMAIN-SUFFIX,ngabbs.com
+  - DOMAIN-SUFFIX,ngacn.cc

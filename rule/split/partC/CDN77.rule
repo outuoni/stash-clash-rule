@@ -1,0 +1,6 @@
+# CDN77
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 2
+payload:
+  - DOMAIN-SUFFIX,cdn77.com
+  - DOMAIN-SUFFIX,cdn77.org

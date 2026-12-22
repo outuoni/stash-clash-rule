@@ -1,0 +1,8 @@
+# 开源中国
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN-SUFFIX,gitee.com
+  - DOMAIN-SUFFIX,gitee.io
+  - DOMAIN-SUFFIX,giteeusercontent.com
+  - DOMAIN-SUFFIX,oschina.net

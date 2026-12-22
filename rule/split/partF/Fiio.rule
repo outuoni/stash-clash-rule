@@ -1,0 +1,8 @@
+# 飞傲
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN-SUFFIX,fiio.cn
+  - DOMAIN-SUFFIX,fiio.com
+  - DOMAIN-SUFFIX,fiio.com.cn
+  - DOMAIN-SUFFIX,fiio.net

@@ -1,0 +1,12 @@
+# 点测网科
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 8
+payload:
+  - DOMAIN-SUFFIX,pgyer.cc
+  - DOMAIN-SUFFIX,pgyer.com
+  - DOMAIN-SUFFIX,pgyer.im
+  - DOMAIN-SUFFIX,qcers.com
+  - DOMAIN-SUFFIX,qcers.net
+  - DOMAIN-SUFFIX,testin.im
+  - DOMAIN-SUFFIX,tracup.com
+  - DOMAIN-SUFFIX,xcxwo.com

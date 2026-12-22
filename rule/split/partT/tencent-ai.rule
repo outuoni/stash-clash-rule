@@ -1,0 +1,11 @@
+# 腾讯 AI
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 7
+payload:
+  - DOMAIN,api.hunyuan.cloud.tencent.com
+  - DOMAIN,hunyuan.tencentcloudapi.com
+  - DOMAIN,tokenhub-intl.tencentmaas.com
+  - DOMAIN,tokenhub.tencentmaas.com
+  - DOMAIN-SUFFIX,hunyuan.tencent.com
+  - DOMAIN-SUFFIX,yuanbao.tencent.com
+  - DOMAIN-SUFFIX,yuanqi.tencent.com

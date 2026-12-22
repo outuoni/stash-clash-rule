@@ -1,0 +1,8 @@
+# 经济学人
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN-SUFFIX,economist.com
+  - DOMAIN-SUFFIX,economistgroup.com
+  - DOMAIN-SUFFIX,economistgroupcareers.com
+  - DOMAIN-SUFFIX,eiu.com

@@ -1,0 +1,12 @@
+# Battle
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 8
+payload:
+  - DOMAIN,blizzard.nefficient.co.kr
+  - DOMAIN,blzddist1-a.akamaihd.net
+  - DOMAIN,blzddistkr1-a.akamaihd.net
+  - DOMAIN,bnetproduct-a.akamaihd.net
+  - DOMAIN,cdn.blz-contentstack.com
+  - DOMAIN-SUFFIX,battle.net
+  - DOMAIN-SUFFIX,battlenet.com.cn
+  - DOMAIN-SUFFIX,blizzard.com

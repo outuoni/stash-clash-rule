@@ -1,0 +1,11 @@
+# Grok AI
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 7
+payload:
+  - DOMAIN-SUFFIX,grok.com
+  - DOMAIN-SUFFIX,grok.x.com
+  - DOMAIN-SUFFIX,grokbot.com
+  - DOMAIN-SUFFIX,grokipedia.com
+  - DOMAIN-SUFFIX,grokusercontent.com
+  - DOMAIN-SUFFIX,spacexsi.com
+  - DOMAIN-SUFFIX,x.ai

@@ -1,0 +1,10 @@
+# Comodo
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 6
+payload:
+  - DOMAIN-SUFFIX,comodo.com
+  - DOMAIN-SUFFIX,comodo.net
+  - DOMAIN-SUFFIX,comodoca.com
+  - DOMAIN-SUFFIX,comodoca2.com
+  - DOMAIN-SUFFIX,comodoca3.com
+  - DOMAIN-SUFFIX,comodoca4.com

@@ -1,0 +1,7 @@
+# iTalkBB
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 3
+payload:
+  - DOMAIN-SUFFIX,api.tv.colnv.com
+  - DOMAIN-SUFFIX,italkbb.com
+  - DOMAIN-SUFFIX,italkbbtv.com

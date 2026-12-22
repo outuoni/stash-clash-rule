@@ -1,0 +1,8 @@
+# Rust 语言生态
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN-SUFFIX,crates.io
+  - DOMAIN-SUFFIX,docs.rs
+  - DOMAIN-SUFFIX,rust-lang.org
+  - DOMAIN-SUFFIX,rustup.rs

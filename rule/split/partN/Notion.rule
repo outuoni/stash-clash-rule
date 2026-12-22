@@ -1,0 +1,11 @@
+# Notion
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 7
+payload:
+  - DOMAIN-SUFFIX,notion-static.com
+  - DOMAIN-SUFFIX,notion-status.com
+  - DOMAIN-SUFFIX,notion.com
+  - DOMAIN-SUFFIX,notion.new
+  - DOMAIN-SUFFIX,notion.site
+  - DOMAIN-SUFFIX,notion.so
+  - DOMAIN-SUFFIX,notionusercontent.com

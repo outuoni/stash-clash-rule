@@ -1,0 +1,8 @@
+# OneKey钱包
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN,onekey.zendesk.com
+  - DOMAIN-SUFFIX,onekey-asset.com
+  - DOMAIN-SUFFIX,onekey.so
+  - DOMAIN-SUFFIX,onekeycn.com

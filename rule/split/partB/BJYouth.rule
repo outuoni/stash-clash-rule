@@ -1,0 +1,8 @@
+# 北京青年报
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN-SUFFIX,bjyouth.gov.cn
+  - DOMAIN-SUFFIX,bjyouth.net
+  - DOMAIN-SUFFIX,sqqnh.cn
+  - DOMAIN-SUFFIX,sqqnh.org

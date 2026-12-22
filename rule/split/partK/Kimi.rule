@@ -1,0 +1,8 @@
+# Kimi
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN-SUFFIX,kimi.ai
+  - DOMAIN-SUFFIX,kimi.com
+  - DOMAIN-SUFFIX,moonshot.ai
+  - DOMAIN-SUFFIX,moonshot.cn

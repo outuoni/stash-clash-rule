@@ -1,0 +1,7 @@
+# Hanime1
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 3
+payload:
+  - DOMAIN-SUFFIX,hanime.tv
+  - DOMAIN-SUFFIX,hanime1.me
+  - DOMAIN-SUFFIX,hembed.com

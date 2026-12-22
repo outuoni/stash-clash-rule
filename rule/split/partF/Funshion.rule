@@ -1,0 +1,14 @@
+# 风行网
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 10
+payload:
+  - DOMAIN-SUFFIX,9iwanwan.com
+  - DOMAIN-SUFFIX,9ixiuxiu.com
+  - DOMAIN-SUFFIX,fspcdn.com
+  - DOMAIN-SUFFIX,fun.tv
+  - DOMAIN-SUFFIX,funshion.com
+  - DOMAIN-SUFFIX,funshion.net
+  - DOMAIN-SUFFIX,funshion.tv
+  - DOMAIN-SUFFIX,ibidian.com
+  - DOMAIN-SUFFIX,jvcsmart.cn
+  - DOMAIN-SUFFIX,jvcsmart.com.cn

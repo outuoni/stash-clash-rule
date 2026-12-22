@@ -1,0 +1,7 @@
+# 瑞幸咖啡
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 3
+payload:
+  - DOMAIN-SUFFIX,lkcoffee.com
+  - DOMAIN-SUFFIX,luckincoffeecdn.com
+  - DOMAIN-SUFFIX,yyds.co

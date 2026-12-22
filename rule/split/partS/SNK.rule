@@ -1,0 +1,8 @@
+# SNK游戏
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN-SUFFIX,snk-corp.co.jp
+  - DOMAIN-SUFFIX,snk-corp.info
+  - DOMAIN-SUFFIX,snkesports.com
+  - DOMAIN-SUFFIX,snkplaymore.info

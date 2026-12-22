@@ -1,0 +1,8 @@
+# TeX排版
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN-SUFFIX,ctan.org
+  - DOMAIN-SUFFIX,latex-project.org
+  - DOMAIN-SUFFIX,miktex.org
+  - DOMAIN-SUFFIX,tug.org

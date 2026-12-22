@@ -1,0 +1,8 @@
+# Read the Docs 文档服务
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN-SUFFIX,readthedocs-hosted.com
+  - DOMAIN-SUFFIX,readthedocs.com
+  - DOMAIN-SUFFIX,readthedocs.io
+  - DOMAIN-SUFFIX,readthedocs.org

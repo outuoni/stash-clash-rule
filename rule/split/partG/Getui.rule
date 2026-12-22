@@ -1,0 +1,11 @@
+# 个推
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 7
+payload:
+  - DOMAIN-SUFFIX,gepush.com
+  - DOMAIN-SUFFIX,getui.cn
+  - DOMAIN-SUFFIX,getui.com
+  - DOMAIN-SUFFIX,getui.net
+  - DOMAIN-SUFFIX,igehuo.com
+  - DOMAIN-SUFFIX,igetui.com
+  - DOMAIN-SUFFIX,igexin.com

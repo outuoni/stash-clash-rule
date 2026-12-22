@@ -1,0 +1,13 @@
+# Yostar游戏
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 9
+payload:
+  - DOMAIN-SUFFIX,stargazer-games.com
+  - DOMAIN-SUFFIX,stellasora.global
+  - DOMAIN-SUFFIX,stellasora.jp
+  - DOMAIN-SUFFIX,yo-star.com
+  - DOMAIN-SUFFIX,yostar-pictures.co.jp
+  - DOMAIN-SUFFIX,yostar.cn
+  - DOMAIN-SUFFIX,yostar.co.jp
+  - DOMAIN-SUFFIX,yostar.net
+  - DOMAIN-SUFFIX,yostarplat.com

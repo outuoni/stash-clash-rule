@@ -1,0 +1,10 @@
+# 2K Games游戏
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 6
+payload:
+  - DOMAIN-SUFFIX,2k.com
+  - DOMAIN-SUFFIX,2kcoretech.online
+  - DOMAIN-SUFFIX,2kct.onl
+  - DOMAIN-SUFFIX,2kgames.com
+  - DOMAIN-SUFFIX,2ksports.com
+  - DOMAIN-SUFFIX,2kweb.online

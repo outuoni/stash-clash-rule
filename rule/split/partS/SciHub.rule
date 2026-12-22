@@ -1,0 +1,10 @@
+# Sci-Hub学术
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 6
+payload:
+  - DOMAIN-SUFFIX,sci-hub.ee
+  - DOMAIN-SUFFIX,sci-hub.it.nf
+  - DOMAIN-SUFFIX,sci-hub.mksa.top
+  - DOMAIN-SUFFIX,sci-hub.se
+  - DOMAIN-SUFFIX,sci-hub.st
+  - DOMAIN-SUFFIX,sci.hubg.org

@@ -1,0 +1,7 @@
+# 香港教育大学
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 3
+payload:
+  - DOMAIN-SUFFIX,eduhk.edu.hk
+  - DOMAIN-SUFFIX,eduhk.hk
+  - DOMAIN-SUFFIX,xn--pssu7cz8nr8ibkx1e8a.xn--j6w193g

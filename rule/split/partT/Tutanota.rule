@@ -1,0 +1,10 @@
+# Tuta 加密邮件
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 6
+payload:
+  - DOMAIN-SUFFIX,keemail.me
+  - DOMAIN-SUFFIX,tuta.com
+  - DOMAIN-SUFFIX,tuta.io
+  - DOMAIN-SUFFIX,tutamail.com
+  - DOMAIN-SUFFIX,tutanota.com
+  - DOMAIN-SUFFIX,tutanota.de

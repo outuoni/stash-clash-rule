@@ -1,0 +1,15 @@
+# 搜房
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 11
+payload:
+  - DOMAIN-SUFFIX,fang.com
+  - DOMAIN-SUFFIX,hkproperty.com
+  - DOMAIN-SUFFIX,houselight.cn
+  - DOMAIN-SUFFIX,nree.cn
+  - DOMAIN-SUFFIX,soufun.com
+  - DOMAIN-SUFFIX,soufun.com.cn
+  - DOMAIN-SUFFIX,soufunimg.com
+  - DOMAIN-SUFFIX,txsf.com
+  - DOMAIN-SUFFIX,villachina.com
+  - DOMAIN-SUFFIX,villachina.com.cn
+  - DOMAIN-SUFFIX,xn--fiz97jy4w.com

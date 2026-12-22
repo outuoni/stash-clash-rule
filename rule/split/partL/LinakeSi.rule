@@ -1,0 +1,8 @@
+# 乐言科技
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN-SUFFIX,heiyu.space
+  - DOMAIN-SUFFIX,lazycat.cloud
+  - DOMAIN-SUFFIX,linakesi.cn
+  - DOMAIN-SUFFIX,linakesi.com

@@ -1,0 +1,13 @@
+# Zee TV
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 9
+payload:
+  - DOMAIN-SUFFIX,z5.app
+  - DOMAIN-SUFFIX,z5.com
+  - DOMAIN-SUFFIX,zee5.com
+  - DOMAIN-SUFFIX,zee5.in
+  - DOMAIN-SUFFIX,zee5.tv
+  - DOMAIN-SUFFIX,zeebioskop.com
+  - DOMAIN-SUFFIX,zeetv.co.uk
+  - DOMAIN-SUFFIX,zeetv.com
+  - DOMAIN-SUFFIX,zeeuk.com

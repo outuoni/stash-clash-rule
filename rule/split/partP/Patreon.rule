@@ -1,0 +1,8 @@
+# Patreon创作者赞助
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN,live-patreon-marketing.pantheonsite.io
+  - DOMAIN-SUFFIX,patreon.com
+  - DOMAIN-SUFFIX,patreoncommunity.com
+  - DOMAIN-SUFFIX,patreonusercontent.com

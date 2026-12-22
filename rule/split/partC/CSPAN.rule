@@ -1,0 +1,6 @@
+# C-SPAN国会
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 2
+payload:
+  - DOMAIN-SUFFIX,c-span.org
+  - DOMAIN-SUFFIX,c-spanvideo.org

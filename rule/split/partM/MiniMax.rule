@@ -1,0 +1,10 @@
+# MiniMax
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 6
+payload:
+  - DOMAIN,filecdn.minimax.chat
+  - DOMAIN-SUFFIX,hailuoai.com
+  - DOMAIN-SUFFIX,minimax.cn
+  - DOMAIN-SUFFIX,minimax.io
+  - DOMAIN-SUFFIX,minimaxi.com
+  - DOMAIN-SUFFIX,xingyeai.com

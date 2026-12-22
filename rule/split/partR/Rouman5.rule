@@ -1,0 +1,8 @@
+# Rouman5
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN-SUFFIX,rmcdn5.xyz
+  - DOMAIN-SUFFIX,rmcdn6.xyz
+  - DOMAIN-SUFFIX,rmcdn7.xyz
+  - DOMAIN-SUFFIX,rouman5.com

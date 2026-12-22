@@ -1,0 +1,8 @@
+# 威锋网
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN-SUFFIX,feng.com
+  - DOMAIN-SUFFIX,fengimg.com
+  - DOMAIN-SUFFIX,weiphone.net
+  - DOMAIN-SUFFIX,wfdata.club

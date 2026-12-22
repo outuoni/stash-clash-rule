@@ -1,0 +1,12 @@
+# Anna's Archive电子书检索
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 8
+payload:
+  - DOMAIN-SUFFIX,annas-archive.gd
+  - DOMAIN-SUFFIX,annas-archive.gl
+  - DOMAIN-SUFFIX,annas-archive.in
+  - DOMAIN-SUFFIX,annas-archive.li
+  - DOMAIN-SUFFIX,annas-archive.org
+  - DOMAIN-SUFFIX,annas-archive.pk
+  - DOMAIN-SUFFIX,annas-archive.pm
+  - DOMAIN-SUFFIX,annas-archive.se

@@ -1,0 +1,15 @@
+# 太合音乐
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 11
+payload:
+  - DOMAIN-SUFFIX,91q.com
+  - DOMAIN-SUFFIX,dmhmusic.com
+  - DOMAIN-SUFFIX,qianqian.com
+  - DOMAIN-SUFFIX,showstart.com
+  - DOMAIN-SUFFIX,submusic.cn
+  - DOMAIN-SUFFIX,taihe.com
+  - DOMAIN-SUFFIX,taihemusic.cn
+  - DOMAIN-SUFFIX,th-music.com
+  - DOMAIN-SUFFIX,ttplayer.com
+  - DOMAIN-SUFFIX,youyou.com
+  - DOMAIN-SUFFIX,youyou001.com

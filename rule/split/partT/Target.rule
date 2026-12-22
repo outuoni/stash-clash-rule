@@ -1,0 +1,7 @@
+# Target零售
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 3
+payload:
+  - DOMAIN-SUFFIX,target
+  - DOMAIN-SUFFIX,target.com
+  - DOMAIN-SUFFIX,targetimg1.com

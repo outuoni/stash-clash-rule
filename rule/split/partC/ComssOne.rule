@@ -1,0 +1,13 @@
+# Comss资讯
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 9
+payload:
+  - DOMAIN-SUFFIX,comss.club
+  - DOMAIN-SUFFIX,comss.info
+  - DOMAIN-SUFFIX,comss.me
+  - DOMAIN-SUFFIX,comss.net
+  - DOMAIN-SUFFIX,comss.news
+  - DOMAIN-SUFFIX,comss.one
+  - DOMAIN-SUFFIX,comss.online
+  - DOMAIN-SUFFIX,comss.org
+  - DOMAIN-SUFFIX,comss.ru

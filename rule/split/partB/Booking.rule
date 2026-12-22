@@ -1,0 +1,7 @@
+# Booking预订
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 3
+payload:
+  - DOMAIN-SUFFIX,booking.cn
+  - DOMAIN-SUFFIX,booking.com
+  - DOMAIN-SUFFIX,bstatic.com

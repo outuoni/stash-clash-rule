@@ -1,0 +1,6 @@
+# All 4
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 2
+payload:
+  - DOMAIN-SUFFIX,c4assets.com
+  - DOMAIN-SUFFIX,channel4.com

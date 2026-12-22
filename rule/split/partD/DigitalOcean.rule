@@ -1,0 +1,10 @@
+# DigitalOcean
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 6
+payload:
+  - DOMAIN-SUFFIX,digitalocean-ui.com
+  - DOMAIN-SUFFIX,digitalocean.com
+  - DOMAIN-SUFFIX,digitaloceanspaces.com
+  - DOMAIN-SUFFIX,do.co
+  - DOMAIN-SUFFIX,nginxconfig.io
+  - DOMAIN-SUFFIX,ondigitalocean.com

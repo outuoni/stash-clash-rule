@@ -1,0 +1,12 @@
+# IDG集团
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 8
+payload:
+  - DOMAIN-SUFFIX,idg.com
+  - DOMAIN-SUFFIX,idgcommunications.net
+  - DOMAIN-SUFFIX,idgconnect-direct.com
+  - DOMAIN-SUFFIX,idgconnect-resources.com
+  - DOMAIN-SUFFIX,idgconnect.com
+  - DOMAIN-SUFFIX,idgesg.net
+  - DOMAIN-SUFFIX,idginc.com
+  - DOMAIN-SUFFIX,idginsiderpro.com

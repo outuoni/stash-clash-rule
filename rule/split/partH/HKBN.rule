@@ -1,0 +1,10 @@
+# 香港宽频
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 6
+payload:
+  - DOMAIN-SUFFIX,csifund.org
+  - DOMAIN-SUFFIX,hkbn.com.hk
+  - DOMAIN-SUFFIX,hkbn.net
+  - DOMAIN-SUFFIX,hkbnes.net
+  - DOMAIN-SUFFIX,jos.com
+  - DOMAIN-SUFFIX,speedtest.com.hk

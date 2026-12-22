@@ -1,0 +1,9 @@
+# Perplexity AI
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 5
+payload:
+  - DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
+  - DOMAIN,pplx-res.cloudinary.com
+  - DOMAIN-SUFFIX,perplexity.ai
+  - DOMAIN-SUFFIX,perplexity.com
+  - DOMAIN-SUFFIX,pplx.ai

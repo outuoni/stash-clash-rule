@@ -1,0 +1,8 @@
+# AppleID
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN,appleid.apple.com
+  - DOMAIN,appleid.cdn-apple.com
+  - DOMAIN,gsa.apple.com
+  - DOMAIN,idmsa.apple.com

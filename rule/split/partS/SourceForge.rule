@@ -1,0 +1,8 @@
+# SourceForge
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN-SUFFIX,fsdn.com
+  - DOMAIN-SUFFIX,sf.net
+  - DOMAIN-SUFFIX,sourceforge.com
+  - DOMAIN-SUFFIX,sourceforge.net

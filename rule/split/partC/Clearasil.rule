@@ -1,0 +1,7 @@
+# Clearasil护肤
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 3
+payload:
+  - DOMAIN-SUFFIX,clearasil.cn
+  - DOMAIN-SUFFIX,clearasil.com.cn
+  - DOMAIN-SUFFIX,clearasil.us

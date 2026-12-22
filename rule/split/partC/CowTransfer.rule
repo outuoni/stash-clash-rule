@@ -1,0 +1,7 @@
+# 奶牛快传
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 3
+payload:
+  - DOMAIN-SUFFIX,c-t.work
+  - DOMAIN-SUFFIX,cowcs.com
+  - DOMAIN-SUFFIX,cowtransfer.com

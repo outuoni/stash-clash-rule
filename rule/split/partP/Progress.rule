@@ -1,0 +1,10 @@
+# Progress软件
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 6
+payload:
+  - DOMAIN-SUFFIX,chef.io
+  - DOMAIN-SUFFIX,getfiddler.com
+  - DOMAIN-SUFFIX,kemptechnologies.com
+  - DOMAIN-SUFFIX,progress.com
+  - DOMAIN-SUFFIX,sharefile.com
+  - DOMAIN-SUFFIX,telerik.com

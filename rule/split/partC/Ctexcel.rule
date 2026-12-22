@@ -1,0 +1,9 @@
+# Ctexcel
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 5
+payload:
+  - DOMAIN-SUFFIX,ctexcel.ca
+  - DOMAIN-SUFFIX,ctexcel.com
+  - DOMAIN-SUFFIX,ctexcel.com.hk
+  - DOMAIN-SUFFIX,ctexcel.fr
+  - DOMAIN-SUFFIX,ctexcel.us

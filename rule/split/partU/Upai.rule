@@ -1,0 +1,10 @@
+# Upai
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 6
+payload:
+  - DOMAIN-SUFFIX,aicdn.com
+  - DOMAIN-SUFFIX,oncdp.com
+  - DOMAIN-SUFFIX,upai.com
+  - DOMAIN-SUFFIX,upaiyun.com
+  - DOMAIN-SUFFIX,upcdn.net
+  - DOMAIN-SUFFIX,upyun.com

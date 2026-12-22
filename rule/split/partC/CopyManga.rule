@@ -1,0 +1,11 @@
+# 拷贝漫画
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 7
+payload:
+  - DOMAIN-SUFFIX,2025copy.com
+  - DOMAIN-SUFFIX,copy-manga.com
+  - DOMAIN-SUFFIX,copy20.com
+  - DOMAIN-SUFFIX,copy2000.online
+  - DOMAIN-SUFFIX,mangacopy.com
+  - DOMAIN-SUFFIX,mangafuna.xyz
+  - DOMAIN-SUFFIX,mangafunb.fun

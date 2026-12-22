@@ -1,0 +1,12 @@
+# 一加
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 8
+payload:
+  - DOMAIN,community.oneplus.com
+  - DOMAIN-SUFFIX,h2os.com
+  - DOMAIN-SUFFIX,oneplus.cn
+  - DOMAIN-SUFFIX,oneplus.com
+  - DOMAIN-SUFFIX,oneplus.net
+  - DOMAIN-SUFFIX,oneplusbbs.com
+  - DOMAIN-SUFFIX,oneplusmobile.com
+  - DOMAIN-SUFFIX,opstatics.com

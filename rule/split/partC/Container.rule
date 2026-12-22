@@ -1,0 +1,13 @@
+# 容器与云原生
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 9
+payload:
+  - DOMAIN-SUFFIX,azurecr.io
+  - DOMAIN-SUFFIX,docker.io
+  - DOMAIN-SUFFIX,ecr.aws
+  - DOMAIN-SUFFIX,gcr.io
+  - DOMAIN-SUFFIX,ghcr.io
+  - DOMAIN-SUFFIX,mcr.microsoft.com
+  - DOMAIN-SUFFIX,quay.io
+  - DOMAIN-SUFFIX,registry.gitlab.com
+  - DOMAIN-SUFFIX,registry.k8s.io

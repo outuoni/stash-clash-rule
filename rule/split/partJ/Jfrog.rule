@@ -1,0 +1,8 @@
+# JFrog
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN,d29vzk4ow07wi7.cloudfront.net
+  - DOMAIN-SUFFIX,bintray.com
+  - DOMAIN-SUFFIX,jfrog.com
+  - DOMAIN-SUFFIX,jfrog.org

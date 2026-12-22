@@ -1,0 +1,9 @@
+# CW Seed
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 5
+payload:
+  - DOMAIN,cwtv-amd-akamai.akamaized.net
+  - DOMAIN,edge.cwtv-vod-ext.top.comcast.net
+  - DOMAIN-SUFFIX,cwseed.com
+  - DOMAIN-SUFFIX,cwtv.com
+  - DOMAIN-SUFFIX,thecwvideo.com

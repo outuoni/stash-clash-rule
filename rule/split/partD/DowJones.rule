@@ -1,0 +1,8 @@
+# 道琼斯
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN-SUFFIX,djreprints.com
+  - DOMAIN-SUFFIX,dowjones.com
+  - DOMAIN-SUFFIX,dowjones.io
+  - DOMAIN-SUFFIX,dowjoneson.com

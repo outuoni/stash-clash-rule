@@ -1,0 +1,7 @@
+# FunPay游戏交易
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 3
+payload:
+  - DOMAIN-SUFFIX,funpay.com
+  - DOMAIN-SUFFIX,funpay.ru
+  - DOMAIN-SUFFIX,sfunpay.com

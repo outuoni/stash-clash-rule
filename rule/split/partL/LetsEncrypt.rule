@@ -1,0 +1,7 @@
+# Let's Encrypt SSL证书
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 3
+payload:
+  - DOMAIN-SUFFIX,lencr.org
+  - DOMAIN-SUFFIX,letsencrypt.com
+  - DOMAIN-SUFFIX,letsencrypt.org

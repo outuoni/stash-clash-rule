@@ -1,0 +1,8 @@
+# 文鼎科技
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN-SUFFIX,arphic.com
+  - DOMAIN-SUFFIX,arphic.com.cn
+  - DOMAIN-SUFFIX,arphic.com.tw
+  - DOMAIN-SUFFIX,ifontcloud.com

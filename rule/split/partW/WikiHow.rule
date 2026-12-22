@@ -1,0 +1,5 @@
+# WikiHow百科
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 1
+payload:
+  - DOMAIN-SUFFIX,wikihow.com

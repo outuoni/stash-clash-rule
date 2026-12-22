@@ -1,0 +1,8 @@
+# Potato Chat
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - IP-CIDR,13.251.24.157/24,no-resolve
+  - IP-CIDR,13.251.41.203/24,no-resolve
+  - IP-CIDR,17.252.156.147/24,no-resolve
+  - IP-CIDR,17.252.157.26/24,no-resolve

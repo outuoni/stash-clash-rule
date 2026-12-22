@@ -1,0 +1,13 @@
+# MDN Web文档
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 9
+payload:
+  - DOMAIN,mdn.mozillademos.org
+  - DOMAIN-SUFFIX,developer.allizom.org
+  - DOMAIN-SUFFIX,developer.mozilla.org
+  - DOMAIN-SUFFIX,mdn.allizom.net
+  - DOMAIN-SUFFIX,mdn.dev
+  - DOMAIN-SUFFIX,mdn.mozilla.net
+  - DOMAIN-SUFFIX,mdn.mozit.cloud
+  - DOMAIN-SUFFIX,mdnplay.dev
+  - DOMAIN-SUFFIX,mdnyalp.dev

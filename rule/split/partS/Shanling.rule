@@ -1,0 +1,9 @@
+# 山灵音响
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 5
+payload:
+  - DOMAIN-SUFFIX,onixhiend.com
+  - DOMAIN-SUFFIX,shanling.com
+  - DOMAIN-SUFFIX,xn--rht42s1qj3rh.com
+  - DOMAIN-SUFFIX,xn--rhts97b.com
+  - DOMAIN-SUFFIX,xn--vvrr1ph5rpi1b.com

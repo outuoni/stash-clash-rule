@@ -1,0 +1,7 @@
+# 中国邮政储蓄银行
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 3
+payload:
+  - DOMAIN-SUFFIX,95580.net
+  - DOMAIN-SUFFIX,psbc.com
+  - DOMAIN-SUFFIX,psbcoa.com.cn

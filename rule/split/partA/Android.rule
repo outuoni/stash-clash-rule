@@ -1,0 +1,8 @@
+# Android
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN,android.googlesource.com
+  - DOMAIN-SUFFIX,android
+  - DOMAIN-SUFFIX,android.com
+  - DOMAIN-SUFFIX,androidify.com

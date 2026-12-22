@@ -1,0 +1,6 @@
+# 森泽字体
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 2
+payload:
+  - DOMAIN-SUFFIX,morisawa.co.jp
+  - DOMAIN-SUFFIX,typesquare.com

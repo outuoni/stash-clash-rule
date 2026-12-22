@@ -1,0 +1,14 @@
+# Entrust证书认证
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 10
+payload:
+  - DOMAIN,www.entrust.cn
+  - DOMAIN-SUFFIX,affirmtrust.com
+  - DOMAIN-SUFFIX,atos.net
+  - DOMAIN-SUFFIX,certificat2.com
+  - DOMAIN-SUFFIX,entrust.cn
+  - DOMAIN-SUFFIX,entrust.com
+  - DOMAIN-SUFFIX,entrust.net
+  - DOMAIN-SUFFIX,entrustdatacard.com
+  - DOMAIN-SUFFIX,myatos.net
+  - DOMAIN-SUFFIX,trendmicro.com

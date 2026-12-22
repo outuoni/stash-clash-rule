@@ -1,0 +1,8 @@
+# AOL
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN-SUFFIX,aol.ca
+  - DOMAIN-SUFFIX,aol.co.uk
+  - DOMAIN-SUFFIX,aol.com
+  - DOMAIN-SUFFIX,aolnews.com

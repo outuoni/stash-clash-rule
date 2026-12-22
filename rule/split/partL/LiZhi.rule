@@ -1,0 +1,10 @@
+# 荔枝FM
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 6
+payload:
+  - DOMAIN-SUFFIX,gzlzfm.com
+  - DOMAIN-SUFFIX,lizhi.fm
+  - DOMAIN-SUFFIX,lizhifm.com
+  - DOMAIN-SUFFIX,lizhiinc.com
+  - DOMAIN-SUFFIX,lz310.com
+  - DOMAIN-SUFFIX,lzpipi.com

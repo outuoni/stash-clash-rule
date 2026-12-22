@@ -1,0 +1,7 @@
+# SNode智能家居
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 3
+payload:
+  - DOMAIN-SUFFIX,snodehome.cn
+  - DOMAIN-SUFFIX,snodehome.com
+  - DOMAIN-SUFFIX,szbdyd.com

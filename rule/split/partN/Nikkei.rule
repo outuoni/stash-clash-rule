@@ -1,0 +1,10 @@
+# 日经
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 6
+payload:
+  - DOMAIN-SUFFIX,nikkei-cnbc.co.jp
+  - DOMAIN-SUFFIX,nikkei.co.jp
+  - DOMAIN-SUFFIX,nikkei.com
+  - DOMAIN-SUFFIX,nikkei.jp
+  - DOMAIN-SUFFIX,nikkei4946.com
+  - DOMAIN-SUFFIX,nikkeibp.co.jp

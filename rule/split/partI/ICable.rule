@@ -1,0 +1,10 @@
+# 香港有线电视
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 6
+payload:
+  - DOMAIN-SUFFIX,cabletv.com.hk
+  - DOMAIN-SUFFIX,fantv.hk
+  - DOMAIN-SUFFIX,hkopentv.com
+  - DOMAIN-SUFFIX,hoy.tv
+  - DOMAIN-SUFFIX,i-cable.com
+  - DOMAIN-SUFFIX,i-cablecomm.com

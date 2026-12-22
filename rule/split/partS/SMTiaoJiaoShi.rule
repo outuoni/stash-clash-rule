@@ -1,0 +1,6 @@
+# 教师平台
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 2
+payload:
+  - DOMAIN-SUFFIX,jhxl.org
+  - DOMAIN-SUFFIX,xn--sgt856gbjl.cc

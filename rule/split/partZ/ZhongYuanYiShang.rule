@@ -1,0 +1,14 @@
+# 中元易尚
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 10
+payload:
+  - DOMAIN-SUFFIX,bjesound.com
+  - DOMAIN-SUFFIX,earlymen.com.cn
+  - DOMAIN-SUFFIX,esound.cn
+  - DOMAIN-SUFFIX,esound.net.cn
+  - DOMAIN-SUFFIX,esound.vip
+  - DOMAIN-SUFFIX,flymodem.cn
+  - DOMAIN-SUFFIX,flymodem.com.cn
+  - DOMAIN-SUFFIX,flymodem.net
+  - DOMAIN-SUFFIX,iotboss.cn
+  - DOMAIN-SUFFIX,xn--ubtz2vt02a.com

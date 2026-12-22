@@ -1,0 +1,11 @@
+# 拼多多
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 7
+payload:
+  - DOMAIN-SUFFIX,pddcdn.com
+  - DOMAIN-SUFFIX,pddim.com
+  - DOMAIN-SUFFIX,pddpic.com
+  - DOMAIN-SUFFIX,pddugc.com
+  - DOMAIN-SUFFIX,pinduoduo.com
+  - DOMAIN-SUFFIX,pinduoduo.net
+  - DOMAIN-SUFFIX,yangkeduo.com

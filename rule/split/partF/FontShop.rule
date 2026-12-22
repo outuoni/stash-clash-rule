@@ -1,0 +1,8 @@
+# FontShop字体
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN,fontshop-prod-responsive-images.s3.amazonaws.com
+  - DOMAIN-SUFFIX,fontbook.com
+  - DOMAIN-SUFFIX,fontshop.com
+  - DOMAIN-SUFFIX,fstopimages.com

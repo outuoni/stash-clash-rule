@@ -1,0 +1,8 @@
+# Magnit零售
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN-SUFFIX,kazanexpress.ru
+  - DOMAIN-SUFFIX,magnit.com
+  - DOMAIN-SUFFIX,magnit.ru
+  - DOMAIN-SUFFIX,mm.ru

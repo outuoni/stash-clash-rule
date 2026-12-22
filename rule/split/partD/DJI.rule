@@ -1,0 +1,14 @@
+# 大疆
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 10
+payload:
+  - DOMAIN-SUFFIX,dji.com
+  - DOMAIN-SUFFIX,dji.ink
+  - DOMAIN-SUFFIX,dji.net
+  - DOMAIN-SUFFIX,djicdn.com
+  - DOMAIN-SUFFIX,djigate.com
+  - DOMAIN-SUFFIX,djiits.com
+  - DOMAIN-SUFFIX,djiops.com
+  - DOMAIN-SUFFIX,djiservice.org
+  - DOMAIN-SUFFIX,robomaster.com
+  - DOMAIN-SUFFIX,skypixel.com

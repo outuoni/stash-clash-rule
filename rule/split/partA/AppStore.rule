@@ -1,0 +1,6 @@
+# App Store
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 2
+payload:
+  - DOMAIN,apps.apple.com
+  - DOMAIN,itunes.apple.com

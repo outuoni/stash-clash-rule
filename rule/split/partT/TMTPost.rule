@@ -1,0 +1,12 @@
+# 钛媒体
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 8
+payload:
+  - DOMAIN-SUFFIX,72whys.com
+  - DOMAIN-SUFFIX,chaindd.com
+  - DOMAIN-SUFFIX,checkzeit.com
+  - DOMAIN-SUFFIX,tigeek.net.cn
+  - DOMAIN-SUFFIX,tivitv.com
+  - DOMAIN-SUFFIX,tmtpost.com
+  - DOMAIN-SUFFIX,tmtsmartlife.com
+  - DOMAIN-SUFFIX,tmtsmartrun.com

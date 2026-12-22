@@ -1,0 +1,7 @@
+# AmazonTrust
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 3
+payload:
+  - DOMAIN-SUFFIX,amazontrust.com
+  - DOMAIN-SUFFIX,awstrust.com
+  - DOMAIN-SUFFIX,ss2.us

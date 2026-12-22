@@ -1,0 +1,8 @@
+# Collabora办公
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 4
+payload:
+  - DOMAIN-SUFFIX,collabora.co.uk
+  - DOMAIN-SUFFIX,collabora.com
+  - DOMAIN-SUFFIX,collabora.org
+  - DOMAIN-SUFFIX,collaboraoffice.com

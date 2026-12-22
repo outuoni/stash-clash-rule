@@ -1,0 +1,12 @@
+# 界面新闻
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 8
+payload:
+  - DOMAIN-SUFFIX,cailianpress.com
+  - DOMAIN-SUFFIX,chinastarmarket.cn
+  - DOMAIN-SUFFIX,cls.cn
+  - DOMAIN-SUFFIX,jiemian.com
+  - DOMAIN-SUFFIX,jiemian.com.cn
+  - DOMAIN-SUFFIX,jingpt.com
+  - DOMAIN-SUFFIX,lanjinger.com
+  - DOMAIN-SUFFIX,moer.cn

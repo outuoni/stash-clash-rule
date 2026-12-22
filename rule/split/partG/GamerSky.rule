@@ -1,0 +1,10 @@
+# 游民星空
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 6
+payload:
+  - DOMAIN-SUFFIX,click.gamersky.com
+  - DOMAIN-SUFFIX,gamersky.com
+  - DOMAIN-SUFFIX,ja.gamersky.com
+  - DOMAIN-SUFFIX,ja1.gamersky.com
+  - DOMAIN-SUFFIX,ja2.gamersky.com
+  - DOMAIN-SUFFIX,wmbd.gamersky.com

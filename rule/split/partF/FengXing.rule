@@ -1,0 +1,11 @@
+# 风行视频
+# Stash/Clash 规则集，引用时自选策略
+# 规则数 7
+payload:
+  - DOMAIN-SUFFIX,fspcdn.com
+  - DOMAIN-SUFFIX,fun.tv
+  - DOMAIN-SUFFIX,funshion.com
+  - DOMAIN-SUFFIX,funshion.net
+  - DOMAIN-SUFFIX,ibidian.com
+  - DOMAIN-SUFFIX,jvcsmart.cn
+  - DOMAIN-SUFFIX,jvcsmart.com.cn
