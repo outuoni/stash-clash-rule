@@ -1,0 +1,30 @@
+name: IP纯净度检测
+desc: 基于 IPPure 检测当前出口/节点 IP 的纯净值、风险系数、住宅/机房、原生/广播、位置与 ASN
+author: outuoni
+category: 面板
+icon: https://ippure.com/favicon.ico
+
+tiles:
+  - name: ippure-home
+    interval: 600
+    title: IP纯净度
+    content: 检测中…
+    icon: shield.fill
+    backgroundColor: '#8E8E93'
+    url: https://ippure.com/
+  - name: ippure-node
+    interval: 600
+    title: IP纯净度
+    content: 检测中…
+    icon: shield.fill
+    backgroundColor: '#8E8E93'
+    url: https://ippure.com/
+    collapsed: true
+
+script-providers:
+  ippure-home:
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/tile/ippure.js
+    interval: 86400
+  ippure-node:
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/tile/ippure.js
+    interval: 86400
