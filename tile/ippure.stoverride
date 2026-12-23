@@ -28,3 +28,6 @@ script-providers:
   ippure-node:
     url: https://fastly.jsdelivr.net/gh/outuoni/stash-clash-rule@main/tile/ippure.js
     interval: 86400
+
+rules:
+  - DOMAIN-SUFFIX,ippure.com,📚 Muse-Ai
