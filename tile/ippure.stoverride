@@ -23,8 +23,8 @@ tiles:
 
 script-providers:
   ippure-home:
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/tile/ippure.js
+    url: https://fastly.jsdelivr.net/gh/outuoni/stash-clash-rule@main/tile/ippure.js
     interval: 86400
   ippure-node:
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/tile/ippure.js
+    url: https://fastly.jsdelivr.net/gh/outuoni/stash-clash-rule@main/tile/ippure.js
     interval: 86400
