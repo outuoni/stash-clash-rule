@@ -1,12 +1,10 @@
 # 人工智能-国内
 # Stash/Clash 规则集，引用时自选策略
-# 规则数 198
+# 规则数 178
 payload:
   - DOMAIN,bailian.console.aliyun.com
-  - DOMAIN,dashscope-intl.aliyuncs.com
   - DOMAIN,dashscope.aliyuncs.com
   - DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com
-  - DOMAIN,token-plan.ap-southeast-1.maas.aliyuncs.com
   - DOMAIN,token-plan.cn-beijing.maas.aliyuncs.com
   - DOMAIN,token-plan.maas.qianwenaiapi.com
   - DOMAIN,token-plan.maas.qwencloudapi.com
@@ -15,9 +13,7 @@ payload:
   - DOMAIN-SUFFIX,qianwenai.com
   - DOMAIN-SUFFIX,qoder.cn
   - DOMAIN-SUFFIX,qoder.com.cn
-  - DOMAIN-SUFFIX,qwen.ai
   - DOMAIN-SUFFIX,qwen.com
-  - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,tongyi.aliyun.com
   - DOMAIN-SUFFIX,tongyi.com
   - DOMAIN-SUFFIX,baichuan-ai.com
@@ -51,9 +47,7 @@ payload:
   - DOMAIN-SUFFIX,cozetest.cn
   - DOMAIN-SUFFIX,cozetest2.cn
   - DOMAIN-SUFFIX,cozetest3.cn
-  - DOMAIN-SUFFIX,codebuddy.ai
   - DOMAIN-SUFFIX,codebuddy.cn
-  - DOMAIN-SUFFIX,workbuddy.ai
   - DOMAIN-SUFFIX,workbuddy.cn
   - DOMAIN-SUFFIX,workbuddy.host
   - DOMAIN-SUFFIX,deepseek.com
@@ -73,31 +67,22 @@ payload:
   - DOMAIN,console.xfyun.cn
   - DOMAIN,sso.xfyun.cn
   - DOMAIN-SUFFIX,kechuangai.com
-  - DOMAIN-SUFFIX,kling-ai.com
-  - DOMAIN-SUFFIX,kling.ai
-  - DOMAIN-SUFFIX,klingai.com
   - DOMAIN-SUFFIX,liblib.art
   - DOMAIN-SUFFIX,liblib.tv
   - DOMAIN-SUFFIX,libtv.com
   - DOMAIN,liblibai-online.liblib.cloud
   - DOMAIN,liblibai-web-static.liblib.cloud
-  - DOMAIN-SUFFIX,longcat.ai
   - DOMAIN-SUFFIX,longcat.chat
   - DOMAIN-SUFFIX,longcat.com
   - DOMAIN-SUFFIX,metaso.cn
   - DOMAIN-SUFFIX,miaoda.cn
   - DOMAIN,filecdn.minimax.chat
-  - DOMAIN-SUFFIX,hailuoai.com
   - DOMAIN-SUFFIX,minimax.cn
-  - DOMAIN-SUFFIX,minimax.io
   - DOMAIN-SUFFIX,minimaxi.com
   - DOMAIN-SUFFIX,xingyeai.com
-  - DOMAIN,api-inference.modelscope.ai
   - DOMAIN-SUFFIX,modelscope.cn
   - DOMAIN-SUFFIX,modelscope.com
-  - DOMAIN-SUFFIX,kimi.ai
   - DOMAIN-SUFFIX,kimi.com
-  - DOMAIN-SUFFIX,moonshot.ai
   - DOMAIN-SUFFIX,moonshot.cn
   - DOMAIN-SUFFIX,ppio.cn
   - DOMAIN-SUFFIX,ppio.com
@@ -106,13 +91,10 @@ payload:
   - DOMAIN-SUFFIX,sensenova.cn
   - DOMAIN-SUFFIX,siliconflow.cn
   - DOMAIN-SUFFIX,siliconflow.com
-  - DOMAIN-SUFFIX,stepfun.ai
   - DOMAIN-SUFFIX,stepfun.com
-  - DOMAIN-SUFFIX,tabbit.ai
   - DOMAIN-SUFFIX,tabbit.com
   - DOMAIN,api.hunyuan.cloud.tencent.com
   - DOMAIN,hunyuan.tencentcloudapi.com
-  - DOMAIN,tokenhub-intl.tencentmaas.com
   - DOMAIN,tokenhub.tencentmaas.com
   - DOMAIN-SUFFIX,hunyuan.tencent.com
   - DOMAIN-SUFFIX,yuanbao.tencent.com
@@ -127,13 +109,11 @@ payload:
   - DOMAIN-SUFFIX,xiaomimimo.com
   - DOMAIN,ai.youdao.com
   - DOMAIN,openapi.youdao.com
-  - DOMAIN,qanything.ai
   - DOMAIN,qanything.youdao.com
   - DOMAIN,tokenplan.youdao.com
   - DOMAIN,aicloud-fe.ydstatic.com
   - DOMAIN-SUFFIX,bigmodel.cn
   - DOMAIN-SUFFIX,chatglm.cn
-  - DOMAIN-SUFFIX,z.ai
   - DOMAIN-SUFFIX,zhipuai.cn
   - DOMAIN-SUFFIX,zhipucn.com
   - DOMAIN,ai.zhaomi.cn

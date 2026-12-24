@@ -1,6 +1,6 @@
 # 人工智能-国外
 # Stash/Clash 规则集，引用时自选策略
-# 规则数 385
+# 规则数 405
 payload:
   - DOMAIN-SUFFIX,302.ai
   - DOMAIN-SUFFIX,firefly.adobe.com
@@ -387,3 +387,23 @@ payload:
   - DOMAIN-SUFFIX,tripo3d.ai
   - DOMAIN-SUFFIX,typesafe.ai
   - DOMAIN-SUFFIX,undetectable.ai
+  - DOMAIN,dashscope-intl.aliyuncs.com
+  - DOMAIN,token-plan.ap-southeast-1.maas.aliyuncs.com
+  - DOMAIN-SUFFIX,qwen.ai
+  - DOMAIN-SUFFIX,qwenlm.ai
+  - DOMAIN-SUFFIX,codebuddy.ai
+  - DOMAIN-SUFFIX,workbuddy.ai
+  - DOMAIN-SUFFIX,kling-ai.com
+  - DOMAIN-SUFFIX,kling.ai
+  - DOMAIN-SUFFIX,klingai.com
+  - DOMAIN-SUFFIX,longcat.ai
+  - DOMAIN-SUFFIX,hailuoai.com
+  - DOMAIN-SUFFIX,minimax.io
+  - DOMAIN,api-inference.modelscope.ai
+  - DOMAIN-SUFFIX,kimi.ai
+  - DOMAIN-SUFFIX,moonshot.ai
+  - DOMAIN-SUFFIX,stepfun.ai
+  - DOMAIN-SUFFIX,tabbit.ai
+  - DOMAIN,tokenhub-intl.tencentmaas.com
+  - DOMAIN,qanything.ai
+  - DOMAIN-SUFFIX,z.ai
