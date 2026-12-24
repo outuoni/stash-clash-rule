@@ -1,7 +1,7 @@
 # Stash/Clash 代理规则
 
 Stash 与 Clash 通用的分流规则集（payload 格式，不带策略，引用时自选策略）。
-共 1412 个分类，按文件名首字符分组存放于 `rule/split/partX/`。
+共 1414 个分类，按文件名首字符分组存放于 `rule/split/partX/`。
 
 ## 使用方法
 
@@ -1435,3 +1435,5 @@ rules:
 | 1410 | Zed Editor | zed.rule | [Raw](https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partZ/zed.rule) |
 | 1411 | 有道ai | youdao-ai.rule | [Raw](https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partY/youdao-ai.rule) |
 | 1412 | IP检测 | IPCheck.rule | [Raw](https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/IPCheck.rule) |
+| 1413 | 安防摄像头 | SecurityCamera.rule | [Raw](https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/SecurityCamera.rule) |
+| 1414 | 王者荣耀国际服 | HonorOfKings.rule | [Raw](https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partH/HonorOfKings.rule) |
