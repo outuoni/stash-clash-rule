@@ -1,0 +1,33 @@
+name: 网络雷达面板
+desc: 出口 IP 纯净值/家宽判定 + Netflix、Disney+、Spotify、TikTok、YouTube、ChatGPT、Claude、Gemini 可达性。参考 your98k/Stash-Panel network-radar 检测项，适配 Stash Tile。
+author: outuoni
+category: 面板
+
+tiles:
+  - name: radar-home
+    script: radar-home
+    interval: 600
+    title: 网络雷达
+    content: 检测中…
+    icon: antenna.radiowaves.left.and.right
+    backgroundColor: '#5E5CE6'
+  - name: radar-node
+    script: radar-node
+    interval: 600
+    collapsed: true
+    title: 网络雷达
+    content: 检测中…
+    icon: antenna.radiowaves.left.and.right
+    backgroundColor: '#5E5CE6'
+
+script-providers:
+  radar-home:
+    url: https://fastly.jsdelivr.net/gh/outuoni/stash-clash-rule@main/tile/radar.js
+    interval: 86400
+  radar-node:
+    url: https://fastly.jsdelivr.net/gh/outuoni/stash-clash-rule@main/tile/radar.js
+    interval: 86400
+
+rules:
+  - DOMAIN-SUFFIX,ippure.com,📚 Muse-Ai
+  - DOMAIN-SUFFIX,ipto.to,📚 Muse-Ai
