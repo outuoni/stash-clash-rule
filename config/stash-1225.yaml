@@ -1,0 +1,982 @@
+# Stash 个人配置（本地版，含订阅与证书，不要上传）
+# 作用：分流规则 + 策略组 + DNS，广告拦截在前，Muse/AI 走日本，国内直连，兜底代理
+# 已关闭 IPv6 防 WebRTC 泄露；测速组 150 秒测一次自动选最快节点
+# 规则集clash-rule，自动更新；策略在引用处自选
+# DNS：海外 DoH 解析，国内域名走阿里 DNS，防泄漏覆写启用时以覆写为准
+# Stash 标准代理配置模板
+# 整理日期：2026-12-24
+# 适用：Stash客户端
+
+# ---------- 基础设置 ----------
+# ipv6：false=关闭 IPv6 防 WebRTC 泄露；true=开启，出口可能显示美国/真实地址
+ipv6: false
+# mixed-port：本地代理端口，7890 一般不用改，其他软件填代理时用这个端口
+mixed-port: 7890
+# allow-lan：false=只本机用；true=家里其他设备可连本机代理
+allow-lan: false
+# bind-address：监听地址，* = 所有网卡，配合 allow-lan 使用
+bind-address: '*'
+# mode：Rule=按规则分流；Global=全部走代理；Direct=全部直连
+mode: Rule
+# log-level：silent=不记日志省电；debug/info=排查问题时改，平时别开
+log-level: silent
+# external-controller：外部控制接口，面板/脚本连这个地址看连接和切换节点
+external-controller: 127.0.0.1:9090
+
+# ---------- DNS 设置 ----------
+# ===== DNS 设置 =====
+dns:
+  # dns.ipv6：false=不返回 IPv6 解析结果，和上面 ipv6 一起关
+  ipv6: false
+  # enable：true=用 Stash 内置 DNS；false=用系统 DNS，容易泄漏
+  enable: true
+  # enhanced-mode：fake-ip=假 IP 模式防泄漏速度快；redir-host=真实解析兼容旧设备
+  enhanced-mode: fake-ip
+  # listen：DNS 监听地址和端口，一般不用改
+  listen: 0.0.0.0:1053
+  # fake-ip-range：假 IP 分配段，不用改
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter: # 这些域名不走 fake-ip，用真实解析
+    - '*.lan'
+    - localhost.ptlogin2.qq.com
+    - '+.srv.nintendo.net'
+    - '+.stun.playstation.net'
+    - '+.msftconnecttest.com'
+    - '+.msftncsi.com'
+    - '+.xboxlive.com'
+    - 'msftconnecttest.com'
+    - 'xbox.*.microsoft.com'
+    - '*.battlenet.com.cn'
+    - '*.battlenet.com'
+    - '*.blzstatic.cn'
+    - '*.battle.net'
+  default-nameserver: # 引导 DNS，解析节点和 DoH 域名
+    - 119.29.29.29
+    - 119.28.28.28
+    - 223.5.5.5
+    - 114.114.114.114
+
+# ===== 订阅节点来源（本地含订阅链接，不要上传）=====
+proxy-providers:
+  MyProxy: # 全量节点
+    type: http
+    url: ""  # 订阅链接，恢复时填回
+    interval: 86400
+    health-check:
+      enable: true
+      url: http://cp.cloudflare.com/generate_204
+      interval: 3600
+  MyProxy-HK: # 香港节点
+    type: http
+    url: ""  # 订阅链接，恢复时填回
+    interval: 86400
+    filter: "(?=.*(港|HK|(?i)Hong))^((?!(台湾|日本|新加坡|美国|韩国|狮城|南朝鲜|US|SG|JP|KR|TW|台灣|美國|韓國|獅城)).)*$"
+    health-check:
+      enable: true
+      url: http://cp.cloudflare.com/generate_204
+      interval: 3600
+  MyProxy-TW: # 台湾节点
+    type: http
+    url: ""  # 订阅链接，恢复时填回
+    interval: 86400
+    filter: "(?=.*(台|TW|(?i)Taiwan))^((?!(港|日|韩|新|美)).)*$"
+    health-check:
+      enable: true
+      url: http://cp.cloudflare.com/generate_204
+      interval: 3600
+  MyProxy-US: # 美国节点
+    type: http
+    url: ""  # 订阅链接，恢复时填回
+    interval: 86400
+    filter: "(?=.*(美国|美國|US|洛杉矶|西雅图|(?i)States|American))^((?!(香港|台湾|日本|新加坡|韩国|狮城|南朝鲜|SG|JP|KR|HK|TW|台灣|韓國|獅城)).)*$"
+    health-check:
+      enable: true
+      url: http://cp.cloudflare.com/generate_204
+      interval: 3600
+  MyProxy-KR: # 韩国节点
+    type: http
+    url: ""  # 订阅链接，恢复时填回
+    interval: 86400
+    filter: "(?=.*(KR|Korea|KOR|首尔|韩|韓|(?i)Korea))^((?!(香港|台湾|新加坡|美国|狮城|南朝鲜|US|SG|HK|TW|台灣|美國|獅城)).)*$"
+    health-check:
+      enable: true
+      url: http://cp.cloudflare.com/generate_204
+      interval: 3600
+  MyProxy-RU: # 俄罗斯节点
+    type: http
+    url: ""  # 订阅链接，恢复时填回
+    interval: 86400
+    filter: "🇷🇺|俄罗斯|RU|莫斯科|圣彼得堡|喀山|哈尔科夫|乌法|新西伯利亚|下诺夫哥罗德|沃罗涅什"
+    health-check:
+      enable: true
+      url: http://cp.cloudflare.com/generate_204
+      interval: 3600
+  MyProxy-UK: # 英国节点
+    type: http
+    url: ""  # 订阅链接，恢复时填回
+    interval: 86400
+    filter: "🇬🇧|英国|UK|伦敦|英格兰|伯明翰|泰恩河畔纽卡斯尔|利兹|爱丁堡|格拉斯哥|苏格兰"
+    health-check:
+      enable: true
+      url: http://cp.cloudflare.com/generate_204
+      interval: 3600
+  MyProxy-JP: # 日本节点
+    type: http
+    url: ""  # 订阅链接，恢复时填回
+    interval: 86400
+    filter: "(?=.*(日本|JP|(?i)Japan))^((?!(香港|台湾|新加坡|美国|韩国|狮城|南朝鲜|US|SG|KR|HK|TW|台灣|美國|韓國|獅城)).)*$"
+    health-check:
+      enable: true
+      url: http://cp.cloudflare.com/generate_204
+      interval: 3600
+  MyProxy-SG: # 新加坡节点
+    type: http
+    url: ""  # 订阅链接，恢复时填回
+    interval: 86400
+    filter: "(?=.*(新加坡|狮城|SG|(?i)Singapore))^((?!(香港|台湾|日本|美国|韩国|南朝鲜|US|JP|KR|HK|TW|台灣|美國|韓國)).)*$"
+    health-check:
+      enable: true
+      url: http://cp.cloudflare.com/generate_204
+      interval: 3600
+  MyProxy-IN: # 印度节点
+    type: http
+    url: ""  # 订阅链接，恢复时填回
+    interval: 86400
+    filter: "🇮🇳|印度|IN|IND|孟买|新德里|高知|Republic of India|India"
+    health-check:
+      enable: true
+      url: http://cp.cloudflare.com/generate_204
+      interval: 3600
+  MyProxy-DE: # 德国节点
+    type: http
+    url: ""  # 订阅链接，恢复时填回
+    interval: 86400
+    filter: "🇩🇪|德国|DEU|DE|柏林|慕尼黑|汉堡|科隆|Germany"
+    health-check:
+      enable: true
+      url: http://cp.cloudflare.com/generate_204
+      interval: 3600
+  MyProxy-CA: # 加拿大节点
+    type: http
+    url: ""  # 订阅链接，恢复时填回
+    interval: 86400
+    filter: "🇨🇦|加拿大|CA|渥太华"
+    health-check:
+      enable: true
+      url: http://cp.cloudflare.com/generate_204
+      interval: 3600
+  DLY:
+    url: https://cdn.laodayun1.com/s/2c55f7ff340bd1989a961fe15bccaec7
+    benchmark-url: http://cp.cloudflare.com/generate_204
+
+# ---------- 策略组 ----------
+# ===== 策略组：地区自动测速组 + 服务分组 =====
+proxy-groups:
+  # ===== 自动选择（全部节点测速）=====
+  - name: "🚀 全球节点"
+    type: url-test
+    url: ""  # 订阅链接，恢复时填回
+    interval: 150
+    use:
+      - MyProxy
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple_Fitness.png
+    # ===== 直连组 & 最终出口 =====
+
+    filter: ^(?!.*(套餐|到期|流量|重置|官网|剩余|测试|过滤|卡顿)).*$
+    include-all-providers: true
+  - name: "🚀 手动分流"
+    type: select
+    proxies:
+      - DIRECT
+      - 🇺🇸 美国节点
+      - 🇭🇰 香港节点
+      - 🇯🇵 日本节点
+      - 🇸🇬 新加坡节点
+      - 🇨🇳 台湾节点
+      - 🇰🇷 韩国节点
+      - 🚀 兜底分流
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple_Fitness.png
+  - name: "🍎 苹果服务"
+    type: select
+    proxies:
+      - DIRECT
+      - 🇺🇸 美国节点
+      - 🇭🇰 香港节点
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple.png
+  - name: 🇨🇳 国内直连
+    type: select
+    proxies:
+      - DIRECT
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/China_Map.png
+
+  - name: "🍔 国内媒体"
+    type: select
+    proxies:
+      - DIRECT
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/DomesticMedia.png
+
+  - name: "🎮 游戏平台"
+    type: select
+    proxies:
+      - DIRECT
+      - 🇺🇸 美国节点
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇯🇵 日本节点
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Game.png
+  - name: 📚 Muse-Ai
+    type: select
+    icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/OpenAI.png
+    filter: 日本
+    use:
+      - MyProxy
+      - DLY
+    interval: 120
+  - name: 🌀 gemini
+    type: select
+    icon: https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Conf/icon/Google.png
+    proxies:
+      - 🇺🇸 美国节点
+      - 🇭🇰 香港节点
+      - 🇯🇵 日本节点
+      - 🇸🇬 新加坡节点
+      - 🚀 兜底分流
+
+  # ===== 应用/服务策略组 =====
+  - name: "🤖️ 人工智能"
+    type: select
+    proxies:
+      - 🇯🇵 日本节点
+      - 🇺🇸 美国节点
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🚀 全球节点
+      - DIRECT
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/AI.png
+  - name: Ⓜ️ 微软服务
+    type: select
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Windows_11.png
+    proxies:
+      - 🇺🇸 美国节点
+      - 🇭🇰 香港节点
+      - 🇯🇵 日本节点
+      - 🚀 兜底分流
+  - name: 🌀谷歌服务
+    type: select
+    icon: https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Conf/icon/Google.png
+    proxies:
+      - 🇺🇸 美国节点
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇯🇵 日本节点
+      - 🇸🇬 新加坡节点
+      - 🇰🇷 韩国节点
+      - 🚀 兜底分流
+  - name: 🔥 Tiktok
+    type: select
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png
+    proxies:
+      - 🚀 兜底分流
+      - 🇺🇸 美国节点
+      - 🇭🇰 香港节点
+      - 🇯🇵 日本节点
+      - 🇨🇳 台湾节点
+      - 🇸🇬 新加坡节点
+      - 🇰🇷 韩国节点
+
+  - name: "📲 Telegram"
+    type: select
+    proxies:
+      - 🇺🇸 美国节点
+      - 🇯🇵 日本节点
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🚀 兜底分流
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram_X.png
+
+  - name: "📄 Twitter"
+    type: select
+    proxies:
+      - 🇺🇸 美国节点
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇯🇵 日本节点
+      - 🇸🇬 新加坡节点
+      - 🇰🇷 韩国节点
+      - 🚀 兜底分流
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Twitter.png
+
+  - name: "👤 Facebook"
+    type: select
+    proxies:
+      - 🇺🇸 美国节点
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇯🇵 日本节点
+      - 🇸🇬 新加坡节点
+      - 🇰🇷 韩国节点
+      - 🚀 兜底分流
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Facebook.png
+
+  - name: "🎻 Spotify"
+    type: select
+    proxies:
+      - 🇺🇸 美国节点
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇯🇵 日本节点
+      - 🇸🇬 新加坡节点
+      - 🇰🇷 韩国节点
+      - 🚀 兜底分流
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Spotify.png
+
+  - name: "📹 YouTube"
+    type: select
+    proxies:
+      - 🇺🇸 美国节点
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇯🇵 日本节点
+      - 🇸🇬 新加坡节点
+      - 🇰🇷 韩国节点
+      - 🚀 兜底分流
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/YouTube.png
+
+  - name: "🍿 国外媒体"
+    type: select
+    proxies:
+      - 🇺🇸 美国节点
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇯🇵 日本节点
+      - 🇸🇬 新加坡节点
+      - 🇰🇷 韩国节点
+      - 🚀 兜底分流
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/ForeignMedia.png
+
+  - name: "🪙 Paypal"
+    type: select
+    proxies:
+      - DIRECT
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/PayPal.png
+    use:
+      - MyProxy
+
+
+  # ===== 入口策略组 =====
+  - name: "🚀 兜底分流"
+    type: select
+    proxies:
+      - 🇺🇸 美国节点
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇯🇵 日本节点
+      - 🇸🇬 新加坡节点
+      - 🇰🇷 韩国节点
+      - 🚀 全球节点
+      - DIRECT
+    icon: https://github.com/shindgewongxj/WHATSINStash/raw/main/icon/fallback.png
+
+  - name: "🇺🇸 美国节点"
+    type: url-test
+    url: ""  # 订阅链接，恢复时填回
+    interval: 150
+    use:
+      - MyProxy
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
+    filter: ^(?=.*((?i)🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(\b(US|United States)(\d+)?\b)))(?!.*((?i)回国|校园|游戏|🎮|(\b(GAME)\b))).*$
+
+  # ===== 各地区 url-test 自动测速组 =====
+  - name: "🇭🇰 香港节点"
+    type: url-test
+    url: ""  # 订阅链接，恢复时填回
+    interval: 150
+    use:
+      - MyProxy
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
+    filter: ^(?=.*((?i)🇭🇰|香港|(\b(HK|Hong)(\d+)?\b)))(?!.*((?i)回国|校园|游戏|🎮|(\b(GAME)\b))).*$
+
+  - name: "🇯🇵 日本节点"
+    type: url-test
+    url: ""  # 订阅链接，恢复时填回
+    interval: 150
+    use:
+      - MyProxy
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
+    filter: ^(?=.*((?i)🇯🇵|日本|川日|东京|大阪|泉日|埼玉|(\b(JP|Japan)(\d+)?\b)))(?!.*((?i)回国|校园|游戏|🎮|(\b(GAME)\b))).*$
+
+  - name: "🇨🇳 台湾节点"
+    type: url-test
+    url: ""  # 订阅链接，恢复时填回
+    interval: 150
+    use:
+      - MyProxy
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Taiwan.png
+    filter: ^(?=.*((?i)🇹🇼|台湾|(\b(TW|Tai|Taiwan)(\d+)?\b)))(?!.*((?i)回国|校园|游戏|🎮|(\b(GAME)\b))).*$
+
+  - name: "🇸🇬 新加坡节点"
+    type: url-test
+    url: ""  # 订阅链接，恢复时填回
+    interval: 150
+    use:
+      - MyProxy
+    icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/SG.png
+    filter: ^(?=.*((?i)🇸🇬|新加坡|狮|(\b(SG|Singapore)(\d+)?\b)))(?!.*((?i)回国|校园|游戏|🎮|(\b(GAME)\b))).*$
+
+  - name: "🇰🇷 韩国节点"
+    type: url-test
+    url: ""  # 订阅链接，恢复时填回
+    interval: 150
+    use:
+      - MyProxy
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Korea.png
+    filter: ^(?=.*((?i)🇰🇷|韩国|韓|首尔|(\b(KR|Korea)(\d+)?\b)))(?!.*((?i)回国|校园|游戏|🎮|(\b(GAME)\b))).*$
+
+  - name: "🇷🇺 俄罗斯节点"
+    type: url-test
+    url: ""  # 订阅链接，恢复时填回
+    interval: 150
+    use:
+      - MyProxy-RU
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/RU.png
+    hidden: true
+
+  - name: "🇬🇧 英国节点"
+    type: url-test
+    url: ""  # 订阅链接，恢复时填回
+    interval: 150
+    use:
+      - MyProxy-UK
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/UK.png
+    hidden: true
+
+  - name: "🇮🇳 印度"
+    type: url-test
+    url: ""  # 订阅链接，恢复时填回
+    interval: 150
+    use:
+      - MyProxy-IN
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/IN.png
+    hidden: true
+
+  - name: "🇩🇪 德国"
+    type: url-test
+    url: ""  # 订阅链接，恢复时填回
+    interval: 150
+    use:
+      - MyProxy-DE
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/DE.png
+    hidden: true
+
+  - name: "🇨🇦 加拿大"
+    type: url-test
+    url: ""  # 订阅链接，恢复时填回
+    interval: 150
+    use:
+      - MyProxy-CA
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/CA.png
+    hidden: true
+  - name: 🚫 广告拦截
+    type: select
+    proxies:
+      - REJECT
+    icon: https://qxnav.com/rules/QuantumultX/img/Adblock.png
+# ---------- 规则集 (Rule-Providers) --------
+# ===== 规则集引用：云端仓库自动更新 =====
+rule-providers:
+  ASN-China:
+    behavior: classical
+    interval: 86400
+    url: ""  # 订阅链接，恢复时填回
+  安防摄像头:
+    behavior: classical
+    interval: 86400
+    url: ""  # 订阅链接，恢复时填回
+  王者荣耀国际服:
+    behavior: classical
+    interval: 86400
+    url: ""  # 订阅链接，恢复时填回
+  adrules 广告拦截:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/adrules.rule
+
+  AdGuardSDNS 广告拦截:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AdGuardSDNSFilter.rule
+
+  🍎 苹果商店:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AppStore.rule
+
+  🍎 苹果邮箱:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AppleMail.rule
+
+  🍎 TestFlight:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TestFlight.rule
+
+  🍎 苹果服务:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/Apple.rule
+
+  🎮 游戏平台:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/PlayStation.rule
+  ip纯净检测:
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/IPCheck.rule
+    behavior: classical
+    interval: 86400
+  📚 Muse-Ai:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/MuseAI.rule
+
+  🌀 Gemini:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/Gemini.rule
+
+  🤖 ChatGPT:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChatGPT.rule
+
+  腾讯AI:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/tencent-ai.rule
+
+  🤖 Ai智能-国内:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/ai-cn.rule
+
+  🪙 Paypal:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/PayPal.rule
+
+  🤖 Ai智能-国外:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/ai-global.rule
+
+  Ⓜ️ 微软服务:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/Microsoft.rule
+
+  📹 YouTube:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partY/YouTube.rule
+
+  🌀Google服务:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/Google.rule
+
+  📲Telegram:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/Telegram.rule
+
+  🔥 Tiktok:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TikTok.rule
+
+  📄 Twitter:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/Twitter.rule
+
+  🎻 Spotify:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/Spotify.rule
+
+  📸 Instagram:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/Instagram.rule
+
+  👤 Facebook:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partF/Facebook.rule
+
+  🎥 Netflix:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partN/Netflix.rule
+
+  🎬 Disney:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partD/Disney.rule
+
+  📖 Reddit:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partR/Reddit.rule
+
+  🐦 Discord:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partD/Discord.rule
+
+  🐬 Twitch:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/Twitch.rule
+
+  📚 Wikipedia:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partW/Wikipedia.rule
+
+  🇨🇳 国内媒体:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaMedia.rule
+
+  中国移动:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaMobile.rule
+
+  中国电信:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaTelecom.rule
+
+  中国联通:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaUnicom.rule
+
+  中国广电:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaBroadnet.rule
+
+  百度:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/Baidu.rule
+
+  百度贴吧:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/BaiDuTieBa.rule
+
+  微博:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partW/Weibo.rule
+
+  知乎:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partZ/Zhihu.rule
+
+  抖音:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partD/DouYin.rule
+
+  快手:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partK/KuaiShou.rule
+
+  小红书:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partX/XiaoHongShu.rule
+
+  夸克:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partQ/Quark.rule
+
+  迅雷:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partX/Xunlei.rule
+
+  Soul:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/Soul.rule
+
+  微信:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partW/WeChat.rule
+
+  QQ:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partQ/QQ.rule
+
+  QQ音乐:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partQ/QQMusic.rule
+
+  支付宝:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AliPay.rule
+
+  拼多多:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/Pinduoduo.rule
+
+  京东:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partJ/JingDong.rule
+
+  美团:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/MeiTuan.rule
+
+  转转:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partZ/ZhuanZhuan.rule
+
+  闲鱼:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partX/XianYu.rule
+
+  滴滴出行:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partD/DiDi.rule
+
+  菜鸟裹裹:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CaiNiao.rule
+
+  企查查:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partQ/QCC.rule
+
+  爱企查:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AiQiCha.rule
+
+  WPS:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partW/WPS.rule
+
+  腾讯视频:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TencentVideo.rule
+
+  优酷:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partY/Youku.rule
+
+  爱奇艺:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/iQIYI.rule
+
+  哔哩哔哩:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/BiliBili.rule
+
+  搜狐视频:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/SohuVideo.rule
+
+  网易云音乐:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partN/NetEaseMusic.rule
+
+  虾米音乐:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partX/XiamiMusic.rule
+
+  咪咕:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/Migu.rule
+
+  字节跳动:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/ByteDance.rule
+
+  小米:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partX/XiaoMi.rule
+
+  🇨🇳 国内直连:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/China.rule
+
+  💥 亚洲媒体:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AsianMedia.rule
+
+  💥 国外媒体:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/ProxyMedia.rule
+
+  💥 全球媒体:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/GlobalMedia.rule
+
+  💥 国外代理:
+    behavior: classical
+    interval: 86400
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/Proxy.rule
+
+# ===== 分流规则：从上到下匹配，广告在前，兜底最后 =====
+rules:
+  - RULE-SET,adrules 广告拦截,🚫 广告拦截
+  - RULE-SET,AdGuardSDNS 广告拦截,🚫 广告拦截
+  - RULE-SET,🤖 Ai智能-国内,🇨🇳 国内直连
+
+  # 2. 苹果 / 游戏
+  - RULE-SET,🍎 苹果商店,🍎 苹果服务
+  - RULE-SET,🍎 苹果邮箱,🍎 苹果服务
+  - RULE-SET,🍎 TestFlight,🍎 苹果服务
+  - RULE-SET,🍎 苹果服务,🍎 苹果服务
+  - RULE-SET,王者荣耀国际服,🎮 游戏平台
+  - RULE-SET,🎮 游戏平台,🎮 游戏平台
+
+  # 3. AI 专项（Muse/ChatGPT/Gemini/Paypal/国内AI 必须在 Ai智能-国外 之前，避免被其包含遮蔽）
+  - DOMAIN,ip纯净检测,📚 Muse-Ai
+  - RULE-SET,📚 Muse-Ai,📚 Muse-Ai
+  - RULE-SET,🌀 Gemini,🌀 gemini
+  - RULE-SET,🤖 ChatGPT,🤖️ 人工智能
+  - RULE-SET,🤖 Ai智能-国外,🤖️ 人工智能
+
+  # 4. 微软 / 谷歌（YouTube 在 Google 之前，避免被 Google 规则遮蔽）
+  - RULE-SET,Ⓜ️ 微软服务,Ⓜ️ 微软服务
+  - RULE-SET,🌀Google服务,🌀谷歌服务
+
+  # 5. 海外专项（Instagram 必须在 Facebook 之前，Facebook 含 IG 绝大部分域名）
+  - RULE-SET,📲Telegram,📲 Telegram
+  - RULE-SET,🔥 Tiktok,🔥 Tiktok
+  - RULE-SET,📄 Twitter,📄 Twitter
+  - RULE-SET,👤 Facebook,👤 Facebook
+  - RULE-SET,📹 YouTube,📹 YouTube
+  - RULE-SET,🎻 Spotify,🎻 Spotify
+  - RULE-SET,🪙 Paypal,🪙 Paypal
+  - RULE-SET,📸 Instagram,🍿 国外媒体
+  - RULE-SET,🎥 Netflix,🍿 国外媒体
+  - RULE-SET,🎬 Disney,🍿 国外媒体
+  - RULE-SET,📖 Reddit,🍿 国外媒体
+  - RULE-SET,🐦 Discord,🍿 国外媒体
+  - RULE-SET,🐬 Twitch,🍿 国外媒体
+  - RULE-SET,📚 Wikipedia,🍿 国外媒体
+  # 7. 海外媒体 / 代理兜底
+  - RULE-SET,💥 亚洲媒体,🍿 国外媒体
+  - RULE-SET,💥 国外媒体,🍿 国外媒体
+  - RULE-SET,💥 全球媒体,🚀 兜底分流
+  - RULE-SET,💥 国外代理,🚀 兜底分流
+
+  # 6. 国内媒体 / 应用 / 运营商（精细在前，国内直连大合集在后）  
+  - RULE-SET,安防摄像头,DIRECT
+  - RULE-SET,中国移动,DIRECT
+  - RULE-SET,中国电信,DIRECT
+  - RULE-SET,中国联通,DIRECT
+  - RULE-SET,中国广电,DIRECT
+  - RULE-SET,百度,DIRECT
+  - RULE-SET,百度贴吧,DIRECT
+  - RULE-SET,微博,DIRECT
+  - RULE-SET,知乎,DIRECT
+  - RULE-SET,抖音,DIRECT
+  - RULE-SET,快手,DIRECT
+  - RULE-SET,小红书,DIRECT
+  - RULE-SET,夸克,DIRECT
+  - RULE-SET,迅雷,DIRECT
+  - RULE-SET,Soul,DIRECT
+  - RULE-SET,微信,DIRECT
+  - RULE-SET,QQ,DIRECT
+  - RULE-SET,QQ音乐,DIRECT
+  - RULE-SET,支付宝,DIRECT
+  - RULE-SET,拼多多,DIRECT
+  - RULE-SET,京东,DIRECT
+  - RULE-SET,美团,DIRECT
+  - RULE-SET,转转,DIRECT
+  - RULE-SET,闲鱼,DIRECT
+  - RULE-SET,滴滴出行,DIRECT
+  - RULE-SET,菜鸟裹裹,DIRECT
+  - RULE-SET,企查查,DIRECT
+  - RULE-SET,爱企查,DIRECT
+  - RULE-SET,WPS,DIRECT
+  - RULE-SET,腾讯视频,DIRECT
+  - RULE-SET,优酷,DIRECT
+  - RULE-SET,爱奇艺,DIRECT
+  - RULE-SET,哔哩哔哩,DIRECT
+  - RULE-SET,搜狐视频,DIRECT
+  - RULE-SET,网易云音乐,DIRECT
+  - RULE-SET,虾米音乐,DIRECT
+  - RULE-SET,咪咕,DIRECT
+  - RULE-SET,字节跳动,DIRECT
+  - RULE-SET,小米,DIRECT
+  - RULE-SET,🇨🇳 国内直连,DIRECT
+  - RULE-SET,🇨🇳 国内媒体,🍔 国内媒体
+  - RULE-SET,ASN-China,DIRECT
+  - GEOIP,CN,DIRECT
+
+  # 8. IP 与最终兜底
+  - MATCH,🚀 兜底分流
+
+# 脚本规则
+# ===== 脚本快捷方式 =====
+script:
+  shortcuts:
+    quic: network == 'udp' and (dst_port == 443 or dst_port == 4483 or dst_port == 9305)
+
+# 远程脚本集
+# ===== 脚本来源 =====
+script-providers:
+  # Sub-Store
+  SubStore:
+    url: https://raw.githubusercontent.com/Peng-YM/Sub-Store/master/backend/sub-store.min.js
+    interval: 86400
+
+  # BoxJs
+  BoxJs:
+    url: https://raw.githubusercontent.com/chavyleung/scripts/master/box/chavy.boxjs.js
+    interval: 86400
+
+# ===== MITM 证书（本地，不要上传）=====
