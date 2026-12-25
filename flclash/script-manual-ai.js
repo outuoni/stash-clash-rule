@@ -49,10 +49,18 @@ function main(config) {
     groups.push({name, icon:ICONS[name], type:"select", "include-all":true, filter:re, "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园"});
   }
   groups.push({name:"🚀 全球节点", icon:ICONS["🚀 全球节点"], type:"select", "include-all":true, proxies:regionNames});
+  const manualAI = (name, order) => {
+    const pats = {"日本":/日本|🇯🇵/, "美国":/美国|🇺🇸/, "香港":/香港|🇭🇰/};
+    const bad = /GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园/i;
+    const list = order.flatMap(r => proxies.filter(n => pats[r].test(n) && !bad.test(n)));
+    const uniq = [...new Set(list)];
+    if (uniq.length) groups.push({name, icon:ICONS[name], type:"select", proxies:uniq});
+    else groups.push({name, icon:ICONS[name], type:"select", "include-all":true, filter:order.map(r=>r+"|"+({"日本":"🇯🇵","美国":"🇺🇸","香港":"🇭🇰"}[r])).join("|"), "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园"});
+  };
   const svc = (name, def) => groups.push({name, icon:ICONS[name], type:"select", proxies:[def, ...regionNames, "🚀 全球节点", "DIRECT"].filter((v,i,a)=>a.indexOf(v)===i)});
-  groups.push({name:"📚 Muse-Ai", icon:ICONS["📚 Muse-Ai"], type:"select", "include-all":true, filter:"日本|🇯🇵|美国|🇺🇸|香港|🇭🇰", "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园"}); // manual
-  groups.push({name:"🤖️ 人工智能", icon:ICONS["🤖️ 人工智能"], type:"select", "include-all":true, filter:"美国|🇺🇸|日本|🇯🇵|香港|🇭🇰", "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园"}); // manual AI: choose from six region groups
-  groups.push({name:"🌀 gemini", icon:ICONS["🌀 gemini"], type:"select", "include-all":true, filter:"美国|🇺🇸|日本|🇯🇵|香港|🇭🇰", "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园"}); // manual
+  manualAI("📚 Muse-Ai", ["日本","美国","香港"]);
+  manualAI("🤖️ 人工智能", ["美国","日本","香港"]);
+  manualAI("🌀 gemini", ["美国","日本","香港"]);
   svc("🍎 苹果服务", "DIRECT");
   svc("Ⓜ️ 微软服务", "🇺🇸 美国节点");
   svc("🌀谷歌服务", "🇺🇸 美国节点");
