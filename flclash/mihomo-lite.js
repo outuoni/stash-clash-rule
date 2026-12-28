@@ -14,6 +14,7 @@ function main(config) {
     "🇨🇦 加拿大节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/CA.png",
     "🇷🇺 俄罗斯节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/RU.png",
     "🚀 全球节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Global.png",
+    "手动选择": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Manual.png",
     "📚 Muse": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Muse.png",
     "🤖 Ai": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/AI.png",
     "💫 ChatGPT": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/OpenAI.png",
@@ -81,6 +82,7 @@ function main(config) {
     groups.push({name, icon:ICONS[name], type:"url-test", "include-all":true, filter:re, hidden:OPTIONS["隐藏地区组"], lazy:true, tolerance:30, "exclude-type":"direct", "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www\.|t\.me|@|^\[[0-9a-f-]{36}\]", interval:600, "empty-fallback":"REJECT"});
   }
   groups.push({name:"🚀 全球节点", icon:ICONS["🚀 全球节点"], type:"select", "include-all":true, proxies:regionNames});
+  groups.push({name:"手动选择", icon:ICONS["手动选择"], type:"select", "include-all":true, "empty-fallback":"REJECT"});
   groups.push({name:"自动选择", icon:ICONS["自动选择"], type:"url-test", proxies:["🇺🇸 美国节点","🇯🇵 日本节点","🇭🇰 香港节点","🇸🇬 新加坡节点","🇰🇷 韩国节点","🇹🇼 台湾节点"], interval:600, lazy:true, tolerance:30, "exclude-type":"direct", "empty-fallback":"REJECT"});
   const commonRegions = ["🇺🇸 美国节点","🇯🇵 日本节点","🇭🇰 香港节点","🇸🇬 新加坡节点"];
   const svc = (name, def, custom) => { if (ENABLE[name] === false) return; groups.push({name, icon:ICONS[name], type:"select", "empty-fallback":"REJECT", proxies:custom || [def, ...commonRegions, "自动选择", "🚀 全球节点", "DIRECT"].filter((v,i,a)=>a.indexOf(v)===i)}); };
@@ -122,7 +124,7 @@ function main(config) {
   rateGroup("低倍率节点", /(?<![\d.])0(\.[0-5]|[*×x倍])|[*×x]0(?!\.)|低倍|实验性/i);
   rateGroup("高倍率节点", /[*×x](?:[2-9]\d*|[1-9]\d+)(?:\.\d+)?|(?<![\d.])(?:[2-9]\d*|[1-9]\d+)(?:\.\d+)?(?:倍|[*×x])/i);
   rateGroup("家宽节点", /家宽|住宅|原生\s*IP|家庭宽带|\bISP\b|\bRES\b|residential/i);
-  const groupOrder = ["自动选择","🚀 全球节点","📚 Muse","🤖 Ai","💫 ChatGPT","✨ gemini","🍎 苹果服务","Ⓜ️ 微软服务","🌀谷歌服务","🎮 游戏平台","📲 Telegram","🔥 Tiktok","📄 Twitter","👤 Facebook","🎻 Spotify","📹 YouTube","🪙 Paypal","GitHub","🍿 国外媒体","🍔 国内媒体","🇨🇳 国内直连","🚫 广告拦截","🚀 兜底分流",...regionNames,"低倍率节点","高倍率节点","家宽节点"];
+  const groupOrder = ["自动选择","🚀 全球节点","手动选择","📚 Muse","🤖 Ai","💫 ChatGPT","✨ gemini","🍎 苹果服务","Ⓜ️ 微软服务","🌀谷歌服务","🎮 游戏平台","📲 Telegram","🔥 Tiktok","📄 Twitter","👤 Facebook","🎻 Spotify","📹 YouTube","🪙 Paypal","GitHub","🍿 国外媒体","🍔 国内媒体","🇨🇳 国内直连","🚫 广告拦截","🚀 兜底分流",...regionNames,"低倍率节点","高倍率节点","家宽节点"];
   groups.sort((a,b)=>groupOrder.indexOf(a.name)-groupOrder.indexOf(b.name));
   config["proxy-groups"] = groups;
   config["rule-providers"] = {

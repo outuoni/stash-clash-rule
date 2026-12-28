@@ -31,6 +31,11 @@ proxy-groups:
   - 🇫🇷 法国节点
   - 🇨🇦 加拿大节点
   - 🇷🇺 俄罗斯节点
+- name: 手动选择
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Manual.png
+  type: select
+  include-all: true
+  empty-fallback: REJECT
 - name: 📚 Muse
   icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Muse.png
   type: select
@@ -1041,18 +1046,13 @@ proxies: []
 proxy-providers:
   sub1:
     type: http
-    url: "在这里填订阅链接"
+    url: 在这里填订阅链接
     interval: 3600
     path: ./providers/sub1.yaml
     health-check:
       enable: true
       url: https://www.gstatic.com/generate_204
       interval: 600
-  # sub2:
-  #   type: http
-  #   url: "第二个订阅链接"
-  #   interval: 3600
-  #   path: ./providers/sub2.yaml
 dns:
   enable: true
   ipv6: false
