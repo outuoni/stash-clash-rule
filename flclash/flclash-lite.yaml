@@ -1,36 +1,5 @@
 geo-auto-update: true
 proxy-groups:
-- name: 手动选择
-  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Manual.png
-  type: select
-  empty-fallback: REJECT
-  proxies:
-  - 🇺🇸 美国节点
-  - 🇯🇵 日本节点
-  - 🇭🇰 香港节点
-  - 🇸🇬 新加坡节点
-  - 🇰🇷 韩国节点
-  - 🇹🇼 台湾节点
-  - 🇬🇧 英国节点
-  - 🇩🇪 德国节点
-  - 🇫🇷 法国节点
-  - 🇨🇦 加拿大节点
-  - 🇷🇺 俄罗斯节点
-- name: 自动选择
-  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Auto.png
-  type: url-test
-  proxies:
-  - 🇺🇸 美国节点
-  - 🇯🇵 日本节点
-  - 🇭🇰 香港节点
-  - 🇸🇬 新加坡节点
-  - 🇰🇷 韩国节点
-  - 🇹🇼 台湾节点
-  interval: 600
-  lazy: true
-  tolerance: 30
-  exclude-type: direct
-  empty-fallback: REJECT
 - name: 🚀 全球节点
   icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Global.png
   type: select
@@ -49,6 +18,21 @@ proxy-groups:
   - 🇷🇺 俄罗斯节点
   exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www\.|t\.me|@|^\[[0-9a-f-]{36}\]
   exclude-type: direct
+- name: 🚀 自动选择
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Auto.png
+  type: url-test
+  proxies:
+  - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇸🇬 新加坡节点
+  - 🇰🇷 韩国节点
+  - 🇹🇼 台湾节点
+  interval: 600
+  lazy: true
+  tolerance: 30
+  exclude-type: direct
+  empty-fallback: REJECT
 - name: 📚 Muse
   icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Muse.png
   type: select
@@ -132,7 +116,7 @@ proxy-groups:
   - 🇯🇵 日本节点
   - 🇭🇰 香港节点
   - 🇸🇬 新加坡节点
-  - 自动选择
+  - 🚀 自动选择
   - 🚀 全球节点
   - DIRECT
 - name: 💫 ChatGPT
@@ -292,7 +276,7 @@ proxy-groups:
   - 🇯🇵 日本节点
   - 🇭🇰 香港节点
   - 🇸🇬 新加坡节点
-  - 自动选择
+  - 🚀 自动选择
   - 🚀 全球节点
   - DIRECT
 - name: 🎮 游戏平台
@@ -305,7 +289,7 @@ proxy-groups:
   - 🇯🇵 日本节点
   - 🇭🇰 香港节点
   - 🇸🇬 新加坡节点
-  - 自动选择
+  - 🚀 自动选择
   - 🚀 全球节点
 - name: 📲 Telegram
   icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Telegram_X.png
@@ -316,7 +300,7 @@ proxy-groups:
   - 🇯🇵 日本节点
   - 🇭🇰 香港节点
   - 🇸🇬 新加坡节点
-  - 自动选择
+  - 🚀 自动选择
   - 🚀 全球节点
   - DIRECT
 - name: 🔥 Tiktok
@@ -328,7 +312,7 @@ proxy-groups:
   - 🇯🇵 日本节点
   - 🇭🇰 香港节点
   - 🇸🇬 新加坡节点
-  - 自动选择
+  - 🚀 自动选择
   - 🚀 全球节点
   - DIRECT
 - name: 📄 Twitter
@@ -340,7 +324,7 @@ proxy-groups:
   - 🇺🇸 美国节点
   - 🇭🇰 香港节点
   - 🇸🇬 新加坡节点
-  - 自动选择
+  - 🚀 自动选择
   - 🚀 全球节点
   - DIRECT
 - name: 👤 Facebook
@@ -352,7 +336,7 @@ proxy-groups:
   - 🇯🇵 日本节点
   - 🇭🇰 香港节点
   - 🇸🇬 新加坡节点
-  - 自动选择
+  - 🚀 自动选择
   - 🚀 全球节点
   - DIRECT
 - name: 📹 YouTube
@@ -364,7 +348,7 @@ proxy-groups:
   - 🇺🇸 美国节点
   - 🇭🇰 香港节点
   - 🇸🇬 新加坡节点
-  - 自动选择
+  - 🚀 自动选择
   - 🚀 全球节点
   - DIRECT
 - name: GitHub
@@ -376,7 +360,7 @@ proxy-groups:
   - 🇯🇵 日本节点
   - 🇭🇰 香港节点
   - 🇸🇬 新加坡节点
-  - 自动选择
+  - 🚀 自动选择
   - 🚀 全球节点
   - DIRECT
 - name: 🇨🇳 国内直连
@@ -385,12 +369,8 @@ proxy-groups:
   empty-fallback: REJECT
   proxies:
   - DIRECT
-  - 🇺🇸 美国节点
-  - 🇯🇵 日本节点
   - 🇭🇰 香港节点
-  - 🇸🇬 新加坡节点
-  - 自动选择
-  - 🚀 全球节点
+  - 🇹🇼 台湾节点
 - name: 🚫 广告拦截
   icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Adblock.png
   type: select
@@ -1055,7 +1035,6 @@ rule-providers:
     path: ./ruleset/77.yaml
     url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/Proxy.rule
 proxies: []
-# ===== 添加节点：在下面 url 处填你的订阅链接，可复制 sub2、sub3 加多个 =====
 proxy-providers:
   sub1:
     type: http
