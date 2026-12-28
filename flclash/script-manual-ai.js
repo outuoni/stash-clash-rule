@@ -31,7 +31,7 @@ function main(config) {
     "🍿 国外媒体": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/ForeignMedia.png",
     "🍔 国内媒体": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/DomesticMedia.png",
     "🇨🇳 国内直连": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/China.png",
-    "🪙 Paypal": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Global.png",
+    "🪙 Paypal": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Paypal.png",
     "🚫 广告拦截": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Adblock.png",
     "🚀 兜底分流": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Final.png",
     "低倍率节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Available.png",
@@ -97,7 +97,7 @@ function main(config) {
   svc("🍿 国外媒体", "🇯🇵 日本节点");
   svc("🍔 国内媒体", "DIRECT");
   svc("🇨🇳 国内直连", "DIRECT");
-  svc("🪙 Paypal","GitHub", "🇺🇸 美国节点");
+  svc("🪙 Paypal", "🇺🇸 美国节点");
   svc("GitHub", "🇺🇸 美国节点");
   groups.push({name:"🚫 广告拦截", icon:ICONS["🚫 广告拦截"], type:"select", proxies:["REJECT","DIRECT"]});
   groups.push({name:"🚀 兜底分流", icon:ICONS["🚀 兜底分流"], type:"select", proxies:["🇺🇸 美国节点", ...regionNames, "🚀 全球节点", "DIRECT"].filter((v,i,a)=>a.indexOf(v)===i)});
