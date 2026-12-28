@@ -14,9 +14,9 @@ function main(config) {
     "🇨🇦 加拿大节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/CA.png",
     "🇷🇺 俄罗斯节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/RU.png",
     "🚀 全球节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Global.png",
-    "📚 Muse-Ai": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Muse.png",
+    "📚 Muse": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Muse.png",
     "🤖 Ai": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/AI.png",
-    "💫 GPT": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/OpenAI.png",
+    "💫 ChatGPT": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/OpenAI.png",
     "✨ gemini": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Gemini.png",
     "🍎 苹果服务": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Apple.png",
     "Ⓜ️ 微软服务": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Microsoft.png",
@@ -41,7 +41,7 @@ function main(config) {
     "GitHub": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/GitHub.png"
   };
   // 策略组开关：false = 不生成该组，对应规则自动去掉
-  const ENABLE = {"📚 Muse-Ai":true,"🤖 Ai":true,"💫 GPT":true,"✨ gemini":true,"🍎 苹果服务":true,"Ⓜ️ 微软服务":true,"🌀谷歌服务":true,"🎮 游戏平台":true,"🔥 Tiktok":true,"📲 Telegram":true,"📄 Twitter":true,"👤 Facebook":true,"🎻 Spotify":true,"📹 YouTube":true,"🍿 国外媒体":true,"🍔 国内媒体":true,"🇨🇳 国内直连":true,"🪙 Paypal":true,"低倍率节点":true,"高倍率节点":true,"家宽节点":true,"GitHub":true};
+  const ENABLE = {"📚 Muse":true,"🤖 Ai":true,"💫 ChatGPT":true,"✨ gemini":true,"🍎 苹果服务":true,"Ⓜ️ 微软服务":true,"🌀谷歌服务":true,"🎮 游戏平台":true,"🔥 Tiktok":true,"📲 Telegram":true,"📄 Twitter":true,"👤 Facebook":true,"🎻 Spotify":true,"📹 YouTube":true,"🍿 国外媒体":true,"🍔 国内媒体":true,"🇨🇳 国内直连":true,"🪙 Paypal":true,"低倍率节点":true,"高倍率节点":true,"家宽节点":true,"GitHub":true};
   // 功能开关：改 true/false 生效
   const OPTIONS = {"隐藏地区组":false,"屏蔽国外QUIC":false,"过滤低倍率":false,"过滤高倍率":false,"覆写DNS_TUN":true};
   const proxies = (config.proxies || []).map(p => p.name).filter(Boolean);
@@ -78,9 +78,9 @@ function main(config) {
     const list = [...new Set(pats.flatMap(re => proxies.filter(n => re.test(n) && !bad.test(n))))];
     groups.push({name, icon:ICONS[name], type:"select", "empty-fallback":"REJECT", proxies:[...commonRegions, ...list]});
   };
-  aiManual("📚 Muse-Ai");
+  aiManual("📚 Muse");
   svc("🤖 Ai", "🇺🇸 美国节点");
-  aiManual("💫 GPT");
+  aiManual("💫 ChatGPT");
   aiManual("✨ gemini");
   svc("🍎 苹果服务", "DIRECT", ["DIRECT", "🇺🇸 美国节点", "🇭🇰 香港节点"]);
   svc("Ⓜ️ 微软服务", "🇺🇸 美国节点");
@@ -110,7 +110,7 @@ function main(config) {
   rateGroup("低倍率节点", /(?<![\d.])0(\.[0-5]|[*×x倍])|[*×x]0(?!\.)|低倍|实验性/i);
   rateGroup("高倍率节点", /[*×x](?:[2-9]\d*|[1-9]\d+)(?:\.\d+)?|(?<![\d.])(?:[2-9]\d*|[1-9]\d+)(?:\.\d+)?(?:倍|[*×x])/i);
   rateGroup("家宽节点", /家宽|住宅|原生\s*IP|家庭宽带|\bISP\b|\bRES\b|residential/i);
-  const groupOrder = ["智能选择","🚀 全球节点","📚 Muse-Ai","🤖 Ai","💫 GPT","✨ gemini","🍎 苹果服务","Ⓜ️ 微软服务","🌀谷歌服务","🎮 游戏平台","📲 Telegram","🔥 Tiktok","📄 Twitter","👤 Facebook","🎻 Spotify","📹 YouTube","🪙 Paypal","GitHub","🍿 国外媒体","🍔 国内媒体","🇨🇳 国内直连","🚫 广告拦截","🚀 兜底分流",...regionNames,"低倍率节点","高倍率节点","家宽节点"];
+  const groupOrder = ["智能选择","🚀 全球节点","📚 Muse","🤖 Ai","💫 ChatGPT","✨ gemini","🍎 苹果服务","Ⓜ️ 微软服务","🌀谷歌服务","🎮 游戏平台","📲 Telegram","🔥 Tiktok","📄 Twitter","👤 Facebook","🎻 Spotify","📹 YouTube","🪙 Paypal","GitHub","🍿 国外媒体","🍔 国内媒体","🇨🇳 国内直连","🚫 广告拦截","🚀 兜底分流",...regionNames,"低倍率节点","高倍率节点","家宽节点"];
   groups.sort((a,b)=>groupOrder.indexOf(a.name)-groupOrder.indexOf(b.name));
   config["proxy-groups"] = groups;
   config["rule-providers"] = {
@@ -161,7 +161,7 @@ function main(config) {
     "🇨🇳 国内直连": {type:"http", behavior:"classical", format:"yaml", interval:86400, path:"./ruleset/44.yaml", url:"https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/China.rule"},
     "ASN-China": {type:"http", behavior:"classical", format:"yaml", interval:86400, path:"./ruleset/45.yaml", url:"https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/ASN-CN.rule"},
     "🤖 Ai智能-国内": {type:"http", behavior:"classical", format:"yaml", interval:86400, path:"./ruleset/46.yaml", url:"https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/ai-cn.rule"},
-    "📚 Muse-Ai": {type:"http", behavior:"classical", format:"yaml", interval:86400, path:"./ruleset/47.yaml", url:"https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/MuseAI.rule"},
+    "📚 Muse": {type:"http", behavior:"classical", format:"yaml", interval:86400, path:"./ruleset/47.yaml", url:"https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/MuseAI.rule"},
     "✨ Gemini": {type:"http", behavior:"classical", format:"yaml", interval:86400, path:"./ruleset/48.yaml", url:"https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/Gemini.rule"},
     "🤖 ChatGPT": {type:"http", behavior:"classical", format:"yaml", interval:86400, path:"./ruleset/49.yaml", url:"https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChatGPT.rule"},
     "腾讯AI": {type:"http", behavior:"classical", format:"yaml", interval:86400, path:"./ruleset/50.yaml", url:"https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/tencent-ai.rule"},
@@ -199,7 +199,7 @@ function main(config) {
     "IP-CIDR,172.16.0.0/12,DIRECT,no-resolve",
     "IP-CIDR,100.64.0.0/10,DIRECT,no-resolve",
     "DOMAIN-SUFFIX,local,DIRECT",
-    "RULE-SET,ip纯净检测,📚 Muse-Ai",
+    "RULE-SET,ip纯净检测,📚 Muse",
     "RULE-SET,安防摄像头,DIRECT",
     "RULE-SET,adrules 广告拦截,🚫 广告拦截",
     "RULE-SET,AdGuardSDNS 广告拦截,🚫 广告拦截",
@@ -246,9 +246,9 @@ function main(config) {
     "RULE-SET,ASN-China,DIRECT",
     "GEOIP,CN,DIRECT",
     "RULE-SET,🤖 Ai智能-国内,🇨🇳 国内直连",
-    "RULE-SET,📚 Muse-Ai,📚 Muse-Ai",
+    "RULE-SET,📚 Muse,📚 Muse",
     "RULE-SET,✨ Gemini,✨ gemini",
-    "RULE-SET,🤖 ChatGPT,💫 GPT",
+    "RULE-SET,🤖 ChatGPT,💫 ChatGPT",
     "RULE-SET,腾讯AI,🤖 Ai",
     "RULE-SET,🤖 Ai智能-国外,🤖 Ai",
     "RULE-SET,🍎 苹果商店,🍎 苹果服务",

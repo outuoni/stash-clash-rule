@@ -28,7 +28,7 @@ proxy-groups:
   - 🇫🇷 法国节点
   - 🇨🇦 加拿大节点
   - 🇷🇺 俄罗斯节点
-- name: 📚 Muse-Ai
+- name: 📚 Muse
   icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Muse.png
   type: select
   empty-fallback: REJECT
@@ -114,7 +114,7 @@ proxy-groups:
   - 自动选择
   - 🚀 全球节点
   - DIRECT
-- name: 💫 GPT
+- name: 💫 ChatGPT
   icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/OpenAI.png
   type: select
   empty-fallback: REJECT
@@ -610,7 +610,7 @@ rules:
 - IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
 - IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
 - DOMAIN-SUFFIX,local,DIRECT
-- RULE-SET,ip纯净检测,📚 Muse-Ai
+- RULE-SET,ip纯净检测,📚 Muse
 - RULE-SET,安防摄像头,DIRECT
 - RULE-SET,adrules 广告拦截,🚫 广告拦截
 - RULE-SET,AdGuardSDNS 广告拦截,🚫 广告拦截
@@ -657,9 +657,9 @@ rules:
 - RULE-SET,ASN-China,DIRECT
 - GEOIP,CN,DIRECT
 - RULE-SET,🤖 Ai智能-国内,🇨🇳 国内直连
-- RULE-SET,📚 Muse-Ai,📚 Muse-Ai
+- RULE-SET,📚 Muse,📚 Muse
 - RULE-SET,✨ Gemini,✨ gemini
-- RULE-SET,🤖 ChatGPT,💫 GPT
+- RULE-SET,🤖 ChatGPT,💫 ChatGPT
 - RULE-SET,腾讯AI,🤖 Ai
 - RULE-SET,🤖 Ai智能-国外,🤖 Ai
 - RULE-SET,🍎 苹果商店,🍎 苹果服务
@@ -1020,7 +1020,7 @@ rule-providers:
     interval: 86400
     path: ./ruleset/46.yaml
     url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/ai-cn.rule
-  📚 Muse-Ai:
+  📚 Muse:
     type: http
     behavior: classical
     format: yaml
