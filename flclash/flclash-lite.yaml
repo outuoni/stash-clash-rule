@@ -3,8 +3,13 @@ proxy-groups:
 - name: 自动选择
   icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Auto.png
   type: url-test
-  include-all: true
-  exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www.|t.me|@|^[[0-9a-f-]{36}]
+  proxies:
+  - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇸🇬 新加坡节点
+  - 🇰🇷 韩国节点
+  - 🇨🇳 台湾节点
   interval: 600
   lazy: true
   tolerance: 30
