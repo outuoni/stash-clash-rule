@@ -36,10 +36,14 @@ function main(config) {
     "🚀 兜底分流": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Final.png",
     "低倍率节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Available.png",
     "高倍率节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Speedtest.png",
-    "家宽节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Pure.png"
+    "家宽节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Home.png",
+    "智能选择": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Smart.png",
+    "GitHub": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/GitHub.png"
   };
   // 策略组开关：false = 不生成该组，对应规则自动去掉
-  const ENABLE = {"📚 Muse-Ai":true,"🤖️ 人工智能":true,"💫 GPT":true,"✨ gemini":true,"🍎 苹果服务":true,"Ⓜ️ 微软服务":true,"🌀谷歌服务":true,"🎮 游戏平台":true,"🔥 Tiktok":true,"📲 Telegram":true,"📄 Twitter":true,"👤 Facebook":true,"🎻 Spotify":true,"📹 YouTube":true,"🍿 国外媒体":true,"🍔 国内媒体":true,"🇨🇳 国内直连":true,"🪙 Paypal":true,"低倍率节点":true,"高倍率节点":true,"家宽节点":true};
+  const ENABLE = {"📚 Muse-Ai":true,"🤖️ 人工智能":true,"💫 GPT":true,"✨ gemini":true,"🍎 苹果服务":true,"Ⓜ️ 微软服务":true,"🌀谷歌服务":true,"🎮 游戏平台":true,"🔥 Tiktok":true,"📲 Telegram":true,"📄 Twitter":true,"👤 Facebook":true,"🎻 Spotify":true,"📹 YouTube":true,"🍿 国外媒体":true,"🍔 国内媒体":true,"🇨🇳 国内直连":true,"🪙 Paypal":true,"低倍率节点":true,"高倍率节点":true,"家宽节点":true,"GitHub":true};
+  // 功能开关：改 true/false 生效
+  const OPTIONS = {"隐藏地区组":false,"屏蔽国外QUIC":false,"过滤低倍率":false,"过滤高倍率":false,"覆写DNS_TUN":true};
   const proxies = (config.proxies || []).map(p => p.name).filter(Boolean);
   const pick = (re) => {
     const list = proxies.filter(n => re.test(n) && !/回国|校园|游戏|GAME|剩余|流量|到期|官网/i.test(n));
@@ -62,7 +66,7 @@ function main(config) {
   const groups = [];
   // 地区自动测速组
   for (const [name, re] of regions) {
-    groups.push({name, icon:ICONS[name], type:"select", "include-all":true, filter:re, "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益"});
+    groups.push({name, icon:ICONS[name], type:"select", "include-all":true, filter:re, hidden:OPTIONS["隐藏地区组"], "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益"});
   }
   groups.push({name:"🚀 全球节点", icon:ICONS["🚀 全球节点"], type:"select", "include-all":true, proxies:regionNames});
   const manualAI = (name, order) => { if (ENABLE[name] === false) return;
@@ -73,7 +77,9 @@ function main(config) {
     if (uniq.length) groups.push({name, icon:ICONS[name], type:"select", proxies:uniq});
     else groups.push({name, icon:ICONS[name], type:"select", "include-all":true, filter:order.map(r=>r+"|"+({"日本":"🇯🇵","美国":"🇺🇸","香港":"🇭🇰"}[r])).join("|"), "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益"});
   };
-  const svc = (name, def) => { if (ENABLE[name] === false) return; groups.push({name, icon:ICONS[name], type:"select", "empty-fallback":"REJECT", proxies:[def, ...regionNames, "🚀 全球节点", "DIRECT"].filter((v,i,a)=>a.indexOf(v)===i)}); };
+  groups.push({name:"智能选择", icon:ICONS["智能选择"], type:"smart", "include-all":true, "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益", interval:600, lazy:true, tolerance:30, "exclude-type":"direct", "empty-fallback":"REJECT"});
+  const commonRegions = ["🇺🇸 美国节点","🇯🇵 日本节点","🇭🇰 香港节点","🇸🇬 新加坡节点"];
+  const svc = (name, def) => { if (ENABLE[name] === false) return; groups.push({name, icon:ICONS[name], type:"select", "empty-fallback":"REJECT", proxies:[def, ...commonRegions, "智能选择", "🚀 全球节点", "DIRECT"].filter((v,i,a)=>a.indexOf(v)===i)}); };
   manualAI("📚 Muse-Ai", ["日本","美国","香港"]);
   manualAI("🤖️ 人工智能", ["美国","日本","香港"]);
   manualAI("💫 GPT", ["美国","日本","香港"]);
@@ -91,7 +97,8 @@ function main(config) {
   svc("🍿 国外媒体", "🇯🇵 日本节点");
   svc("🍔 国内媒体", "DIRECT");
   svc("🇨🇳 国内直连", "DIRECT");
-  svc("🪙 Paypal", "🇺🇸 美国节点");
+  svc("🪙 Paypal","GitHub", "🇺🇸 美国节点");
+  svc("GitHub", "🇺🇸 美国节点");
   groups.push({name:"🚫 广告拦截", icon:ICONS["🚫 广告拦截"], type:"select", proxies:["REJECT","DIRECT"]});
   groups.push({name:"🚀 兜底分流", icon:ICONS["🚀 兜底分流"], type:"select", proxies:["🇺🇸 美国节点", ...regionNames, "🚀 全球节点", "DIRECT"].filter((v,i,a)=>a.indexOf(v)===i)});
 
@@ -105,10 +112,11 @@ function main(config) {
   rateGroup("低倍率节点", /(?<![\d.])0(\.[0-5]|[*×x倍])|[*×x]0(?!\.)|低倍|实验性/i);
   rateGroup("高倍率节点", /[*×x](?:[2-9]\d*|[1-9]\d+)(?:\.\d+)?|(?<![\d.])(?:[2-9]\d*|[1-9]\d+)(?:\.\d+)?(?:倍|[*×x])/i);
   rateGroup("家宽节点", /家宽|住宅|原生\s*IP|家庭宽带|\bISP\b|\bRES\b|residential/i);
-  const groupOrder = ["🚀 全球节点","📚 Muse-Ai","🤖️ 人工智能","💫 GPT","✨ gemini","🍎 苹果服务","Ⓜ️ 微软服务","🌀谷歌服务","🎮 游戏平台","📲 Telegram","🔥 Tiktok","📄 Twitter","👤 Facebook","🎻 Spotify","📹 YouTube","🪙 Paypal","🍿 国外媒体","🍔 国内媒体","🇨🇳 国内直连","🚫 广告拦截","🚀 兜底分流",...regionNames,"低倍率节点","高倍率节点","家宽节点"];
+  const groupOrder = ["智能选择","🚀 全球节点","📚 Muse-Ai","🤖️ 人工智能","💫 GPT","✨ gemini","🍎 苹果服务","Ⓜ️ 微软服务","🌀谷歌服务","🎮 游戏平台","📲 Telegram","🔥 Tiktok","📄 Twitter","👤 Facebook","🎻 Spotify","📹 YouTube","🪙 Paypal","GitHub","🍿 国外媒体","🍔 国内媒体","🇨🇳 国内直连","🚫 广告拦截","🚀 兜底分流",...regionNames,"低倍率节点","高倍率节点","家宽节点"];
   groups.sort((a,b)=>groupOrder.indexOf(a.name)-groupOrder.indexOf(b.name));
   config["proxy-groups"] = groups;
   config["rule-providers"] = {
+    "GitHub": {type:"http", behavior:"classical", format:"yaml", interval:86400, path:"./ruleset/github.yaml", url:"https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/GitHub.rule"},
     "ip纯净检测": {type:"http", behavior:"classical", format:"yaml", interval:86400, path:"./ruleset/1.yaml", url:"https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/IPCheck.rule"},
     "安防摄像头": {type:"http", behavior:"classical", format:"yaml", interval:86400, path:"./ruleset/2.yaml", url:"https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/SecurityCamera.rule"},
     "adrules 广告拦截": {type:"http", behavior:"classical", format:"yaml", interval:86400, path:"./ruleset/3.yaml", url:"https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/adrules.rule"},
@@ -271,10 +279,39 @@ function main(config) {
     "RULE-SET,💥 国外媒体,🍿 国外媒体",
     "RULE-SET,💥 全球媒体,🚀 兜底分流",
     "RULE-SET,💥 国外代理,🚀 兜底分流",
+    "RULE-SET,GitHub,GitHub",
     "MATCH,🚀 兜底分流",
   ];
   const disabled = Object.keys(ENABLE).filter(k => ENABLE[k] === false);
   if (disabled.length) config["rules"] = config["rules"].filter(r => !disabled.some(g => r.endsWith("," + g)));
   config["ipv6"] = false;
+  if (OPTIONS["屏蔽国外QUIC"]) config.rules.unshift("AND,((NETWORK,UDP),(DST-PORT,443),(NOT,((RULE-SET,🇨🇳 国内直连)))),REJECT");
+  if (OPTIONS["过滤低倍率"] || OPTIONS["过滤高倍率"]) {
+    const lowRe = /(?<![\d.])0(\.[0-5]|[*×x倍])|低倍|实验性/i;
+    const highRe = /[*×x](?:[2-9]\d*|[1-9]\d+)(?:\.\d+)?|(?<![\d.])(?:[2-9]\d*|[1-9]\d+)(?:\.\d+)?(?:倍|[*×x])/i;
+    config.proxies = (config.proxies || []).filter(pr => !(OPTIONS["过滤低倍率"] && lowRe.test(pr.name)) && !(OPTIONS["过滤高倍率"] && highRe.test(pr.name)));
+  }
+  if (OPTIONS["覆写DNS_TUN"]) {
+    config["mixed-port"] = 7890;
+    config["allow-lan"] = true;
+    config["mode"] = "rule";
+    config["log-level"] = "info";
+    config["unified-delay"] = true;
+    config["tcp-concurrent"] = true;
+    config["profile"] = {"store-selected": true, "store-fake-ip": true};
+    config["ntp"] = {enable: true, "write-to-system": false, server: "ntp.aliyun.com", port: 123, interval: 360};
+    config["tun"] = {enable: true, "auto-route": true, "strict-route": true, "auto-detect-interface": true, "dns-hijack": ["any:53", "tcp://any:53"]};
+    config["dns"] = {
+      enable: true, ipv6: false, "use-hosts": true, "use-system-hosts": true,
+      "enhanced-mode": "fake-ip", "fake-ip-range": "198.18.0.1/15",
+      "default-nameserver": ["223.6.6.6", "119.29.29.29"],
+      "proxy-server-nameserver": ["223.6.6.6", "119.29.29.29"],
+      nameserver: ["https://1.1.1.1/dns-query", "https://dns.google/dns-query"],
+      "nameserver-policy": {"rule-set:🇨🇳 国内直连": ["https://223.6.6.6/dns-query", "https://doh.pub/dns-query"]},
+      "direct-nameserver": ["https://223.6.6.6/dns-query", "https://doh.pub/dns-query"],
+      "direct-nameserver-follow-policy": true
+    };
+    config["hosts"] = {"doh.pub": ["1.12.12.12", "120.53.53.53"], "dns.google": ["8.8.8.8", "8.8.4.4"]};
+  }
   return config;
 }
