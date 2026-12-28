@@ -81,7 +81,7 @@ function main(config) {
   for (const [name, re] of regions) {
     groups.push({name, icon:ICONS[name], type:"smart", "include-all":true, filter:re, hidden:OPTIONS["隐藏地区组"], lazy:true, tolerance:30, "exclude-type":"direct", "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www\.|t\.me|@|^\[[0-9a-f-]{36}\]", interval:600, "empty-fallback":"REJECT"});
   }
-  groups.push({name:"🚀 全球节点", icon:ICONS["🚀 全球节点"], type:"select", "include-all":true, proxies:regionNames});
+  groups.push({name:"🚀 全球节点", icon:ICONS["🚀 全球节点"], type:"select", "include-all":true, "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www\.|t\.me|@|^\[[0-9a-f-]{36}\]", "exclude-type":"direct", proxies:regionNames});
   groups.push({name:"手动选择", icon:ICONS["手动选择"], type:"select", proxies:regionNames, "empty-fallback":"REJECT"});
   groups.push({name:"智能选择", icon:ICONS["智能选择"], type:"smart", proxies:["🇺🇸 美国节点","🇯🇵 日本节点","🇭🇰 香港节点","🇸🇬 新加坡节点","🇰🇷 韩国节点","🇹🇼 台湾节点"], interval:600, lazy:true, tolerance:30, "exclude-type":"direct", "empty-fallback":"REJECT"});
   const commonRegions = ["🇺🇸 美国节点","🇯🇵 日本节点","🇭🇰 香港节点","🇸🇬 新加坡节点"];
