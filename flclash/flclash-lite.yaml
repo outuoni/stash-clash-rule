@@ -18,9 +18,6 @@ proxy-groups:
 - name: 🚀 全球节点
   icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Global.png
   type: select
-  include-all: true
-  exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www.|t.me|@|^[[0-9a-f-]{36}]
-  exclude-type: direct
   proxies:
   - 🇺🇸 美国节点
   - 🇯🇵 日本节点
