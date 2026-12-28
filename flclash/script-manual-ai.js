@@ -66,18 +66,18 @@ function main(config) {
   const groups = [];
   // 地区自动测速组
   for (const [name, re] of regions) {
-    groups.push({name, icon:ICONS[name], type:"select", "include-all":true, filter:re, hidden:OPTIONS["隐藏地区组"], "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益"});
+    groups.push({name, icon:ICONS[name], type:"select", "include-all":true, filter:re, hidden:OPTIONS["隐藏地区组"], "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www\.|t\.me|@|^\[[0-9a-f-]{36}\]"});
   }
-  groups.push({name:"🚀 全球节点", icon:ICONS["🚀 全球节点"], type:"select", "include-all":true, proxies:regionNames});
+  groups.push({name:"🚀 全球节点", icon:ICONS["🚀 全球节点"], type:"select", "include-all":true, "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www\.|t\.me|@|^\[[0-9a-f-]{36}\]", "exclude-type":"direct", proxies:regionNames});
   const manualAI = (name, order) => { if (ENABLE[name] === false) return;
     const pats = {"日本":/日本|🇯🇵/, "美国":/美国|🇺🇸/, "香港":/香港|🇭🇰/};
     const bad = /GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益/i;
     const list = order.flatMap(r => proxies.filter(n => pats[r].test(n) && !bad.test(n)));
     const uniq = [...new Set(list)];
     if (uniq.length) groups.push({name, icon:ICONS[name], type:"select", proxies:uniq});
-    else groups.push({name, icon:ICONS[name], type:"select", "include-all":true, filter:order.map(r=>r+"|"+({"日本":"🇯🇵","美国":"🇺🇸","香港":"🇭🇰"}[r])).join("|"), "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益"});
+    else groups.push({name, icon:ICONS[name], type:"select", "include-all":true, filter:order.map(r=>r+"|"+({"日本":"🇯🇵","美国":"🇺🇸","香港":"🇭🇰"}[r])).join("|"), "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www\.|t\.me|@|^\[[0-9a-f-]{36}\]"});
   };
-  groups.push({name:"智能选择", icon:ICONS["智能选择"], type:"smart", "include-all":true, "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益", interval:600, lazy:true, tolerance:30, "exclude-type":"direct", "empty-fallback":"REJECT"});
+  groups.push({name:"智能选择", icon:ICONS["智能选择"], type:"smart", "include-all":true, "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www\.|t\.me|@|^\[[0-9a-f-]{36}\]", interval:600, lazy:true, tolerance:30, "exclude-type":"direct", "empty-fallback":"REJECT"});
   const commonRegions = ["🇺🇸 美国节点","🇯🇵 日本节点","🇭🇰 香港节点","🇸🇬 新加坡节点"];
   const svc = (name, def, custom) => { if (ENABLE[name] === false) return; groups.push({name, icon:ICONS[name], type:"select", "empty-fallback":"REJECT", proxies:custom || [def, ...commonRegions, "智能选择", "🚀 全球节点", "DIRECT"].filter((v,i,a)=>a.indexOf(v)===i)}); };
   manualAI("📚 Muse-Ai", ["日本","美国","香港"]);
