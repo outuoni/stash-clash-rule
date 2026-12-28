@@ -44,6 +44,18 @@ function main(config) {
   const ENABLE = {"📚 Muse":true,"🤖 Ai":true,"💫 ChatGPT":true,"✨ gemini":true,"🍎 苹果服务":false,"Ⓜ️ 微软服务":false,"🌀谷歌服务":true,"🎮 游戏平台":true,"🔥 Tiktok":true,"📲 Telegram":true,"📄 Twitter":true,"👤 Facebook":true,"🎻 Spotify":false,"📹 YouTube":true,"🍿 国外媒体":false,"🍔 国内媒体":false,"🇨🇳 国内直连":true,"🪙 Paypal":false,"低倍率节点":true,"高倍率节点":true,"家宽节点":true,"GitHub":true};
   // 功能开关：改 true/false 生效
   const OPTIONS = {"隐藏地区组":false,"屏蔽国外QUIC":false,"过滤低倍率":false,"过滤高倍率":false,"覆写DNS_TUN":true};
+  // 多订阅：把订阅链接填进 url，空的自动跳过；链接只留在本地脚本，不要推仓库
+  const SUBS = [
+    {name: "订阅1", url: ""},
+    {name: "订阅2", url: ""},
+    {name: "订阅3", url: ""},
+  ];
+  const providers = {...(config["proxy-providers"] || {})};
+  for (const sub of SUBS) {
+    if (!sub.url) continue;
+    providers[sub.name] = {type: "http", url: sub.url, interval: 3600, path: "./providers/" + sub.name + ".yaml", "health-check": {enable: true, url: "https://www.gstatic.com/generate_204", interval: 600}};
+  }
+  if (Object.keys(providers).length) config["proxy-providers"] = providers;
   const proxies = (config.proxies || []).map(p => p.name).filter(Boolean);
   const pick = (re) => {
     const list = proxies.filter(n => re.test(n) && !/回国|校园|游戏|GAME|剩余|流量|到期|官网/i.test(n));
