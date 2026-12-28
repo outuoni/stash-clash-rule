@@ -1,0 +1,1296 @@
+geo-auto-update: true
+proxy-groups:
+- name: 自动选择
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Auto.png
+  type: url-test
+  include-all: true
+  exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www.|t.me|@|^[[0-9a-f-]{36}]
+  interval: 600
+  lazy: true
+  tolerance: 30
+  exclude-type: direct
+  empty-fallback: REJECT
+- name: 🚀 全球节点
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Global.png
+  type: select
+  include-all: true
+  exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www.|t.me|@|^[[0-9a-f-]{36}]
+  exclude-type: direct
+  proxies:
+  - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇸🇬 新加坡节点
+  - 🇰🇷 韩国节点
+  - 🇹🇼 台湾节点
+  - 🇬🇧 英国节点
+  - 🇩🇪 德国节点
+  - 🇫🇷 法国节点
+  - 🇨🇦 加拿大节点
+  - 🇷🇺 俄罗斯节点
+- name: 📚 Muse
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Muse.png
+  type: select
+  empty-fallback: REJECT
+  proxies:
+  - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇸🇬 新加坡节点
+  - 🇺🇸【北美洲】美国01原生丨直连【2x】
+  - 🇺🇸【北美洲】美国02原生丨直连【2x】
+  - 🇺🇸【北美洲】美国01丨V6【1x】
+  - 🇺🇸【北美洲】美国02丨V6【1x】
+  - 🇺🇸美国高速01 |HK-BGP
+  - 🇺🇸美国高速01 |JP-BGP
+  - 🇺🇸美国01-电信高速
+  - 🇺🇸美国01-直连-备用
+  - 🇯🇵【亚洲】新加坡02丨Trojan
+  - 🇯🇵【亚洲】日本01丨Vless
+  - 🇯🇵【亚洲】日本02丨直连
+  - 🇯🇵【亚洲】日本01丨V6【1x】
+  - 🇯🇵【亚洲】日本02丨V6【1x】
+  - 🇯🇵日本高速-亚马逊
+  - 🇯🇵日本高速01 |HK-BGP
+  - 🇯🇵日本高速03 |HK-BGP
+  - 🇯🇵日本高速02 |HK-BGP
+  - 🇯🇵日本高速01 |JP-BGP
+  - 🇯🇵日本高速03 |JP-BGP
+  - 🇯🇵日本高速02 |JP-BGP
+  - 🇯🇵日本高速-移动 |BGP|油管免广告
+  - 🇯🇵日本01-电信高速
+  - 🇯🇵日本03-电信高速
+  - 🇯🇵日本02-电信高速
+  - 🇯🇵日本01-直连-备用
+  - 🇯🇵日本02-直连-备用
+  - 🇯🇵日本03-直连-备用
+  - 🇯🇵日本高速01 |HK-BGP(测试)
+  - 🇯🇵日本高速02 |HK-BGP(测试)
+  - 🇯🇵日本高速01 |JP-BGP(测试)
+  - 🇯🇵日本高速02 |JP-BGP(测试)
+  - 🇭🇰【亚洲】香港01丨直连
+  - 🇭🇰【亚洲】香港02丨直连
+  - 🇭🇰【亚洲】香港03丨直连
+  - 🇭🇰【亚洲】香港01丨V6【1x】
+  - 🇭🇰【亚洲】香港02丨V6【1x】
+  - 🇭🇰香港高速-亚马逊
+  - 🇭🇰香港高速01 |HK-BGP
+  - 🇭🇰香港高速02 |HK-BGP
+  - 🇭🇰香港高速01 |JP-BGP
+  - 🇭🇰香港高速02 |JP-BGP
+  - 🇭🇰香港01-电信高速
+  - 🇭🇰香港02-电信高速
+  - 🇭🇰香港01-直连-备用
+  - 🇭🇰香港02-直连-备用
+  - 🇭🇰香港高速01 |HK-BGP(测试)
+  - 🇭🇰香港高速02 |HK-BGP(测试)
+  - 🇭🇰香港高速01 |JP-BGP(测试)
+  - 🇭🇰香港高速02 |JP-BGP(测试)
+  - 🇸🇬【亚洲】新加坡01丨直连
+  - 🇸🇬【亚洲】新加坡02丨直连
+  - 🇸🇬 【亚洲】新加坡01丨Vless
+  - 🇸🇬【亚洲】新加坡01丨V6【1x】
+  - 🇸🇬【亚洲】新加坡02丨V6【1x】
+  - 🇸🇬新加坡高速01 |HK-BGP
+  - 🇸🇬新加坡高速02 |HK-BGP
+  - 🇸🇬新加坡高速01 |JP-BGP
+  - 🇸🇬新加坡高速02 |JP-BGP
+  - 🇸🇬新加坡01-电信高速
+  - 🇸🇬新加坡02-电信高速
+  - 🇸🇬新加坡01-直连-备用
+  - 🇸🇬新加坡02-直连-备用
+  - 🇨🇳台湾高速 |HK-BGP
+  - 🇨🇳台湾高速 |JP-BGP
+  - 🇰🇷【亚洲】韩国01三网优化 2x
+- name: 🤖 Ai
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/AI.png
+  type: select
+  empty-fallback: REJECT
+  proxies:
+  - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇸🇬 新加坡节点
+  - 自动选择
+  - 🚀 全球节点
+  - DIRECT
+- name: 💫 ChatGPT
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/OpenAI.png
+  type: select
+  empty-fallback: REJECT
+  proxies:
+  - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇸🇬 新加坡节点
+  - 🇺🇸【北美洲】美国01原生丨直连【2x】
+  - 🇺🇸【北美洲】美国02原生丨直连【2x】
+  - 🇺🇸【北美洲】美国01丨V6【1x】
+  - 🇺🇸【北美洲】美国02丨V6【1x】
+  - 🇺🇸美国高速01 |HK-BGP
+  - 🇺🇸美国高速01 |JP-BGP
+  - 🇺🇸美国01-电信高速
+  - 🇺🇸美国01-直连-备用
+  - 🇯🇵【亚洲】新加坡02丨Trojan
+  - 🇯🇵【亚洲】日本01丨Vless
+  - 🇯🇵【亚洲】日本02丨直连
+  - 🇯🇵【亚洲】日本01丨V6【1x】
+  - 🇯🇵【亚洲】日本02丨V6【1x】
+  - 🇯🇵日本高速-亚马逊
+  - 🇯🇵日本高速01 |HK-BGP
+  - 🇯🇵日本高速03 |HK-BGP
+  - 🇯🇵日本高速02 |HK-BGP
+  - 🇯🇵日本高速01 |JP-BGP
+  - 🇯🇵日本高速03 |JP-BGP
+  - 🇯🇵日本高速02 |JP-BGP
+  - 🇯🇵日本高速-移动 |BGP|油管免广告
+  - 🇯🇵日本01-电信高速
+  - 🇯🇵日本03-电信高速
+  - 🇯🇵日本02-电信高速
+  - 🇯🇵日本01-直连-备用
+  - 🇯🇵日本02-直连-备用
+  - 🇯🇵日本03-直连-备用
+  - 🇯🇵日本高速01 |HK-BGP(测试)
+  - 🇯🇵日本高速02 |HK-BGP(测试)
+  - 🇯🇵日本高速01 |JP-BGP(测试)
+  - 🇯🇵日本高速02 |JP-BGP(测试)
+  - 🇭🇰【亚洲】香港01丨直连
+  - 🇭🇰【亚洲】香港02丨直连
+  - 🇭🇰【亚洲】香港03丨直连
+  - 🇭🇰【亚洲】香港01丨V6【1x】
+  - 🇭🇰【亚洲】香港02丨V6【1x】
+  - 🇭🇰香港高速-亚马逊
+  - 🇭🇰香港高速01 |HK-BGP
+  - 🇭🇰香港高速02 |HK-BGP
+  - 🇭🇰香港高速01 |JP-BGP
+  - 🇭🇰香港高速02 |JP-BGP
+  - 🇭🇰香港01-电信高速
+  - 🇭🇰香港02-电信高速
+  - 🇭🇰香港01-直连-备用
+  - 🇭🇰香港02-直连-备用
+  - 🇭🇰香港高速01 |HK-BGP(测试)
+  - 🇭🇰香港高速02 |HK-BGP(测试)
+  - 🇭🇰香港高速01 |JP-BGP(测试)
+  - 🇭🇰香港高速02 |JP-BGP(测试)
+  - 🇸🇬【亚洲】新加坡01丨直连
+  - 🇸🇬【亚洲】新加坡02丨直连
+  - 🇸🇬 【亚洲】新加坡01丨Vless
+  - 🇸🇬【亚洲】新加坡01丨V6【1x】
+  - 🇸🇬【亚洲】新加坡02丨V6【1x】
+  - 🇸🇬新加坡高速01 |HK-BGP
+  - 🇸🇬新加坡高速02 |HK-BGP
+  - 🇸🇬新加坡高速01 |JP-BGP
+  - 🇸🇬新加坡高速02 |JP-BGP
+  - 🇸🇬新加坡01-电信高速
+  - 🇸🇬新加坡02-电信高速
+  - 🇸🇬新加坡01-直连-备用
+  - 🇸🇬新加坡02-直连-备用
+  - 🇨🇳台湾高速 |HK-BGP
+  - 🇨🇳台湾高速 |JP-BGP
+  - 🇰🇷【亚洲】韩国01三网优化 2x
+- name: ✨ gemini
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Gemini.png
+  type: select
+  empty-fallback: REJECT
+  proxies:
+  - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇸🇬 新加坡节点
+  - 🇺🇸【北美洲】美国01原生丨直连【2x】
+  - 🇺🇸【北美洲】美国02原生丨直连【2x】
+  - 🇺🇸【北美洲】美国01丨V6【1x】
+  - 🇺🇸【北美洲】美国02丨V6【1x】
+  - 🇺🇸美国高速01 |HK-BGP
+  - 🇺🇸美国高速01 |JP-BGP
+  - 🇺🇸美国01-电信高速
+  - 🇺🇸美国01-直连-备用
+  - 🇯🇵【亚洲】新加坡02丨Trojan
+  - 🇯🇵【亚洲】日本01丨Vless
+  - 🇯🇵【亚洲】日本02丨直连
+  - 🇯🇵【亚洲】日本01丨V6【1x】
+  - 🇯🇵【亚洲】日本02丨V6【1x】
+  - 🇯🇵日本高速-亚马逊
+  - 🇯🇵日本高速01 |HK-BGP
+  - 🇯🇵日本高速03 |HK-BGP
+  - 🇯🇵日本高速02 |HK-BGP
+  - 🇯🇵日本高速01 |JP-BGP
+  - 🇯🇵日本高速03 |JP-BGP
+  - 🇯🇵日本高速02 |JP-BGP
+  - 🇯🇵日本高速-移动 |BGP|油管免广告
+  - 🇯🇵日本01-电信高速
+  - 🇯🇵日本03-电信高速
+  - 🇯🇵日本02-电信高速
+  - 🇯🇵日本01-直连-备用
+  - 🇯🇵日本02-直连-备用
+  - 🇯🇵日本03-直连-备用
+  - 🇯🇵日本高速01 |HK-BGP(测试)
+  - 🇯🇵日本高速02 |HK-BGP(测试)
+  - 🇯🇵日本高速01 |JP-BGP(测试)
+  - 🇯🇵日本高速02 |JP-BGP(测试)
+  - 🇭🇰【亚洲】香港01丨直连
+  - 🇭🇰【亚洲】香港02丨直连
+  - 🇭🇰【亚洲】香港03丨直连
+  - 🇭🇰【亚洲】香港01丨V6【1x】
+  - 🇭🇰【亚洲】香港02丨V6【1x】
+  - 🇭🇰香港高速-亚马逊
+  - 🇭🇰香港高速01 |HK-BGP
+  - 🇭🇰香港高速02 |HK-BGP
+  - 🇭🇰香港高速01 |JP-BGP
+  - 🇭🇰香港高速02 |JP-BGP
+  - 🇭🇰香港01-电信高速
+  - 🇭🇰香港02-电信高速
+  - 🇭🇰香港01-直连-备用
+  - 🇭🇰香港02-直连-备用
+  - 🇭🇰香港高速01 |HK-BGP(测试)
+  - 🇭🇰香港高速02 |HK-BGP(测试)
+  - 🇭🇰香港高速01 |JP-BGP(测试)
+  - 🇭🇰香港高速02 |JP-BGP(测试)
+  - 🇸🇬【亚洲】新加坡01丨直连
+  - 🇸🇬【亚洲】新加坡02丨直连
+  - 🇸🇬 【亚洲】新加坡01丨Vless
+  - 🇸🇬【亚洲】新加坡01丨V6【1x】
+  - 🇸🇬【亚洲】新加坡02丨V6【1x】
+  - 🇸🇬新加坡高速01 |HK-BGP
+  - 🇸🇬新加坡高速02 |HK-BGP
+  - 🇸🇬新加坡高速01 |JP-BGP
+  - 🇸🇬新加坡高速02 |JP-BGP
+  - 🇸🇬新加坡01-电信高速
+  - 🇸🇬新加坡02-电信高速
+  - 🇸🇬新加坡01-直连-备用
+  - 🇸🇬新加坡02-直连-备用
+  - 🇨🇳台湾高速 |HK-BGP
+  - 🇨🇳台湾高速 |JP-BGP
+  - 🇰🇷【亚洲】韩国01三网优化 2x
+- name: 🍎 苹果服务
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Apple.png
+  type: select
+  empty-fallback: REJECT
+  proxies:
+  - DIRECT
+  - 🇺🇸 美国节点
+  - 🇭🇰 香港节点
+- name: Ⓜ️ 微软服务
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Microsoft.png
+  type: select
+  empty-fallback: REJECT
+  proxies:
+  - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇸🇬 新加坡节点
+  - 自动选择
+  - 🚀 全球节点
+  - DIRECT
+- name: 🌀谷歌服务
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Google.png
+  type: select
+  empty-fallback: REJECT
+  proxies:
+  - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇸🇬 新加坡节点
+  - 自动选择
+  - 🚀 全球节点
+  - DIRECT
+- name: 🎮 游戏平台
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Game.png
+  type: select
+  empty-fallback: REJECT
+  proxies:
+  - DIRECT
+  - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇸🇬 新加坡节点
+  - 自动选择
+  - 🚀 全球节点
+- name: 📲 Telegram
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Telegram_X.png
+  type: select
+  empty-fallback: REJECT
+  proxies:
+  - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇸🇬 新加坡节点
+  - 自动选择
+  - 🚀 全球节点
+  - DIRECT
+- name: 🔥 Tiktok
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/TikTok.png
+  type: select
+  empty-fallback: REJECT
+  proxies:
+  - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇸🇬 新加坡节点
+  - 自动选择
+  - 🚀 全球节点
+  - DIRECT
+- name: 📄 Twitter
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Twitter.png
+  type: select
+  empty-fallback: REJECT
+  proxies:
+  - 🇯🇵 日本节点
+  - 🇺🇸 美国节点
+  - 🇭🇰 香港节点
+  - 🇸🇬 新加坡节点
+  - 自动选择
+  - 🚀 全球节点
+  - DIRECT
+- name: 👤 Facebook
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Facebook.png
+  type: select
+  empty-fallback: REJECT
+  proxies:
+  - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇸🇬 新加坡节点
+  - 自动选择
+  - 🚀 全球节点
+  - DIRECT
+- name: 🎻 Spotify
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Spotify.png
+  type: select
+  empty-fallback: REJECT
+  proxies:
+  - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇸🇬 新加坡节点
+  - 自动选择
+  - 🚀 全球节点
+  - DIRECT
+- name: 📹 YouTube
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/YouTube.png
+  type: select
+  empty-fallback: REJECT
+  proxies:
+  - 🇯🇵 日本节点
+  - 🇺🇸 美国节点
+  - 🇭🇰 香港节点
+  - 🇸🇬 新加坡节点
+  - 自动选择
+  - 🚀 全球节点
+  - DIRECT
+- name: 🪙 Paypal
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Paypal.png
+  type: select
+  empty-fallback: REJECT
+  proxies:
+  - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇸🇬 新加坡节点
+  - 自动选择
+  - 🚀 全球节点
+  - DIRECT
+- name: GitHub
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/GitHub.png
+  type: select
+  empty-fallback: REJECT
+  proxies:
+  - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇸🇬 新加坡节点
+  - 自动选择
+  - 🚀 全球节点
+  - DIRECT
+- name: 🍿 国外媒体
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/ForeignMedia.png
+  type: select
+  empty-fallback: REJECT
+  proxies:
+  - 🇯🇵 日本节点
+  - 🇺🇸 美国节点
+  - 🇭🇰 香港节点
+  - 🇸🇬 新加坡节点
+  - 自动选择
+  - 🚀 全球节点
+  - DIRECT
+- name: 🍔 国内媒体
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/DomesticMedia.png
+  type: select
+  empty-fallback: REJECT
+  proxies:
+  - DIRECT
+  - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇸🇬 新加坡节点
+  - 自动选择
+  - 🚀 全球节点
+- name: 🇨🇳 国内直连
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/China.png
+  type: select
+  empty-fallback: REJECT
+  proxies:
+  - DIRECT
+  - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇸🇬 新加坡节点
+  - 自动选择
+  - 🚀 全球节点
+- name: 🚫 广告拦截
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Adblock.png
+  type: select
+  proxies:
+  - REJECT
+  - DIRECT
+- name: 🚀 兜底分流
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Final.png
+  type: select
+  proxies:
+  - 🇺🇸 美国节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🇸🇬 新加坡节点
+  - 🇰🇷 韩国节点
+  - 🇹🇼 台湾节点
+  - 🇬🇧 英国节点
+  - 🇩🇪 德国节点
+  - 🇫🇷 法国节点
+  - 🇨🇦 加拿大节点
+  - 🇷🇺 俄罗斯节点
+  - 🚀 全球节点
+  - DIRECT
+- name: 🇺🇸 美国节点
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/US.png
+  type: url-test
+  include-all: true
+  filter: 美国|🇺🇸
+  hidden: false
+  lazy: true
+  tolerance: 30
+  exclude-type: direct
+  exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www.|t.me|@|^[[0-9a-f-]{36}]
+  interval: 600
+  empty-fallback: REJECT
+- name: 🇯🇵 日本节点
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/JP.png
+  type: url-test
+  include-all: true
+  filter: 日本|🇯🇵
+  hidden: false
+  lazy: true
+  tolerance: 30
+  exclude-type: direct
+  exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www.|t.me|@|^[[0-9a-f-]{36}]
+  interval: 600
+  empty-fallback: REJECT
+- name: 🇭🇰 香港节点
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/HK.png
+  type: url-test
+  include-all: true
+  filter: 香港|🇭🇰
+  hidden: false
+  lazy: true
+  tolerance: 30
+  exclude-type: direct
+  exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www.|t.me|@|^[[0-9a-f-]{36}]
+  interval: 600
+  empty-fallback: REJECT
+- name: 🇸🇬 新加坡节点
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/SG.png
+  type: url-test
+  include-all: true
+  filter: 新加坡|新国|🇸🇬
+  hidden: false
+  lazy: true
+  tolerance: 30
+  exclude-type: direct
+  exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www.|t.me|@|^[[0-9a-f-]{36}]
+  interval: 600
+  empty-fallback: REJECT
+- name: 🇰🇷 韩国节点
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/KR.png
+  type: url-test
+  include-all: true
+  filter: 韩国|🇰🇷
+  hidden: false
+  lazy: true
+  tolerance: 30
+  exclude-type: direct
+  exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www.|t.me|@|^[[0-9a-f-]{36}]
+  interval: 600
+  empty-fallback: REJECT
+- name: 🇹🇼 台湾节点
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/TW.png
+  type: url-test
+  include-all: true
+  filter: 台湾|🇹🇼
+  hidden: false
+  lazy: true
+  tolerance: 30
+  exclude-type: direct
+  exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www.|t.me|@|^[[0-9a-f-]{36}]
+  interval: 600
+  empty-fallback: REJECT
+- name: 🇬🇧 英国节点
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/UK.png
+  type: url-test
+  include-all: true
+  filter: 英国|🇬🇧
+  hidden: false
+  lazy: true
+  tolerance: 30
+  exclude-type: direct
+  exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www.|t.me|@|^[[0-9a-f-]{36}]
+  interval: 600
+  empty-fallback: REJECT
+- name: 🇩🇪 德国节点
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/DE.png
+  type: url-test
+  include-all: true
+  filter: 德国|🇩🇪
+  hidden: false
+  lazy: true
+  tolerance: 30
+  exclude-type: direct
+  exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www.|t.me|@|^[[0-9a-f-]{36}]
+  interval: 600
+  empty-fallback: REJECT
+- name: 🇫🇷 法国节点
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/FR.png
+  type: url-test
+  include-all: true
+  filter: 法国|🇫🇷
+  hidden: false
+  lazy: true
+  tolerance: 30
+  exclude-type: direct
+  exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www.|t.me|@|^[[0-9a-f-]{36}]
+  interval: 600
+  empty-fallback: REJECT
+- name: 🇨🇦 加拿大节点
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/CA.png
+  type: url-test
+  include-all: true
+  filter: 加拿大|🇨🇦
+  hidden: false
+  lazy: true
+  tolerance: 30
+  exclude-type: direct
+  exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www.|t.me|@|^[[0-9a-f-]{36}]
+  interval: 600
+  empty-fallback: REJECT
+- name: 🇷🇺 俄罗斯节点
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/RU.png
+  type: url-test
+  include-all: true
+  filter: 俄罗斯|🇷🇺
+  hidden: false
+  lazy: true
+  tolerance: 30
+  exclude-type: direct
+  exclude-filter: (?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www.|t.me|@|^[[0-9a-f-]{36}]
+  interval: 600
+  empty-fallback: REJECT
+- name: 高倍率节点
+  icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Speedtest.png
+  type: select
+  empty-fallback: REJECT
+  proxies:
+  - 🇰🇷【亚洲】韩国01三网优化 2x
+  - 🇺🇸【北美洲】美国01原生丨直连【2x】
+  - 🇺🇸【北美洲】美国02原生丨直连【2x】
+  - '[55D00E05-254C-4292-99D3-5782D9F9FA17] 🇰🇷【亚洲】韩国01三网优化 2x'
+  - '[55D00E05-254C-4292-99D3-5782D9F9FA17] 🇺🇸【北美洲】美国01原生丨直连【2x】'
+  - '[55D00E05-254C-4292-99D3-5782D9F9FA17] 🇺🇸【北美洲】美国02原生丨直连【2x】'
+rules:
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
+- DOMAIN-SUFFIX,local,DIRECT
+- RULE-SET,ip纯净检测,📚 Muse
+- RULE-SET,安防摄像头,DIRECT
+- RULE-SET,adrules 广告拦截,🚫 广告拦截
+- RULE-SET,AdGuardSDNS 广告拦截,🚫 广告拦截
+- RULE-SET,中国移动,DIRECT
+- RULE-SET,中国电信,DIRECT
+- RULE-SET,中国联通,DIRECT
+- RULE-SET,中国广电,DIRECT
+- RULE-SET,百度,DIRECT
+- RULE-SET,百度贴吧,DIRECT
+- RULE-SET,微博,DIRECT
+- RULE-SET,知乎,DIRECT
+- RULE-SET,抖音,DIRECT
+- RULE-SET,快手,DIRECT
+- RULE-SET,小红书,DIRECT
+- RULE-SET,夸克,DIRECT
+- RULE-SET,迅雷,DIRECT
+- RULE-SET,Soul,DIRECT
+- RULE-SET,微信,DIRECT
+- RULE-SET,QQ,DIRECT
+- RULE-SET,QQ音乐,DIRECT
+- RULE-SET,支付宝,DIRECT
+- RULE-SET,拼多多,DIRECT
+- RULE-SET,京东,DIRECT
+- RULE-SET,美团,DIRECT
+- RULE-SET,转转,DIRECT
+- RULE-SET,闲鱼,DIRECT
+- RULE-SET,滴滴出行,DIRECT
+- RULE-SET,菜鸟裹裹,DIRECT
+- RULE-SET,企查查,DIRECT
+- RULE-SET,爱企查,DIRECT
+- RULE-SET,WPS,DIRECT
+- RULE-SET,腾讯视频,DIRECT
+- RULE-SET,优酷,DIRECT
+- RULE-SET,爱奇艺,DIRECT
+- RULE-SET,哔哩哔哩,DIRECT
+- RULE-SET,搜狐视频,DIRECT
+- RULE-SET,网易云音乐,DIRECT
+- RULE-SET,虾米音乐,DIRECT
+- RULE-SET,咪咕,DIRECT
+- RULE-SET,字节跳动,DIRECT
+- RULE-SET,小米,DIRECT
+- RULE-SET,🇨🇳 国内媒体,🍔 国内媒体
+- RULE-SET,🇨🇳 国内直连,DIRECT
+- RULE-SET,ASN-China,DIRECT
+- GEOIP,CN,DIRECT
+- RULE-SET,🤖 Ai智能-国内,🇨🇳 国内直连
+- RULE-SET,📚 Muse,📚 Muse
+- RULE-SET,✨ Gemini,✨ gemini
+- RULE-SET,🤖 ChatGPT,💫 ChatGPT
+- RULE-SET,腾讯AI,🤖 Ai
+- RULE-SET,🤖 Ai智能-国外,🤖 Ai
+- RULE-SET,🍎 苹果商店,🍎 苹果服务
+- RULE-SET,🍎 苹果邮箱,🍎 苹果服务
+- RULE-SET,🍎 TestFlight,🍎 苹果服务
+- RULE-SET,🍎 苹果服务,🍎 苹果服务
+- RULE-SET,Ⓜ️ 微软服务,Ⓜ️ 微软服务
+- RULE-SET,🌀Google服务,🌀谷歌服务
+- RULE-SET,王者荣耀国际服,🎮 游戏平台
+- RULE-SET,🎮 游戏平台,🎮 游戏平台
+- RULE-SET,📲Telegram,📲 Telegram
+- RULE-SET,🔥 Tiktok,🔥 Tiktok
+- RULE-SET,📄 Twitter,📄 Twitter
+- RULE-SET,👤 Facebook,👤 Facebook
+- RULE-SET,📸 Instagram,🍿 国外媒体
+- RULE-SET,📹 YouTube,📹 YouTube
+- RULE-SET,🎻 Spotify,🎻 Spotify
+- RULE-SET,🪙 Paypal,🪙 Paypal
+- RULE-SET,🎥 Netflix,🍿 国外媒体
+- RULE-SET,🎬 Disney,🍿 国外媒体
+- RULE-SET,📖 Reddit,🍿 国外媒体
+- RULE-SET,🐦 Discord,🍿 国外媒体
+- RULE-SET,🐬 Twitch,🍿 国外媒体
+- RULE-SET,📚 Wikipedia,🍿 国外媒体
+- RULE-SET,💥 亚洲媒体,🍿 国外媒体
+- RULE-SET,💥 国外媒体,🍿 国外媒体
+- RULE-SET,💥 全球媒体,🚀 兜底分流
+- RULE-SET,💥 国外代理,🚀 兜底分流
+- RULE-SET,GitHub,GitHub
+- MATCH,🚀 兜底分流
+rule-providers:
+  GitHub:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/github.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/GitHub.rule
+  ip纯净检测:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/1.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/IPCheck.rule
+  安防摄像头:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/2.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/SecurityCamera.rule
+  adrules 广告拦截:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/3.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/adrules.rule
+  AdGuardSDNS 广告拦截:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/4.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AdGuardSDNSFilter.rule
+  中国移动:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/5.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaMobile.rule
+  中国电信:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/6.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaTelecom.rule
+  中国联通:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/7.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaUnicom.rule
+  中国广电:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/8.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaBroadnet.rule
+  百度:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/9.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/Baidu.rule
+  百度贴吧:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/10.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/BaiDuTieBa.rule
+  微博:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/11.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partW/Weibo.rule
+  知乎:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/12.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partZ/Zhihu.rule
+  抖音:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/13.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partD/DouYin.rule
+  快手:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/14.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partK/KuaiShou.rule
+  小红书:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/15.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partX/XiaoHongShu.rule
+  夸克:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/16.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partQ/Quark.rule
+  迅雷:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/17.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partX/Xunlei.rule
+  Soul:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/18.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/Soul.rule
+  微信:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/19.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partW/WeChat.rule
+  QQ:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/20.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partQ/QQ.rule
+  QQ音乐:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/21.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partQ/QQMusic.rule
+  支付宝:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/22.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AliPay.rule
+  拼多多:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/23.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/Pinduoduo.rule
+  京东:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/24.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partJ/JingDong.rule
+  美团:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/25.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/MeiTuan.rule
+  转转:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/26.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partZ/ZhuanZhuan.rule
+  闲鱼:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/27.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partX/XianYu.rule
+  滴滴出行:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/28.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partD/DiDi.rule
+  菜鸟裹裹:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/29.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CaiNiao.rule
+  企查查:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/30.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partQ/QCC.rule
+  爱企查:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/31.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AiQiCha.rule
+  WPS:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/32.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partW/WPS.rule
+  腾讯视频:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/33.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TencentVideo.rule
+  优酷:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/34.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partY/Youku.rule
+  爱奇艺:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/35.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/iQIYI.rule
+  哔哩哔哩:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/36.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/BiliBili.rule
+  搜狐视频:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/37.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/SohuVideo.rule
+  网易云音乐:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/38.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partN/NetEaseMusic.rule
+  虾米音乐:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/39.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partX/XiamiMusic.rule
+  咪咕:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/40.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/Migu.rule
+  字节跳动:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/41.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/ByteDance.rule
+  小米:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/42.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partX/XiaoMi.rule
+  🇨🇳 国内媒体:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/43.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaMedia.rule
+  🇨🇳 国内直连:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/44.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/China.rule
+  ASN-China:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/45.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/ASN-CN.rule
+  🤖 Ai智能-国内:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/46.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/ai-cn.rule
+  📚 Muse:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/47.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/MuseAI.rule
+  ✨ Gemini:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/48.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/Gemini.rule
+  🤖 ChatGPT:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/49.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChatGPT.rule
+  腾讯AI:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/50.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/tencent-ai.rule
+  🤖 Ai智能-国外:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/51.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/ai-global.rule
+  🍎 苹果商店:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/52.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AppStore.rule
+  🍎 苹果邮箱:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/53.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AppleMail.rule
+  🍎 TestFlight:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/54.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TestFlight.rule
+  🍎 苹果服务:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/55.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/Apple.rule
+  Ⓜ️ 微软服务:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/56.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/Microsoft.rule
+  🌀Google服务:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/57.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/Google.rule
+  王者荣耀国际服:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/58.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partH/HonorOfKings.rule
+  🎮 游戏平台:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/59.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/PlayStation.rule
+  📲Telegram:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/60.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/Telegram.rule
+  🔥 Tiktok:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/61.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TikTok.rule
+  📄 Twitter:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/62.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/Twitter.rule
+  👤 Facebook:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/63.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partF/Facebook.rule
+  📸 Instagram:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/64.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/Instagram.rule
+  📹 YouTube:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/65.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partY/YouTube.rule
+  🎻 Spotify:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/66.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/Spotify.rule
+  🪙 Paypal:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/67.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/PayPal.rule
+  🎥 Netflix:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/68.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partN/Netflix.rule
+  🎬 Disney:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/69.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partD/Disney.rule
+  📖 Reddit:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/70.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partR/Reddit.rule
+  🐦 Discord:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/71.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partD/Discord.rule
+  🐬 Twitch:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/72.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/Twitch.rule
+  📚 Wikipedia:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/73.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partW/Wikipedia.rule
+  💥 亚洲媒体:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/74.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AsianMedia.rule
+  💥 国外媒体:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/75.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/ProxyMedia.rule
+  💥 全球媒体:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/76.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/GlobalMedia.rule
+  💥 国外代理:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    path: ./ruleset/77.yaml
+    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/Proxy.rule
+proxies: []
+proxy-providers: {}
+dns:
+  enable: true
+  ipv6: false
+  use-hosts: true
+  use-system-hosts: true
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/15
+  default-nameserver:
+  - 223.6.6.6
+  - 119.29.29.29
+  proxy-server-nameserver:
+  - 223.6.6.6
+  - 119.29.29.29
+  nameserver:
+  - https://1.1.1.1/dns-query
+  - https://dns.google/dns-query
+  nameserver-policy:
+    rule-set:🇨🇳 国内直连:
+    - https://223.6.6.6/dns-query
+    - https://doh.pub/dns-query
+  direct-nameserver:
+  - https://223.6.6.6/dns-query
+  - https://doh.pub/dns-query
+  direct-nameserver-follow-policy: true
+ipv6: false
+mixed-port: 7890
+allow-lan: true
+mode: rule
+log-level: info
+unified-delay: true
+tcp-concurrent: true
+profile:
+  store-selected: true
+  store-fake-ip: true
+ntp:
+  enable: true
+  write-to-system: false
+  server: ntp.aliyun.com
+  port: 123
+  interval: 360
+tun:
+  enable: true
+  auto-route: true
+  strict-route: true
+  auto-detect-interface: true
+  dns-hijack:
+  - any:53
+  - tcp://any:53
+hosts:
+  doh.pub:
+  - 1.12.12.12
+  - 120.53.53.53
+  dns.google:
+  - 8.8.8.8
+  - 8.8.4.4
