@@ -81,7 +81,9 @@ function main(config) {
   for (const [name, re] of regions) {
     groups.push({name, icon:ICONS[name], type:"select", "include-all":true, filter:re, hidden:OPTIONS["隐藏地区组"], "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www\.|t\.me|@|^\[[0-9a-f-]{36}\]"});
   }
-  groups.push({name:"🚀 全球节点", icon:ICONS["🚀 全球节点"], type:"select", "include-all":true, "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www\.|t\.me|@|^\[[0-9a-f-]{36}\]", "exclude-type":"direct", proxies:regionNames});
+  const badRe = /GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?:\/\/|www\.|t\.me|@|^\[[0-9a-f-]{36}\]/i;
+  const sortedNodes = regions.flatMap(([,re]) => proxies.filter(n => new RegExp(re).test(n) && !badRe.test(n))).filter((v,i,a)=>a.indexOf(v)===i);
+  groups.push({name:"🚀 全球节点", icon:ICONS["🚀 全球节点"], type:"select", proxies:[...regionNames, ...sortedNodes], "empty-fallback":"REJECT"});
   groups.push({name:"手动选择", icon:ICONS["手动选择"], type:"select", proxies:regionNames, "empty-fallback":"REJECT"});
   const manualAI = (name, order, front) => { if (ENABLE[name] === false) return;
     const pats = {"日本":/日本|🇯🇵/, "美国":/美国|🇺🇸/, "香港":/香港|🇭🇰/, "新加坡":/新加坡|🇸🇬/, "台湾":/台湾|🇹🇼/, "韩国":/韩国|🇰🇷/};
