@@ -9,7 +9,7 @@ proxy-groups:
   - 🇭🇰 香港节点
   - 🇸🇬 新加坡节点
   - 🇰🇷 韩国节点
-  - 🇨🇳 台湾节点
+  - 🇹🇼 台湾节点
   interval: 600
   lazy: true
   tolerance: 30
@@ -438,7 +438,7 @@ proxy-groups:
   icon: https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/SG.png
   type: url-test
   include-all: true
-  filter: 新加坡|新国|🇸🇬
+  filter: 新加坡|🇸🇬
   hidden: false
   lazy: true
   tolerance: 30

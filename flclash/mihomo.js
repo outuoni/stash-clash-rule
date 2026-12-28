@@ -65,7 +65,7 @@ function main(config) {
     ["🇺🇸 美国节点", "美国|🇺🇸"],
     ["🇯🇵 日本节点", "日本|🇯🇵"],
     ["🇭🇰 香港节点", "香港|🇭🇰"],
-    ["🇸🇬 新加坡节点", "新加坡|新国|🇸🇬"],
+    ["🇸🇬 新加坡节点", "新加坡|🇸🇬"],
     ["🇰🇷 韩国节点", "韩国|🇰🇷"],
     ["🇹🇼 台湾节点", "台湾|🇹🇼"],
     ["🇬🇧 英国节点", "英国|🇬🇧"],
@@ -81,11 +81,11 @@ function main(config) {
     groups.push({name, icon:ICONS[name], type:"url-test", "include-all":true, filter:re, hidden:OPTIONS["隐藏地区组"], lazy:true, tolerance:30, "exclude-type":"direct", "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www\.|t\.me|@|^\[[0-9a-f-]{36}\]", interval:600, "empty-fallback":"REJECT"});
   }
   groups.push({name:"🚀 全球节点", icon:ICONS["🚀 全球节点"], type:"select", "include-all":true, "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www\.|t\.me|@|^\[[0-9a-f-]{36}\]", "exclude-type":"direct", proxies:regionNames});
-  groups.push({name:"自动选择", icon:ICONS["自动选择"], type:"url-test", proxies:["🇺🇸 美国节点","🇯🇵 日本节点","🇭🇰 香港节点","🇸🇬 新加坡节点","🇰🇷 韩国节点","🇨🇳 台湾节点"], interval:600, lazy:true, tolerance:30, "exclude-type":"direct", "empty-fallback":"REJECT"});
+  groups.push({name:"自动选择", icon:ICONS["自动选择"], type:"url-test", proxies:["🇺🇸 美国节点","🇯🇵 日本节点","🇭🇰 香港节点","🇸🇬 新加坡节点","🇰🇷 韩国节点","🇹🇼 台湾节点"], interval:600, lazy:true, tolerance:30, "exclude-type":"direct", "empty-fallback":"REJECT"});
   const commonRegions = ["🇺🇸 美国节点","🇯🇵 日本节点","🇭🇰 香港节点","🇸🇬 新加坡节点"];
   const svc = (name, def, custom) => { if (ENABLE[name] === false) return; groups.push({name, icon:ICONS[name], type:"select", "empty-fallback":"REJECT", proxies:custom || [def, ...commonRegions, "自动选择", "🚀 全球节点", "DIRECT"].filter((v,i,a)=>a.indexOf(v)===i)}); };
   const aiManual = (name) => { if (ENABLE[name] === false) return;
-    const pats = [/美国|🇺🇸/, /日本|🇯🇵/, /香港|🇭🇰/, /新加坡|新国|🇸🇬/, /台湾|🇹🇼/, /韩国|🇰🇷/];
+    const pats = [/美国|🇺🇸/, /日本|🇯🇵/, /香港|🇭🇰/, /新加坡|🇸🇬/, /台湾|🇹🇼/, /韩国|🇰🇷/];
     const bad = /GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?:\/\/|www\.|t\.me|@|^\[[0-9a-f-]{36}\]/i;
     const list = [...new Set(pats.flatMap(re => proxies.filter(n => re.test(n) && !bad.test(n))))];
     groups.push({name, icon:ICONS[name], type:"select", "empty-fallback":"REJECT", proxies:[...commonRegions, ...list]});
