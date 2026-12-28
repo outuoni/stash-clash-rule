@@ -8,10 +8,16 @@ function main(config) {
     "🇸🇬 新加坡节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/SG.png",
     "🇰🇷 韩国节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/KR.png",
     "🇹🇼 台湾节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/TW.png",
+    "🇬🇧 英国节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/UK.png",
+    "🇩🇪 德国节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/DE.png",
+    "🇫🇷 法国节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/FR.png",
+    "🇨🇦 加拿大节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/CA.png",
+    "🇷🇺 俄罗斯节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/RU.png",
     "🚀 全球节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Global.png",
-    "📚 Muse-Ai": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/AI.png",
-    "🤖️ 人工智能": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/OpenAI.png",
-    "🌀 gemini": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Google.png",
+    "📚 Muse-Ai": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Muse.png",
+    "🤖️ 人工智能": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/AI.png",
+    "💫 GPT": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/OpenAI.png",
+    "✨ gemini": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Gemini.png",
     "🍎 苹果服务": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Apple.png",
     "Ⓜ️ 微软服务": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Microsoft.png",
     "🌀谷歌服务": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Google.png",
@@ -27,8 +33,13 @@ function main(config) {
     "🇨🇳 国内直连": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/China.png",
     "🪙 Paypal": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Global.png",
     "🚫 广告拦截": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Adblock.png",
-    "🚀 兜底分流": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Final.png"
+    "🚀 兜底分流": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Final.png",
+    "低倍率节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Available.png",
+    "高倍率节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Speedtest.png",
+    "家宽节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Pure.png"
   };
+  // 策略组开关：false = 不生成该组，对应规则自动去掉
+  const ENABLE = {"📚 Muse-Ai":true,"🤖️ 人工智能":true,"💫 GPT":true,"✨ gemini":true,"🍎 苹果服务":true,"Ⓜ️ 微软服务":true,"🌀谷歌服务":true,"🎮 游戏平台":true,"🔥 Tiktok":true,"📲 Telegram":true,"📄 Twitter":true,"👤 Facebook":true,"🎻 Spotify":true,"📹 YouTube":true,"🍿 国外媒体":true,"🍔 国内媒体":true,"🇨🇳 国内直连":true,"🪙 Paypal":true,"低倍率节点":true,"高倍率节点":true,"家宽节点":true};
   const proxies = (config.proxies || []).map(p => p.name).filter(Boolean);
   const pick = (re) => {
     const list = proxies.filter(n => re.test(n) && !/回国|校园|游戏|GAME|剩余|流量|到期|官网/i.test(n));
@@ -41,18 +52,24 @@ function main(config) {
     ["🇸🇬 新加坡节点", "新加坡|新国|🇸🇬"],
     ["🇰🇷 韩国节点", "韩国|🇰🇷"],
     ["🇹🇼 台湾节点", "台湾|🇹🇼"],
+    ["🇬🇧 英国节点", "英国|🇬🇧"],
+    ["🇩🇪 德国节点", "德国|🇩🇪"],
+    ["🇫🇷 法国节点", "法国|🇫🇷"],
+    ["🇨🇦 加拿大节点", "加拿大|🇨🇦"],
+    ["🇷🇺 俄罗斯节点", "俄罗斯|🇷🇺"],
   ];
   const regionNames = regions.map(r => r[0]);
   const groups = [];
   // 地区自动测速组
   for (const [name, re] of regions) {
-    groups.push({name, icon:ICONS[name], type:"url-test", "include-all":true, filter:re, "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园", interval:300});
+    groups.push({name, icon:ICONS[name], type:"url-test", "include-all":true, filter:re, "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益", interval:300, "empty-fallback":"REJECT"});
   }
   groups.push({name:"🚀 全球节点", icon:ICONS["🚀 全球节点"], type:"select", "include-all":true, proxies:regionNames});
-  const svc = (name, def) => groups.push({name, icon:ICONS[name], type:"select", proxies:[def, ...regionNames, "🚀 全球节点", "DIRECT"].filter((v,i,a)=>a.indexOf(v)===i)});
+  const svc = (name, def) => { if (ENABLE[name] === false) return; groups.push({name, icon:ICONS[name], type:"select", "empty-fallback":"REJECT", proxies:[def, ...regionNames, "🚀 全球节点", "DIRECT"].filter((v,i,a)=>a.indexOf(v)===i)}); };
   svc("📚 Muse-Ai", "🇯🇵 日本节点");
   svc("🤖️ 人工智能", "🇯🇵 日本节点");
-  svc("🌀 gemini", "🇯🇵 日本节点");
+  svc("💫 GPT", "🇺🇸 美国节点");
+  svc("✨ gemini", "🇯🇵 日本节点");
   svc("🍎 苹果服务", "DIRECT");
   svc("Ⓜ️ 微软服务", "🇺🇸 美国节点");
   svc("🌀谷歌服务", "🇺🇸 美国节点");
@@ -70,7 +87,17 @@ function main(config) {
   groups.push({name:"🚫 广告拦截", icon:ICONS["🚫 广告拦截"], type:"select", proxies:["REJECT","DIRECT"]});
   groups.push({name:"🚀 兜底分流", icon:ICONS["🚀 兜底分流"], type:"select", proxies:["🇺🇸 美国节点", ...regionNames, "🚀 全球节点", "DIRECT"].filter((v,i,a)=>a.indexOf(v)===i)});
 
-  const groupOrder = ["🚀 全球节点","📚 Muse-Ai","🤖️ 人工智能","🌀 gemini","🍎 苹果服务","Ⓜ️ 微软服务","🌀谷歌服务","🎮 游戏平台","📲 Telegram","🔥 Tiktok","📄 Twitter","👤 Facebook","🎻 Spotify","📹 YouTube","🪙 Paypal","🍿 国外媒体","🍔 国内媒体","🇨🇳 国内直连","🚫 广告拦截","🚀 兜底分流",...regionNames];
+  // 低倍率 / 高倍率 / 家宽节点组（按节点名识别，无匹配不生成）
+  const badName = /GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益/i;
+  const rateGroup = (name, re) => {
+    if (ENABLE[name] === false) return;
+    const list = [...new Set(proxies.filter(n => re.test(n) && !badName.test(n)))];
+    if (list.length) groups.push({name, icon:ICONS[name], type:"select", "empty-fallback":"REJECT", proxies:list});
+  };
+  rateGroup("低倍率节点", /(?<![\d.])0(\.[0-5]|[*×x倍])|[*×x]0(?!\.)|低倍|实验性/i);
+  rateGroup("高倍率节点", /[*×x](?:[2-9]\d*|[1-9]\d+)(?:\.\d+)?|(?<![\d.])(?:[2-9]\d*|[1-9]\d+)(?:\.\d+)?(?:倍|[*×x])/i);
+  rateGroup("家宽节点", /家宽|住宅|原生\s*IP|家庭宽带|\bISP\b|\bRES\b|residential/i);
+  const groupOrder = ["🚀 全球节点","📚 Muse-Ai","🤖️ 人工智能","💫 GPT","✨ gemini","🍎 苹果服务","Ⓜ️ 微软服务","🌀谷歌服务","🎮 游戏平台","📲 Telegram","🔥 Tiktok","📄 Twitter","👤 Facebook","🎻 Spotify","📹 YouTube","🪙 Paypal","🍿 国外媒体","🍔 国内媒体","🇨🇳 国内直连","🚫 广告拦截","🚀 兜底分流",...regionNames,"低倍率节点","高倍率节点","家宽节点"];
   groups.sort((a,b)=>groupOrder.indexOf(a.name)-groupOrder.indexOf(b.name));
   config["proxy-groups"] = groups;
   config["rule-providers"] = {
@@ -121,7 +148,7 @@ function main(config) {
     "ASN-China": {type:"http", behavior:"classical", format:"yaml", interval:86400, path:"./ruleset/45.yaml", url:"https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/ASN-CN.rule"},
     "🤖 Ai智能-国内": {type:"http", behavior:"classical", format:"yaml", interval:86400, path:"./ruleset/46.yaml", url:"https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/ai-cn.rule"},
     "📚 Muse-Ai": {type:"http", behavior:"classical", format:"yaml", interval:86400, path:"./ruleset/47.yaml", url:"https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/MuseAI.rule"},
-    "🌀 Gemini": {type:"http", behavior:"classical", format:"yaml", interval:86400, path:"./ruleset/48.yaml", url:"https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/Gemini.rule"},
+    "✨ Gemini": {type:"http", behavior:"classical", format:"yaml", interval:86400, path:"./ruleset/48.yaml", url:"https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/Gemini.rule"},
     "🤖 ChatGPT": {type:"http", behavior:"classical", format:"yaml", interval:86400, path:"./ruleset/49.yaml", url:"https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChatGPT.rule"},
     "腾讯AI": {type:"http", behavior:"classical", format:"yaml", interval:86400, path:"./ruleset/50.yaml", url:"https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/tencent-ai.rule"},
     "🤖 Ai智能-国外": {type:"http", behavior:"classical", format:"yaml", interval:86400, path:"./ruleset/51.yaml", url:"https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/ai-global.rule"},
@@ -206,8 +233,8 @@ function main(config) {
     "GEOIP,CN,DIRECT",
     "RULE-SET,🤖 Ai智能-国内,🇨🇳 国内直连",
     "RULE-SET,📚 Muse-Ai,📚 Muse-Ai",
-    "RULE-SET,🌀 Gemini,🌀 gemini",
-    "RULE-SET,🤖 ChatGPT,🤖️ 人工智能",
+    "RULE-SET,✨ Gemini,✨ gemini",
+    "RULE-SET,🤖 ChatGPT,💫 GPT",
     "RULE-SET,腾讯AI,🤖️ 人工智能",
     "RULE-SET,🤖 Ai智能-国外,🤖️ 人工智能",
     "RULE-SET,🍎 苹果商店,🍎 苹果服务",
@@ -238,6 +265,8 @@ function main(config) {
     "RULE-SET,💥 国外代理,🚀 兜底分流",
     "MATCH,🚀 兜底分流",
   ];
+  const disabled = Object.keys(ENABLE).filter(k => ENABLE[k] === false);
+  if (disabled.length) config["rules"] = config["rules"].filter(r => !disabled.some(g => r.endsWith("," + g)));
   config["ipv6"] = false;
   return config;
 }
