@@ -109,7 +109,7 @@ function main(config) {
   svc("📹 YouTube", "🇯🇵 日本节点");
   svc("🍿 国外媒体", "🇯🇵 日本节点");
   svc("🍔 国内媒体", "DIRECT");
-  svc("🇨🇳 国内直连", "DIRECT");
+  svc("🇨🇳 国内直连", "DIRECT", ["DIRECT", "🇭🇰 香港节点", "🇹🇼 台湾节点"]);
   svc("🪙 Paypal", "🇺🇸 美国节点");
   svc("GitHub", "🇺🇸 美国节点");
   groups.push({name:"🚫 广告拦截", icon:ICONS["🚫 广告拦截"], type:"select", proxies:["REJECT","DIRECT"]});
