@@ -15,7 +15,7 @@ function main(config) {
     "🇷🇺 俄罗斯节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/RU.png",
     "🚀 全球节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Global.png",
     "📚 Muse-Ai": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Muse.png",
-    "🤖️ 人工智能": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/AI.png",
+    "🤖 Ai": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/AI.png",
     "💫 GPT": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/OpenAI.png",
     "✨ gemini": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Gemini.png",
     "🍎 苹果服务": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Apple.png",
@@ -41,7 +41,7 @@ function main(config) {
     "GitHub": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/GitHub.png"
   };
   // 策略组开关：false = 不生成该组，对应规则自动去掉
-  const ENABLE = {"📚 Muse-Ai":true,"🤖️ 人工智能":true,"💫 GPT":true,"✨ gemini":true,"🍎 苹果服务":true,"Ⓜ️ 微软服务":true,"🌀谷歌服务":true,"🎮 游戏平台":true,"🔥 Tiktok":true,"📲 Telegram":true,"📄 Twitter":true,"👤 Facebook":true,"🎻 Spotify":true,"📹 YouTube":true,"🍿 国外媒体":true,"🍔 国内媒体":true,"🇨🇳 国内直连":true,"🪙 Paypal":true,"低倍率节点":true,"高倍率节点":true,"家宽节点":true,"GitHub":true};
+  const ENABLE = {"📚 Muse-Ai":true,"🤖 Ai":true,"💫 GPT":true,"✨ gemini":true,"🍎 苹果服务":true,"Ⓜ️ 微软服务":true,"🌀谷歌服务":true,"🎮 游戏平台":true,"🔥 Tiktok":true,"📲 Telegram":true,"📄 Twitter":true,"👤 Facebook":true,"🎻 Spotify":true,"📹 YouTube":true,"🍿 国外媒体":true,"🍔 国内媒体":true,"🇨🇳 国内直连":true,"🪙 Paypal":true,"低倍率节点":true,"高倍率节点":true,"家宽节点":true,"GitHub":true};
   // 功能开关：改 true/false 生效
   const OPTIONS = {"隐藏地区组":false,"屏蔽国外QUIC":false,"过滤低倍率":false,"过滤高倍率":false,"覆写DNS_TUN":true};
   const proxies = (config.proxies || []).map(p => p.name).filter(Boolean);
@@ -72,10 +72,16 @@ function main(config) {
   groups.push({name:"智能选择", icon:ICONS["智能选择"], type:"smart", "include-all":true, "exclude-filter":"(?i)GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?://|www\.|t\.me|@|^\[[0-9a-f-]{36}\]", interval:600, lazy:true, tolerance:30, "exclude-type":"direct", "empty-fallback":"REJECT"});
   const commonRegions = ["🇺🇸 美国节点","🇯🇵 日本节点","🇭🇰 香港节点","🇸🇬 新加坡节点"];
   const svc = (name, def, custom) => { if (ENABLE[name] === false) return; groups.push({name, icon:ICONS[name], type:"select", "empty-fallback":"REJECT", proxies:custom || [def, ...commonRegions, "智能选择", "🚀 全球节点", "DIRECT"].filter((v,i,a)=>a.indexOf(v)===i)}); };
-  svc("📚 Muse-Ai", "🇯🇵 日本节点");
-  svc("🤖️ 人工智能", "🇺🇸 美国节点");
-  svc("💫 GPT", "🇺🇸 美国节点");
-  svc("✨ gemini", "🇺🇸 美国节点");
+  const aiManual = (name) => { if (ENABLE[name] === false) return;
+    const pats = [/美国|🇺🇸/, /日本|🇯🇵/, /香港|🇭🇰/, /新加坡|新国|🇸🇬/, /台湾|🇹🇼/, /韩国|🇰🇷/];
+    const bad = /GB|Traffic|Expire|Premium|频道|订阅|ISP|流量|到期|重置|回国|校园|客服|工单|返利|优惠|邀请|教程|电报|余额|过期|失联|公益|剩余|距离|下次|套餐|建议|卡顿|放丢失|官网|https?:\/\/|www\.|t\.me|@|^\[[0-9a-f-]{36}\]/i;
+    const list = [...new Set(pats.flatMap(re => proxies.filter(n => re.test(n) && !bad.test(n))))];
+    groups.push({name, icon:ICONS[name], type:"select", "empty-fallback":"REJECT", proxies:[...commonRegions, ...list]});
+  };
+  aiManual("📚 Muse-Ai");
+  svc("🤖 Ai", "🇺🇸 美国节点");
+  aiManual("💫 GPT");
+  aiManual("✨ gemini");
   svc("🍎 苹果服务", "DIRECT", ["DIRECT", "🇺🇸 美国节点", "🇭🇰 香港节点"]);
   svc("Ⓜ️ 微软服务", "🇺🇸 美国节点");
   svc("🌀谷歌服务", "🇺🇸 美国节点");
@@ -104,7 +110,7 @@ function main(config) {
   rateGroup("低倍率节点", /(?<![\d.])0(\.[0-5]|[*×x倍])|[*×x]0(?!\.)|低倍|实验性/i);
   rateGroup("高倍率节点", /[*×x](?:[2-9]\d*|[1-9]\d+)(?:\.\d+)?|(?<![\d.])(?:[2-9]\d*|[1-9]\d+)(?:\.\d+)?(?:倍|[*×x])/i);
   rateGroup("家宽节点", /家宽|住宅|原生\s*IP|家庭宽带|\bISP\b|\bRES\b|residential/i);
-  const groupOrder = ["智能选择","🚀 全球节点","📚 Muse-Ai","🤖️ 人工智能","💫 GPT","✨ gemini","🍎 苹果服务","Ⓜ️ 微软服务","🌀谷歌服务","🎮 游戏平台","📲 Telegram","🔥 Tiktok","📄 Twitter","👤 Facebook","🎻 Spotify","📹 YouTube","🪙 Paypal","GitHub","🍿 国外媒体","🍔 国内媒体","🇨🇳 国内直连","🚫 广告拦截","🚀 兜底分流",...regionNames,"低倍率节点","高倍率节点","家宽节点"];
+  const groupOrder = ["智能选择","🚀 全球节点","📚 Muse-Ai","🤖 Ai","💫 GPT","✨ gemini","🍎 苹果服务","Ⓜ️ 微软服务","🌀谷歌服务","🎮 游戏平台","📲 Telegram","🔥 Tiktok","📄 Twitter","👤 Facebook","🎻 Spotify","📹 YouTube","🪙 Paypal","GitHub","🍿 国外媒体","🍔 国内媒体","🇨🇳 国内直连","🚫 广告拦截","🚀 兜底分流",...regionNames,"低倍率节点","高倍率节点","家宽节点"];
   groups.sort((a,b)=>groupOrder.indexOf(a.name)-groupOrder.indexOf(b.name));
   config["proxy-groups"] = groups;
   config["rule-providers"] = {
@@ -243,8 +249,8 @@ function main(config) {
     "RULE-SET,📚 Muse-Ai,📚 Muse-Ai",
     "RULE-SET,✨ Gemini,✨ gemini",
     "RULE-SET,🤖 ChatGPT,💫 GPT",
-    "RULE-SET,腾讯AI,🤖️ 人工智能",
-    "RULE-SET,🤖 Ai智能-国外,🤖️ 人工智能",
+    "RULE-SET,腾讯AI,🤖 Ai",
+    "RULE-SET,🤖 Ai智能-国外,🤖 Ai",
     "RULE-SET,🍎 苹果商店,🍎 苹果服务",
     "RULE-SET,🍎 苹果邮箱,🍎 苹果服务",
     "RULE-SET,🍎 TestFlight,🍎 苹果服务",
