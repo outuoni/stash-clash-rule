@@ -1034,7 +1034,22 @@ rule-providers:
     path: ./ruleset/77.yaml
     url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/Proxy.rule
 proxies: []
-proxy-providers: {}
+# ===== 添加节点：在下面 url 处填你的订阅链接，可复制 sub2、sub3 加多个 =====
+proxy-providers:
+  sub1:
+    type: http
+    url: "在这里填订阅链接"
+    interval: 3600
+    path: ./providers/sub1.yaml
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 600
+  # sub2:
+  #   type: http
+  #   url: "第二个订阅链接"
+  #   interval: 3600
+  #   path: ./providers/sub2.yaml
 dns:
   enable: true
   ipv6: false
