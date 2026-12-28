@@ -1,6 +1,16 @@
 // FlClash 扩展脚本（concord-lite，自用版：自有规则+自有图标）
 // 用法：FlClash → 配置 → 订阅 → 扩展 → 脚本模式 → 订阅脚本，填远程链接或粘贴全文
 function main(config) {
+  // 策略组开关：false = 不生成该组，对应规则自动去掉
+  const ENABLE = {"📚 Muse":true,"🤖 Ai":true,"💫 ChatGPT":true,"✨ gemini":true,"🍎 苹果服务":false,"Ⓜ️ 微软服务":false,"🌀谷歌服务":true,"🎮 游戏平台":true,"🔥 Tiktok":true,"📲 Telegram":true,"📄 Twitter":true,"👤 Facebook":true,"🎻 Spotify":false,"📹 YouTube":true,"🍿 国外媒体":false,"🍔 国内媒体":false,"🇨🇳 国内直连":true,"🪙 Paypal":false,"低倍率节点":true,"高倍率节点":true,"家宽节点":true,"GitHub":true};
+  // 功能开关：改 true/false 生效
+  const OPTIONS = {"隐藏地区组":false,"屏蔽国外QUIC":false,"过滤低倍率":false,"过滤高倍率":false,"覆写DNS_TUN":true};
+  // 多订阅：把订阅链接填进 url，空的自动跳过；链接只留在本地脚本，不要推仓库
+  const SUBS = [
+    {name: "订阅1", url: ""},
+    {name: "订阅2", url: ""},
+    {name: "订阅3", url: ""},
+  ];
   const ICONS = {
     "🇺🇸 美国节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/US.png",
     "🇯🇵 日本节点": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/JP.png",
@@ -41,16 +51,6 @@ function main(config) {
     "智能选择": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Smart.png",
     "GitHub": "https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/GitHub.png"
   };
-  // 策略组开关：false = 不生成该组，对应规则自动去掉
-  const ENABLE = {"📚 Muse":true,"🤖 Ai":true,"💫 ChatGPT":true,"✨ gemini":true,"🍎 苹果服务":false,"Ⓜ️ 微软服务":false,"🌀谷歌服务":true,"🎮 游戏平台":true,"🔥 Tiktok":true,"📲 Telegram":true,"📄 Twitter":true,"👤 Facebook":true,"🎻 Spotify":false,"📹 YouTube":true,"🍿 国外媒体":false,"🍔 国内媒体":false,"🇨🇳 国内直连":true,"🪙 Paypal":false,"低倍率节点":true,"高倍率节点":true,"家宽节点":true,"GitHub":true};
-  // 功能开关：改 true/false 生效
-  const OPTIONS = {"隐藏地区组":false,"屏蔽国外QUIC":false,"过滤低倍率":false,"过滤高倍率":false,"覆写DNS_TUN":true};
-  // 多订阅：把订阅链接填进 url，空的自动跳过；链接只留在本地脚本，不要推仓库
-  const SUBS = [
-    {name: "订阅1", url: ""},
-    {name: "订阅2", url: ""},
-    {name: "订阅3", url: ""},
-  ];
   const providers = {...(config["proxy-providers"] || {})};
   for (const sub of SUBS) {
     if (!sub.url) continue;
