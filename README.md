@@ -23,8 +23,8 @@ rules:
 
 <table>
 <tr><th>序号</th><th>国内（859）</th><th>序号</th><th>国外（575）</th></tr>
-<tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/SecurityCamera.rule">安防摄像头</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partH/HonorOfKings.rule">王者荣耀国际服</a></td></tr>
-<tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/adrules.rule">adrules 广告拦截</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AdGuardSDNSFilter.rule">AdGuardSDNS 广告拦截</a></td></tr>
+<tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/SecurityCamera.rule">安防摄像头</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AdGuardSDNSFilter.rule">AdGuardSDNS 广告拦截</a></td></tr>
+<tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/adrules.rule">adrules 广告拦截</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partH/HonorOfKings.rule">王者荣耀国际服</a></td></tr>
 <tr><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/IPCheck.rule">IP检测</a></td><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AppStore.rule">App Store（AppStore）</a></td></tr>
 <tr><td>4</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/tencent-ai.rule">腾讯 AI</a></td><td>4</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AppleMail.rule">苹果邮箱（AppleMail）</a></td></tr>
 <tr><td>5</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/ai-cn.rule">人工智能-国内</a></td><td>5</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TestFlight.rule">TestFlight</a></td></tr>
