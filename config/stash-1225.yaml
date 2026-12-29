@@ -166,7 +166,7 @@ proxy-providers:
       url: http://cp.cloudflare.com/generate_204
       interval: 3600
   DLY:
-    url: https://cdn.laodayun1.com/s/2c55f7ff340bd1989a961fe15bccaec7
+    url: ""  # 订阅链接已去除，恢复时填入
     benchmark-url: http://cp.cloudflare.com/generate_204
 
 # ---------- 策略组 ----------
