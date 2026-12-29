@@ -22,7 +22,7 @@ rules:
 ## 规则索引
 
 <table>
-<tr><th>序号</th><th>国内（838）</th><th>序号</th><th>国外（574）</th></tr>
+<tr><th>序号</th><th>国内（837）</th><th>序号</th><th>国外（575）</th></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/SecurityCamera.rule">安防摄像头</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partH/HonorOfKings.rule">王者荣耀国际服</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/adrules.rule">adrules 广告拦截</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/adrules.rule">adrules 广告拦截</a></td></tr>
 <tr><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/IPCheck.rule">IP检测</a></td><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AdGuardSDNSFilter.rule">AdGuardSDNS 广告拦截</a></td></tr>
