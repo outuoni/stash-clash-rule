@@ -22,10 +22,10 @@ tiles:
 
 script-providers:
   radar-home:
-    url: https://fastly.jsdelivr.net/gh/outuoni/stash-clash-rule@main/tile/radar.js
+    url: https://fastly.jsdelivr.net/gh/outuoni/stash-rule@main/tile/radar.js
     interval: 86400
   radar-node:
-    url: https://fastly.jsdelivr.net/gh/outuoni/stash-clash-rule@main/tile/radar.js
+    url: https://fastly.jsdelivr.net/gh/outuoni/stash-rule@main/tile/radar.js
     interval: 86400
 
 rules:

@@ -481,367 +481,367 @@ rule-providers:
   adrules 广告拦截:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/adrules.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partA/adrules.rule
 
   AdGuardSDNS 广告拦截:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AdGuardSDNSFilter.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partA/AdGuardSDNSFilter.rule
 
   🍎 苹果商店:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AppStore.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partA/AppStore.rule
 
   🍎 苹果邮箱:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AppleMail.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partA/AppleMail.rule
 
   🍎 TestFlight:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TestFlight.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partT/TestFlight.rule
 
   🍎 苹果服务:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/Apple.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partA/Apple.rule
 
   🎮 游戏平台:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/PlayStation.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partP/PlayStation.rule
 
   Muse-Ai:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/MuseAI.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partM/MuseAI.rule
 
   🌀 Gemini:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/Gemini.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partG/Gemini.rule
 
   🤖 ChatGPT:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChatGPT.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partC/ChatGPT.rule
 
   腾讯AI:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/tencent-ai.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partT/tencent-ai.rule
 
   🤖 Ai智能-国内:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/ai-cn.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partA/ai-cn.rule
 
   🪙 Paypal:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/PayPal.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partP/PayPal.rule
 
   🤖 Ai智能-国外:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/ai-global.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partA/ai-global.rule
 
   Ⓜ️ 微软服务:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/Microsoft.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partM/Microsoft.rule
 
   📹 YouTube:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partY/YouTube.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partY/YouTube.rule
 
   🌀Google服务:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/Google.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partG/Google.rule
 
   📲Telegram:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/Telegram.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partT/Telegram.rule
 
   🔥 Tiktok:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TikTok.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partT/TikTok.rule
 
   📄 Twitter:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/Twitter.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partT/Twitter.rule
 
   🎻 Spotify:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/Spotify.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partS/Spotify.rule
 
   📸 Instagram:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/Instagram.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partI/Instagram.rule
 
   👤 Facebook:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partF/Facebook.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partF/Facebook.rule
 
   🎥 Netflix:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partN/Netflix.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partN/Netflix.rule
 
   🎬 Disney:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partD/Disney.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partD/Disney.rule
 
   📖 Reddit:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partR/Reddit.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partR/Reddit.rule
 
   🐦 Discord:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partD/Discord.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partD/Discord.rule
 
   🐬 Twitch:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/Twitch.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partT/Twitch.rule
 
   📚 Wikipedia:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partW/Wikipedia.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partW/Wikipedia.rule
 
   🇨🇳 国内媒体:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaMedia.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partC/ChinaMedia.rule
 
   中国移动:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaMobile.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partC/ChinaMobile.rule
 
   中国电信:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaTelecom.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partC/ChinaTelecom.rule
 
   中国联通:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaUnicom.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partC/ChinaUnicom.rule
 
   中国广电:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaBroadnet.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partC/ChinaBroadnet.rule
 
   百度:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/Baidu.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partB/Baidu.rule
 
   百度贴吧:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/BaiDuTieBa.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partB/BaiDuTieBa.rule
 
   微博:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partW/Weibo.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partW/Weibo.rule
 
   知乎:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partZ/Zhihu.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partZ/Zhihu.rule
 
   抖音:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partD/DouYin.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partD/DouYin.rule
 
   快手:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partK/KuaiShou.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partK/KuaiShou.rule
 
   小红书:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partX/XiaoHongShu.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partX/XiaoHongShu.rule
 
   夸克:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partQ/Quark.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partQ/Quark.rule
 
   迅雷:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partX/Xunlei.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partX/Xunlei.rule
 
   Soul:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/Soul.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partS/Soul.rule
 
   微信:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partW/WeChat.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partW/WeChat.rule
 
   QQ:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partQ/QQ.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partQ/QQ.rule
 
   QQ音乐:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partQ/QQMusic.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partQ/QQMusic.rule
 
   支付宝:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AliPay.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partA/AliPay.rule
 
   拼多多:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/Pinduoduo.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partP/Pinduoduo.rule
 
   京东:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partJ/JingDong.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partJ/JingDong.rule
 
   美团:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/MeiTuan.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partM/MeiTuan.rule
 
   转转:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partZ/ZhuanZhuan.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partZ/ZhuanZhuan.rule
 
   闲鱼:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partX/XianYu.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partX/XianYu.rule
 
   滴滴出行:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partD/DiDi.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partD/DiDi.rule
 
   菜鸟裹裹:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CaiNiao.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partC/CaiNiao.rule
 
   企查查:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partQ/QCC.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partQ/QCC.rule
 
   爱企查:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AiQiCha.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partA/AiQiCha.rule
 
   WPS:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partW/WPS.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partW/WPS.rule
 
   腾讯视频:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TencentVideo.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partT/TencentVideo.rule
 
   优酷:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partY/Youku.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partY/Youku.rule
 
   爱奇艺:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/iQIYI.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partI/iQIYI.rule
 
   哔哩哔哩:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/BiliBili.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partB/BiliBili.rule
 
   搜狐视频:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/SohuVideo.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partS/SohuVideo.rule
 
   网易云音乐:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partN/NetEaseMusic.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partN/NetEaseMusic.rule
 
   虾米音乐:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partX/XiamiMusic.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partX/XiamiMusic.rule
 
   咪咕:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/Migu.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partM/Migu.rule
 
   字节跳动:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/ByteDance.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partB/ByteDance.rule
 
   小米:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partX/XiaoMi.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partX/XiaoMi.rule
 
   🇨🇳 国内直连:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/China.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partC/China.rule
 
   💥 亚洲媒体:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AsianMedia.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partA/AsianMedia.rule
 
   💥 国外媒体:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/ProxyMedia.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partP/ProxyMedia.rule
 
   💥 全球媒体:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/GlobalMedia.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partG/GlobalMedia.rule
 
   💥 国外代理:
     behavior: classical
     interval: 86400
-    url: https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/Proxy.rule
+    url: https://raw.githubusercontent.com/outuoni/stash-rule/main/rule/split/partP/Proxy.rule
 
 rules:
   - RULE-SET,adrules 广告拦截,🚫 广告拦截
