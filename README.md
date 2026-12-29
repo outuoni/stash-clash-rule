@@ -1,7 +1,7 @@
 # Stash/Clash 代理规则
 
 Stash 与 Clash 通用的分流规则集（payload 格式，不带策略，引用时自选策略）。
-共 1453 个分类，左国内（878 个）、右国外（575 个），adrules 以国内为主、只列国内列（链接共 1453 条），索引为一整张四列表格、类别说明行写在表格内、左国内右国外，按文件名首字符分组存放于 `rule/split/partX/`。显示名按热门程度区分：热门的直接用中文名，冷门的用中文（原名）形式保留英文原名以便识别。
+共 1454 个分类，左国内（879 个）、右国外（575 个），adrules 以国内为主、只列国内列（链接共 1454 条），索引为一整张四列表格、类别说明行写在表格内、左国内右国外，按文件名首字符分组存放于 `rule/split/partX/`。显示名按热门程度区分：热门的直接用中文名，冷门的用中文（原名）形式保留英文原名以便识别。
 
 ## 使用方法
 
@@ -24,7 +24,7 @@ rules:
 以下为一整张四列表格（序号｜国内｜序号｜国外），类别说明行直接写在表格内，类别内序号顺位；引用时按需自选策略。
 
 <table>
-<tr><th>序号</th><th>国内（878）</th><th>序号</th><th>国外（575）</th></tr>
+<tr><th>序号</th><th>国内（879）</th><th>序号</th><th>国外（575）</th></tr>
 <tr><td colspan="4"><strong>去广告（国内11／国外5）</strong> 广告、追踪与隐私拦截类规则，引用时一般选 REJECT 拦截，adrules 与 AdGuardSDNSFilter 分列国内、国外首位。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/adrules.rule">adrules 广告拦截</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AdGuardSDNSFilter.rule">AdGuardSDNS 广告拦截</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/Getui.rule">个推</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partW/Wteam.rule">Wteam广告</a></td></tr>
@@ -802,7 +802,7 @@ rules:
 <tr><td>102</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/Marketing.rule">思杰马克丁软件（Marketing）</a></td><td></td><td></td></tr>
 <tr><td>103</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/BetterExplained.rule">BetterExplained数学编程</a></td><td></td><td></td></tr>
 <tr><td>104</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/Bootcss.rule">Bootstrap中文网（Bootcss）</a></td><td></td><td></td></tr>
-<tr><td colspan="4"><strong>系统工具（国内145／国外86）</strong> 云服务、CDN、证书、DNS 与系统级服务类规则。</td></tr>
+<tr><td colspan="4"><strong>系统工具（国内146／国外86）</strong> 云服务、CDN、证书、DNS 与系统级服务类规则。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/China.rule">国内直连</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TestFlight.rule">TestFlight</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/Cisco.rule">思科</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/Apple.rule">苹果服务</a></td></tr>
 <tr><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/Maocloud.rule">猫云</a></td><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/Microsoft.rule">微软服务</a></td></tr>
@@ -925,29 +925,30 @@ rules:
 <tr><td>120</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partN/NoIP.rule">No-IP 动态 DNS</a></td><td></td><td></td></tr>
 <tr><td>121</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/Tailscale.rule">Tailscale 组网</a></td><td></td><td></td></tr>
 <tr><td>122</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaIPs_No_IPv6.rule">中国IP段（无IPv6）</a></td><td></td><td></td></tr>
-<tr><td>123</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/part1/1Password.rule">1Password密码管理</a></td><td></td><td></td></tr>
-<tr><td>124</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/ASN-CN.rule">中国ASN（ASN-CN）</a></td><td></td><td></td></tr>
-<tr><td>125</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CasImages.rule">Casimages图片托管</a></td><td></td><td></td></tr>
-<tr><td>126</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/IPs-CN.rule">中国IP段（IPs-CN）</a></td><td></td><td></td></tr>
-<tr><td>127</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/Bitwarden.rule">Bitwarden 密码管理</a></td><td></td><td></td></tr>
-<tr><td>128</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/Cloudinary.rule">Cloudinary图片管理</a></td><td></td><td></td></tr>
-<tr><td>129</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CyberTrust.rule">CyberTrust证书认证</a></td><td></td><td></td></tr>
-<tr><td>130</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partU/UsersDrive.rule">UsersDrive文件托管</a></td><td></td><td></td></tr>
-<tr><td>131</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partD/Download.rule">下载服务（Download）</a></td><td></td><td></td></tr>
-<tr><td>132</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partL/LanZouYun.rule">蓝奏云（LanZouYun）</a></td><td></td><td></td></tr>
-<tr><td>133</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaDNS.rule">中国DNS（ChinaDNS）</a></td><td></td><td></td></tr>
-<tr><td>134</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/StaticFile.rule">Staticfile前端CDN</a></td><td></td><td></td></tr>
-<tr><td>135</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partV/V8.rule">V8 JavaScript引擎</a></td><td></td><td></td></tr>
-<tr><td>136</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TendCloud.rule">腾云数据（TendCloud）</a></td><td></td><td></td></tr>
-<tr><td>137</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaASN.rule">中国ASN（ChinaASN）</a></td><td></td><td></td></tr>
-<tr><td>138</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/STUN.rule">STUN / WebRTC 服务</a></td><td></td><td></td></tr>
-<tr><td>139</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partZ/ZhiYunZhong.rule">智云众（ZhiYunZhong）</a></td><td></td><td></td></tr>
-<tr><td>140</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/ArchiveToday.rule">Archive.today网页快照</a></td><td></td><td></td></tr>
-<tr><td>141</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaTest.rule">国内网络测试（ChinaTest）</a></td><td></td><td></td></tr>
-<tr><td>142</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partY/YunFanJiaSu.rule">云帆加速（YunFanJiaSu）</a></td><td></td><td></td></tr>
-<tr><td>143</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partW/WeiZhiYunDong.rule">微至云动（WeiZhiYunDong）</a></td><td></td><td></td></tr>
-<tr><td>144</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CloudConvert.rule">在线格式转换（CloudConvert）</a></td><td></td><td></td></tr>
-<tr><td>145</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partL/LetsEncrypt.rule">Let&#x27;s Encrypt SSL证书</a></td><td></td><td></td></tr>
+<tr><td>123</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaMax_No_IPv6.rule">中国IP段大合集（118801）</a></td><td></td><td></td></tr>
+<tr><td>124</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/part1/1Password.rule">1Password密码管理</a></td><td></td><td></td></tr>
+<tr><td>125</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/ASN-CN.rule">中国ASN（ASN-CN）</a></td><td></td><td></td></tr>
+<tr><td>126</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CasImages.rule">Casimages图片托管</a></td><td></td><td></td></tr>
+<tr><td>127</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/IPs-CN.rule">中国IP段（IPs-CN）</a></td><td></td><td></td></tr>
+<tr><td>128</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/Bitwarden.rule">Bitwarden 密码管理</a></td><td></td><td></td></tr>
+<tr><td>129</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/Cloudinary.rule">Cloudinary图片管理</a></td><td></td><td></td></tr>
+<tr><td>130</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CyberTrust.rule">CyberTrust证书认证</a></td><td></td><td></td></tr>
+<tr><td>131</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partU/UsersDrive.rule">UsersDrive文件托管</a></td><td></td><td></td></tr>
+<tr><td>132</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partD/Download.rule">下载服务（Download）</a></td><td></td><td></td></tr>
+<tr><td>133</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partL/LanZouYun.rule">蓝奏云（LanZouYun）</a></td><td></td><td></td></tr>
+<tr><td>134</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaDNS.rule">中国DNS（ChinaDNS）</a></td><td></td><td></td></tr>
+<tr><td>135</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/StaticFile.rule">Staticfile前端CDN</a></td><td></td><td></td></tr>
+<tr><td>136</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partV/V8.rule">V8 JavaScript引擎</a></td><td></td><td></td></tr>
+<tr><td>137</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TendCloud.rule">腾云数据（TendCloud）</a></td><td></td><td></td></tr>
+<tr><td>138</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaASN.rule">中国ASN（ChinaASN）</a></td><td></td><td></td></tr>
+<tr><td>139</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/STUN.rule">STUN / WebRTC 服务</a></td><td></td><td></td></tr>
+<tr><td>140</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partZ/ZhiYunZhong.rule">智云众（ZhiYunZhong）</a></td><td></td><td></td></tr>
+<tr><td>141</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/ArchiveToday.rule">Archive.today网页快照</a></td><td></td><td></td></tr>
+<tr><td>142</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaTest.rule">国内网络测试（ChinaTest）</a></td><td></td><td></td></tr>
+<tr><td>143</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partY/YunFanJiaSu.rule">云帆加速（YunFanJiaSu）</a></td><td></td><td></td></tr>
+<tr><td>144</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partW/WeiZhiYunDong.rule">微至云动（WeiZhiYunDong）</a></td><td></td><td></td></tr>
+<tr><td>145</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CloudConvert.rule">在线格式转换（CloudConvert）</a></td><td></td><td></td></tr>
+<tr><td>146</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partL/LetsEncrypt.rule">Let&#x27;s Encrypt SSL证书</a></td><td></td><td></td></tr>
 <tr><td colspan="4"><strong>医疗（国内8／国外4）</strong> 医疗健康、健身与保健类规则。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TaiKang.rule">泰康</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partE/Enfa.rule">美赞臣</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partD/DingXiangYuan.rule">丁香园</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partF/FitnessPlus.rule">苹果健身+</a></td></tr>
