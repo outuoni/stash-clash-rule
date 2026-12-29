@@ -1,0 +1,16 @@
+# 支付蚂蚁直连（AntPayDirect）
+# 说明：支付宝与蚂蚁集团支付服务域名，建议直连
+# 规则条数：12
+payload:
+  - DOMAIN-SUFFIX,alipay.com
+  - DOMAIN-SUFFIX,alipayobjects.com
+  - DOMAIN-SUFFIX,antfin.com
+  - DOMAIN-SUFFIX,antgroup.com
+  - DOMAIN-SUFFIX,mybank.cn
+  - DOMAIN-SUFFIX,zhbao.com
+  - DOMAIN-SUFFIX,yuebao.com
+  - DOMAIN-SUFFIX,zhimacredit.com
+  - DOMAIN-SUFFIX,jiebei.com
+  - DOMAIN-SUFFIX,huabei.com
+  - DOMAIN-SUFFIX,antfortune.com
+  - DOMAIN-SUFFIX,ele.me

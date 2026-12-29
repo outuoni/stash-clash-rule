@@ -1,0 +1,13 @@
+# 凤凰网（FengHuangWang）
+# 说明：凤凰网资讯服务域名，建议直连
+# 规则条数：9
+payload:
+  - DOMAIN-SUFFIX,fengcx.com
+  - DOMAIN-SUFFIX,fengedu.com
+  - DOMAIN-SUFFIX,fengzhibo.com.cn
+  - DOMAIN-SUFFIX,ifeng.com
+  - DOMAIN-SUFFIX,ifengimg.com
+  - DOMAIN-SUFFIX,ifengweekly.com
+  - DOMAIN-SUFFIX,phoenixcenter.cn
+  - DOMAIN-SUFFIX,phoenixtv.com
+  - DOMAIN-SUFFIX,phoenixtv.com.cn

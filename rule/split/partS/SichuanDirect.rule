@@ -1,3 +1,6 @@
+# 运营商分流（SichuanDirect）
+# 说明：国内移动、联通、电信、广电运营商服务域名，建议直连
+# 规则条数：25
 payload:
   - DOMAIN-SUFFIX,sichuan.com
   - DOMAIN-SUFFIX,sc.chinaz.com

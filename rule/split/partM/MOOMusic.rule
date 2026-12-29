@@ -1,0 +1,5 @@
+# MOOMusic音乐（MOOMusic）
+# 说明：MOOMusic音乐服务规则，建议直连
+# 规则条数：1
+payload:
+  - USER-AGENT,TencentMidasConnect*

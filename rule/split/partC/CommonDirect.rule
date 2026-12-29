@@ -1,0 +1,33 @@
+# 常用服务直连（CommonDirect）
+# 说明：常用服务、地图、云与智能家居域名，建议直连
+# 规则条数：29
+payload:
+  - DOMAIN-SUFFIX,gaode.com
+  - DOMAIN-SUFFIX,amap.com
+  - DOMAIN-SUFFIX,gps.amap.com
+  - DOMAIN-SUFFIX,qcloud.com
+  - DOMAIN-SUFFIX,tencent-cloud.net
+  - DOMAIN-SUFFIX,edu.cn
+  - DOMAIN-SUFFIX,tuyapi.com
+  - DOMAIN-SUFFIX,tuya.com
+  - DOMAIN-SUFFIX,tuyaus.com
+  - DOMAIN-SUFFIX,tuyacdn.com
+  - DOMAIN-SUFFIX,smartlife.com
+  - DOMAIN-SUFFIX,linkjoy.com
+  - DOMAIN-SUFFIX,miwifi.com
+  - DOMAIN-SUFFIX,xiaomi.com
+  - DOMAIN-SUFFIX,xiaomiyoupin.com
+  - DOMAIN-SUFFIX,tplinkwifi.net
+  - DOMAIN-SUFFIX,tplogin.cn
+  - DOMAIN-SUFFIX,hikvision.com
+  - DOMAIN-SUFFIX,hihome.com
+  - DOMAIN-SUFFIX,hikvision.com.cn
+  - DOMAIN-SUFFIX,cdn.163.com
+  - DOMAIN-SUFFIX,cdn.126.com
+  - DOMAIN-SUFFIX,cdn.baidu.com
+  - DOMAIN-SUFFIX,cdn.aliyun.com
+  - DOMAIN-SUFFIX,cdn.qcloud.com
+  - DOMAIN-SUFFIX,cdn.bcebos.com
+  - DOMAIN-SUFFIX,jsdelivr.net
+  - DOMAIN-SUFFIX,bing.com
+  - DOMAIN-SUFFIX,duckduckgo.com

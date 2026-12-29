@@ -1,7 +1,7 @@
 # Stash/Clash 代理规则
 
 Stash 与 Clash 通用的分流规则集（payload 格式，不带策略，引用时自选策略）。
-共 1411 个分类，按文件名首字符分组存放于 `rule/split/partX/`。
+共 1434 个分类，按文件名首字符分组存放于 `rule/split/partX/`。
 
 ## 使用方法
 
@@ -22,7 +22,7 @@ rules:
 ## 规则索引
 
 <table>
-<tr><th>序号</th><th>国内（837）</th><th>序号</th><th>国外（575）</th></tr>
+<tr><th>序号</th><th>国内（859）</th><th>序号</th><th>国外（576）</th></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/SecurityCamera.rule">安防摄像头</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partH/HonorOfKings.rule">王者荣耀国际服</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/adrules.rule">adrules 广告拦截</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/adrules.rule">adrules 广告拦截</a></td></tr>
 <tr><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/IPCheck.rule">IP检测</a></td><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AdGuardSDNSFilter.rule">AdGuardSDNS 广告拦截</a></td></tr>
@@ -598,7 +598,7 @@ rules:
 <tr><td>573</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TianTianKanKan.rule">天天看看</a></td><td>573</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partH/HKUST.rule">香港科技大学</a></td></tr>
 <tr><td>574</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TianWeiChengXin.rule">天威诚信</a></td><td>574</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partH/HongKongPost.rule">香港邮政证书</a></td></tr>
 <tr><td>575</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TrustAsia.rule">天威诚信证书</a></td><td>575</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partH/Hkgolden.rule">香港高登</a></td></tr>
-<tr><td>576</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TianYaForum.rule">天涯社区</a></td><td></td><td></td></tr>
+<tr><td>576</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TianYaForum.rule">天涯社区</a></td><td>576</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/BardAI.rule">Bard谷歌AI（BardAI）</a></td></tr>
 <tr><td>577</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TianCity.rule">天畅网络</a></td><td></td><td></td></tr>
 <tr><td>578</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CTYun.rule">天翼云</a></td><td></td><td></td></tr>
 <tr><td>579</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TheSun.rule">太阳报</a></td><td></td><td></td></tr>
@@ -860,4 +860,26 @@ rules:
 <tr><td>835</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partL/LuDaShi.rule">鲁大师</a></td><td></td><td></td></tr>
 <tr><td>836</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/McDonalds.rule">麦当劳</a></td><td></td><td></td></tr>
 <tr><td>837</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/MIT.rule">麻省理工</a></td><td></td><td></td></tr>
+<tr><td>838</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/ByteDanceDirect.rule">字节系全域直连（ByteDanceDirect）</a></td><td></td><td></td></tr>
+<tr><td>839</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/BankDirect.rule">金融银行直连（BankDirect）</a></td><td></td><td></td></tr>
+<tr><td>840</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AntPayDirect.rule">支付蚂蚁直连（AntPayDirect）</a></td><td></td><td></td></tr>
+<tr><td>841</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CreditDirect.rule">企业征信查询直连（CreditDirect）</a></td><td></td><td></td></tr>
+<tr><td>842</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TencentDirect.rule">腾讯生态直连（TencentDirect）</a></td><td></td><td></td></tr>
+<tr><td>843</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partN/NetEaseDirect.rule">网易系直连（NetEaseDirect）</a></td><td></td><td></td></tr>
+<tr><td>844</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/BaiduDirect.rule">百度系直连（BaiduDirect）</a></td><td></td><td></td></tr>
+<tr><td>845</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AlibabaDirect.rule">阿里生态直连（AlibabaDirect）</a></td><td></td><td></td></tr>
+<tr><td>846</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/SichuanDirect.rule">运营商分流（SichuanDirect）</a></td><td></td><td></td></tr>
+<tr><td>847</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/MusicDirect.rule">音乐与流媒体直连（MusicDirect）</a></td><td></td><td></td></tr>
+<tr><td>848</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CommonDirect.rule">常用服务直连（CommonDirect）</a></td><td></td><td></td></tr>
+<tr><td>849</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/PrivateIPDirect.rule">国内IP与内网地址段（PrivateIPDirect）</a></td><td></td><td></td></tr>
+<tr><td>850</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/BlockHttpDNS.rule">拦截HTTP DNS（BlockHttpDNS）</a></td><td></td><td></td></tr>
+<tr><td>851</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaASN.rule">中国ASN（ChinaASN）</a></td><td></td><td></td></tr>
+<tr><td>852</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaIPs_No_IPv6.rule">中国IP段（无IPv6）（ChinaIPs_No_IPv6）</a></td><td></td><td></td></tr>
+<tr><td>853</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partF/FengHuangWang.rule">凤凰网（FengHuangWang）</a></td><td></td><td></td></tr>
+<tr><td>854</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partH/HaiNanHangKong.rule">海南航空（HaiNanHangKong）</a></td><td></td><td></td></tr>
+<tr><td>855</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partH/Himalaya.rule">喜马拉雅（Himalaya）</a></td><td></td><td></td></tr>
+<tr><td>856</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partL/LanZouYun.rule">蓝奏云（LanZouYun）</a></td><td></td><td></td></tr>
+<tr><td>857</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/MOOMusic.rule">MOOMusic音乐（MOOMusic）</a></td><td></td><td></td></tr>
+<tr><td>858</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/Mojitianqi.rule">墨迹天气（Mojitianqi）</a></td><td></td><td></td></tr>
+<tr><td>859</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partZ/ZhongXingTongXun.rule">中兴通讯（ZhongXingTongXun）</a></td><td></td><td></td></tr>
 </table>

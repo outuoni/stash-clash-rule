@@ -1,0 +1,19 @@
+# 腾讯生态直连（TencentDirect）
+# 说明：微信、QQ等腾讯生态服务域名，建议直连
+# 规则条数：15
+payload:
+  - DOMAIN-SUFFIX,tencent.com
+  - DOMAIN-SUFFIX,qq.com
+  - DOMAIN-SUFFIX,weixin.com
+  - DOMAIN-SUFFIX,wechat.com
+  - DOMAIN-SUFFIX,wechatimg.com
+  - DOMAIN-SUFFIX,tenpay.com
+  - DOMAIN-SUFFIX,foxmail.com
+  - DOMAIN-SUFFIX,qqimg.com
+  - DOMAIN-SUFFIX,gtimg.com
+  - DOMAIN-SUFFIX,qlogo.cn
+  - DOMAIN-SUFFIX,qzone.cn
+  - DOMAIN-SUFFIX,appswe.tn
+  - DOMAIN-SUFFIX,weiyun.com
+  - DOMAIN-SUFFIX,vqq.com
+  - DOMAIN-SUFFIX,myapp.com

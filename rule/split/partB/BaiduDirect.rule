@@ -1,0 +1,18 @@
+# 百度系直连（BaiduDirect）
+# 说明：百度搜索、网盘等百度系服务域名，建议直连
+# 规则条数：14
+payload:
+  - DOMAIN-SUFFIX,baidu.com
+  - DOMAIN-SUFFIX,baidubcr.com
+  - DOMAIN-SUFFIX,baiducontent.com
+  - DOMAIN-SUFFIX,baidupcs.com
+  - DOMAIN-SUFFIX,bdimg.com
+  - DOMAIN-SUFFIX,bdstatic.com
+  - DOMAIN-SUFFIX,duoshuo.com
+  - DOMAIN-SUFFIX,hao123.com
+  - DOMAIN-SUFFIX,erbao.com
+  - DOMAIN-SUFFIX,xmcdn.com
+  - DOMAIN-SUFFIX,duapps.com
+  - DOMAIN-SUFFIX,duiba.com.cn
+  - DOMAIN-SUFFIX,duzhe.net
+  - DOMAIN-SUFFIX,haokan.com

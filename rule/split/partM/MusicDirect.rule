@@ -1,0 +1,13 @@
+# 音乐与流媒体直连（MusicDirect）
+# 说明：国内音乐与流媒体服务域名，建议直连
+# 规则条数：9
+payload:
+  - DOMAIN-SUFFIX,qmusic.cn
+  - DOMAIN-SUFFIX,qqmusic.com
+  - DOMAIN-SUFFIX,kgmusic.com
+  - DOMAIN-SUFFIX,kwmusic.com
+  - DOMAIN-SUFFIX,wav.tv
+  - DOMAIN-SUFFIX,music.migu.cn
+  - DOMAIN-SUFFIX,migu.cn
+  - DOMAIN-SUFFIX,flac.com
+  - DOMAIN-SUFFIX,sqtw.com

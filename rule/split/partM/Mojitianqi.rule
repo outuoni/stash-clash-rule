@@ -1,0 +1,11 @@
+# 墨迹天气（Mojitianqi）
+# 说明：墨迹天气服务域名，建议直连
+# 规则条数：7
+payload:
+  - DOMAIN-SUFFIX,airnut.com
+  - DOMAIN-SUFFIX,moji.com
+  - DOMAIN-SUFFIX,mojicb.com
+  - DOMAIN-SUFFIX,mojichina.com
+  - DOMAIN-SUFFIX,mojitest.com
+  - DOMAIN-SUFFIX,moweather.com
+  - DOMAIN-SUFFIX,xiaomo.cn

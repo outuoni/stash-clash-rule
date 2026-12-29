@@ -1,0 +1,10 @@
+# 海南航空（HaiNanHangKong）
+# 说明：海南航空服务域名，建议直连
+# 规则条数：6
+payload:
+  - DOMAIN-SUFFIX,10044.cn
+  - DOMAIN-SUFFIX,hainanairlines.com
+  - DOMAIN-SUFFIX,hnacargo.com
+  - DOMAIN-SUFFIX,hnair.com
+  - DOMAIN-SUFFIX,hnair.net
+  - DOMAIN-KEYWORD,hnagroup

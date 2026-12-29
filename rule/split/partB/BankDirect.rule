@@ -1,0 +1,15 @@
+# 金融银行直连（BankDirect）
+# 说明：国内银行与金融服务域名，建议直连
+# 规则条数：11
+payload:
+  - DOMAIN-SUFFIX,icbc.com.cn
+  - DOMAIN-SUFFIX,ceb.com
+  - DOMAIN-SUFFIX,boc.cn
+  - DOMAIN-SUFFIX,ccb.com
+  - DOMAIN-SUFFIX,bocom.com
+  - DOMAIN-SUFFIX,cmbchina.com
+  - DOMAIN-SUFFIX,cmbchina.com.cn
+  - DOMAIN-SUFFIX,spdb.com.cn
+  - DOMAIN-SUFFIX,cmcc.com
+  - DOMAIN-SUFFIX,pbccrc.org.cn
+  - DOMAIN-SUFFIX,pbcccrc.com

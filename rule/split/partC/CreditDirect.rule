@@ -1,0 +1,12 @@
+# 企业征信查询直连（CreditDirect）
+# 说明：企业征信与工商查询服务域名，建议直连
+# 规则条数：8
+payload:
+  - DOMAIN-SUFFIX,qichacha.com
+  - DOMAIN-SUFFIX,tianyancha.com
+  - DOMAIN-SUFFIX,qixin.com
+  - DOMAIN-SUFFIX,gongshang.gov.cn
+  - DOMAIN-SUFFIX,gsxt.gov.cn
+  - DOMAIN-SUFFIX,szcredit.org.cn
+  - DOMAIN-SUFFIX,pycredit.cn
+  - DOMAIN-SUFFIX,qichaxia.com
