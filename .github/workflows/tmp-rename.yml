@@ -1,0 +1,29 @@
+name: tmp-rename
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Replace and self-delete
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          exts={'.md','.yaml','.yml','.js','.stoverride','.rule'}
+          for p in pathlib.Path('.').rglob('*'):
+              if p.is_file() and p.suffix in exts and '.git' not in p.parts:
+                  try:
+                      t=p.read_text(encoding='utf-8')
+                  except Exception:
+                      continue
+                  if 'stash-clash-rule' in t:
+                      p.write_text(t.replace('stash-clash-rule','stash-rule'),encoding='utf-8')
+                      print(p)
+          PY
+          rm -f .github/workflows/tmp-rename.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "no changes"; else git commit -m "仓库改名为 stash-rule，内部链接同步更新" && git push; fi
