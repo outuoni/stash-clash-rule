@@ -1,7 +1,7 @@
 # Stash/Clash 代理规则
 
 Stash 与 Clash 通用的分流规则集（payload 格式，不带策略，引用时自选策略）。
-共 1434 个分类，左国内（859 个）、右国外（575 个），adrules 以国内为主、只列国内列（链接共 1434 条），索引按类别分段排列、每段左国内右国外，按文件名首字符分组存放于 `rule/split/partX/`。显示名按热门程度区分：热门的直接用中文名，冷门的用中文（原名）形式保留英文原名以便识别。
+共 1434 个分类，左国内（859 个）、右国外（575 个），adrules 以国内为主、只列国内列（链接共 1434 条），索引为一整张四列表格、类别说明行写在表格内、左国内右国外，按文件名首字符分组存放于 `rule/split/partX/`。显示名按热门程度区分：热门的直接用中文名，冷门的用中文（原名）形式保留英文原名以便识别。
 
 ## 使用方法
 
@@ -21,14 +21,11 @@ rules:
 
 ## 规则索引
 
-以下按类别分段，每段左列为国内、右列为国外，序号为段内顺位；引用时按需自选策略。
-
-## 去广告
-
-广告、追踪与隐私拦截类规则，引用时一般选 REJECT 拦截，adrules 与 AdGuardSDNSFilter 分列国内、国外首位。
+以下为一整张四列表格（序号｜国内｜序号｜国外），类别说明行直接写在表格内，类别内序号顺位；引用时按需自选策略。
 
 <table>
-<tr><th>序号</th><th>国内（10）</th><th>序号</th><th>国外（5）</th></tr>
+<tr><th>序号</th><th>国内（859）</th><th>序号</th><th>国外（575）</th></tr>
+<tr><td colspan="4"><strong>去广告（国内10／国外5）</strong> 广告、追踪与隐私拦截类规则，引用时一般选 REJECT 拦截，adrules 与 AdGuardSDNSFilter 分列国内、国外首位。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/adrules.rule">adrules 广告拦截</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AdGuardSDNSFilter.rule">AdGuardSDNS 广告拦截</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/Getui.rule">个推</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partW/Wteam.rule">Wteam广告</a></td></tr>
 <tr><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partD/Domob.rule">多盟</a></td><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AdColony.rule">AdColony广告</a></td></tr>
@@ -39,14 +36,7 @@ rules:
 <tr><td>8</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AdvertisingMiTV.rule">小米电视广告</a></td><td></td><td></td></tr>
 <tr><td>9</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/BlockHttpDNS.rule">拦截HTTP DNS</a></td><td></td><td></td></tr>
 <tr><td>10</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/ShangHaiJuXiao.rule">上海聚效（ShangHaiJuXiao）</a></td><td></td><td></td></tr>
-</table>
-
-## 社交
-
-即时通讯、社交平台、论坛与社区类规则。
-
-<table>
-<tr><th>序号</th><th>国内（37）</th><th>序号</th><th>国外（42）</th></tr>
+<tr><td colspan="4"><strong>社交（国内37／国外42）</strong> 即时通讯、社交平台、论坛与社区类规则。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/BaiDuTieBa.rule">百度贴吧</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/Telegram.rule">电报</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partW/Weibo.rule">微博</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/Twitter.rule">推特</a></td></tr>
 <tr><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partZ/Zhihu.rule">知乎</a></td><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/Instagram.rule">照片墙（Instagram）</a></td></tr>
@@ -89,14 +79,7 @@ rules:
 <tr><td></td><td></td><td>40</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/SlideShare.rule">幻灯片分享站（SlideShare）</a></td></tr>
 <tr><td></td><td></td><td>41</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ClubhouseIP.rule">语音社交IP段（ClubhouseIP）</a></td></tr>
 <tr><td></td><td></td><td>42</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/Stackexchange.rule">问答社区网络（Stackexchange）</a></td></tr>
-</table>
-
-## 游戏
-
-游戏平台、游戏厂商与具体游戏类规则。
-
-<table>
-<tr><th>序号</th><th>国内（78）</th><th>序号</th><th>国外（35）</th></tr>
+<tr><td colspan="4"><strong>游戏（国内78／国外35）</strong> 游戏平台、游戏厂商与具体游戏类规则。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/Game.rule">游戏</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partH/HonorOfKings.rule">王者荣耀国际服</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partU/UBI.rule">育碧</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/PlayStation.rule">PlayStation游戏平台</a></td></tr>
 <tr><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partU/Ubisoft.rule">育碧游戏</a></td><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partR/Riot.rule">拳头游戏</a></td></tr>
@@ -175,14 +158,7 @@ rules:
 <tr><td>76</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partY/Yokaverse.rule">姚记乐元素（Yokaverse）</a></td><td></td><td></td></tr>
 <tr><td>77</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/SteamUnlocked.rule">SteamUnlocked游戏资源</a></td><td></td><td></td></tr>
 <tr><td>78</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partW/WanKaHuanJu.rule">玩咖欢聚（WanKaHuanJu）</a></td><td></td><td></td></tr>
-</table>
-
-## 娱乐视频
-
-视频、直播、音乐、动漫与媒体流媒体类规则。
-
-<table>
-<tr><th>序号</th><th>国内（90）</th><th>序号</th><th>国外（113）</th></tr>
+<tr><td colspan="4"><strong>娱乐视频（国内90／国外113）</strong> 视频、直播、音乐、动漫与媒体流媒体类规则。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partD/DouYin.rule">抖音</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partY/YouTube.rule">油管</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partK/KuaiShou.rule">快手</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TikTok.rule">TikTok国际版</a></td></tr>
 <tr><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partQ/QQMusic.rule">QQ音乐</a></td><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/Spotify.rule">声田（Spotify）</a></td></tr>
@@ -296,14 +272,7 @@ rules:
 <tr><td></td><td></td><td>111</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AmazonPrimeVideo.rule">亚马逊Prime视频（AmazonPrimeVideo）</a></td></tr>
 <tr><td></td><td></td><td>112</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/myTVSUPER.rule">myTV SUPER电视（myTVSUPER）</a></td></tr>
 <tr><td></td><td></td><td>113</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CosplayTele.rule">Cosplay图片站（CosplayTele）</a></td></tr>
-</table>
-
-## 购物
-
-电商、零售、美食外卖与生活消费类规则。
-
-<table>
-<tr><th>序号</th><th>国内（61）</th><th>序号</th><th>国外（14）</th></tr>
+<tr><td colspan="4"><strong>购物（国内61／国外14）</strong> 电商、零售、美食外卖与生活消费类规则。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/Pinduoduo.rule">拼多多</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AppStore.rule">苹果应用商店</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partJ/JingDong.rule">京东</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partE/eBay.rule">易贝</a></td></tr>
 <tr><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/MeiTuan.rule">美团</a></td><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partN/Newegg.rule">新蛋</a></td></tr>
@@ -365,14 +334,7 @@ rules:
 <tr><td>59</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partF/Farfetch.rule">Farfetch奢侈品</a></td><td></td><td></td></tr>
 <tr><td>60</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/GooglePlay.rule">Google Play 商店</a></td><td></td><td></td></tr>
 <tr><td>61</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partK/KouDaiShiShang.rule">口袋时尚（KouDaiShiShang）</a></td><td></td><td></td></tr>
-</table>
-
-## 支付
-
-支付、汇款与赞助打赏类规则。
-
-<table>
-<tr><th>序号</th><th>国内（13）</th><th>序号</th><th>国外（4）</th></tr>
+<tr><td colspan="4"><strong>支付（国内13／国外4）</strong> 支付、汇款与赞助打赏类规则。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AliPay.rule">支付宝</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/PayPal.rule">贝宝</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/Afdian.rule">爱发电</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partV/VISA.rule">Visa</a></td></tr>
 <tr><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partU/UnionPay.rule">中国银联</a></td><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/BuyMeACoffee.rule">创作者打赏（BuyMeACoffee）</a></td></tr>
@@ -386,14 +348,7 @@ rules:
 <tr><td>11</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partL/Liberapay.rule">Liberapay赞助</a></td><td></td><td></td></tr>
 <tr><td>12</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/Stripe.rule">Stripe 支付服务</a></td><td></td><td></td></tr>
 <tr><td>13</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/Patreon.rule">Patreon创作者赞助</a></td><td></td><td></td></tr>
-</table>
-
-## 理财
-
-银行、证券、保险与加密货币金融类规则。
-
-<table>
-<tr><th>序号</th><th>国内（45）</th><th>序号</th><th>国外（5）</th></tr>
+<tr><td colspan="4"><strong>理财（国内45／国外5）</strong> 银行、证券、保险与加密货币金融类规则。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/PingAn.rule">平安</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partO/OKX.rule">OKX交易所</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/Bloomberg.rule">彭博</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partL/Lighter.rule">Lighter交易所</a></td></tr>
 <tr><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/SoftBank.rule">软银</a></td><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/Crypto.rule">加密货币（Crypto）</a></td></tr>
@@ -439,14 +394,7 @@ rules:
 <tr><td>43</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/Coinone.rule">Coinone交易所</a></td><td></td><td></td></tr>
 <tr><td>44</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/GateIO.rule">Gate.io交易所</a></td><td></td><td></td></tr>
 <tr><td>45</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partR/RaiffeisenBank.rule">Raiffeisen银行</a></td><td></td><td></td></tr>
-</table>
-
-## 出行
-
-出行、地图、旅游预订、汽车与快递物流类规则。
-
-<table>
-<tr><th>序号</th><th>国内（33）</th><th>序号</th><th>国外（6）</th></tr>
+<tr><td colspan="4"><strong>出行（国内33／国外6）</strong> 出行、地图、旅游预订、汽车与快递物流类规则。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partD/DiDi.rule">滴滴出行</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partU/Uber.rule">优步</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CaiNiao.rule">菜鸟裹裹</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/Airbnb.rule">爱彼迎</a></td></tr>
 <tr><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/Geely.rule">吉利</a></td><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partV/Volvo.rule">沃尔沃</a></td></tr>
@@ -480,28 +428,14 @@ rules:
 <tr><td>31</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/Bitauto.rule">易车（Bitauto）</a></td><td></td><td></td></tr>
 <tr><td>32</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partH/HainanAirlines.rule">海南航空（HainanAirlines）</a></td><td></td><td></td></tr>
 <tr><td>33</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partH/HaiNanHangKong.rule">海南航空（HaiNanHangKong）</a></td><td></td><td></td></tr>
-</table>
-
-## 相机
-
-相机、影像设备与图片美化类规则。
-
-<table>
-<tr><th>序号</th><th>国内（6）</th><th>序号</th><th>国外（1）</th></tr>
+<tr><td colspan="4"><strong>相机（国内6／国外1）</strong> 相机、影像设备与图片美化类规则。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/Canon.rule">佳能</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/Sony.rule">索尼</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partD/DJI.rule">大疆</a></td><td></td><td></td></tr>
 <tr><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/MeiTu.rule">美图</a></td><td></td><td></td></tr>
 <tr><td>4</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partL/LianMeng.rule">脸萌</a></td><td></td><td></td></tr>
 <tr><td>5</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/Camera360.rule">相机360</a></td><td></td><td></td></tr>
 <tr><td>6</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partW/Wallhaven.rule">Wallhaven壁纸</a></td><td></td><td></td></tr>
-</table>
-
-## AI
-
-人工智能模型、AI 应用与 AI 编程工具类规则。
-
-<table>
-<tr><th>序号</th><th>国内（24）</th><th>序号</th><th>国外（91）</th></tr>
+<tr><td colspan="4"><strong>AI（国内24／国外91）</strong> 人工智能模型、AI 应用与 AI 编程工具类规则。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/tencent-ai.rule">腾讯 AI</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/MuseAI.rule">Muse AI</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/Cursor.rule">Cursor AI 编程工具</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/Gemini.rule">Gemini</a></td></tr>
 <tr><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partD/DeepSeek.rule">DeepSeek</a></td><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChatGPT.rule">ChatGPT</a></td></tr>
@@ -593,14 +527,7 @@ rules:
 <tr><td></td><td></td><td>89</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/adobe-firefly.rule">Adobe AI图像生成（adobe-firefly）</a></td></tr>
 <tr><td></td><td></td><td>90</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/black-forest-labs.rule">AI图像模型公司（black-forest-labs）</a></td></tr>
 <tr><td></td><td></td><td>91</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/cloudflare-ai.rule">Cloudflare AI服务（cloudflare-ai）</a></td></tr>
-</table>
-
-## 新闻
-
-新闻媒体、通讯社与资讯门户类规则。
-
-<table>
-<tr><th>序号</th><th>国内（31）</th><th>序号</th><th>国外（30）</th></tr>
+<tr><td colspan="4"><strong>新闻（国内31／国外30）</strong> 新闻媒体、通讯社与资讯门户类规则。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TheGuardian.rule">卫报</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/BoXun.rule">博讯</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partR/RuanMei.rule">软媒</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partN/Nikkei.rule">日经</a></td></tr>
 <tr><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TMTPost.rule">钛媒体</a></td><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AFP.rule">法新社</a></td></tr>
@@ -632,14 +559,7 @@ rules:
 <tr><td>29</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partK/KeChuang.rule">科创（KeChuang）</a></td><td>29</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partW/Wantmedia.rule">旺旺中时（Wantmedia）</a></td></tr>
 <tr><td>30</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/GuiGuDongLi.rule">硅谷动力（GuiGuDongLi）</a></td><td>30</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/Manorama.rule">马拉雅拉姆新闻（Manorama）</a></td></tr>
 <tr><td>31</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/SuiShiChuanMei.rule">随视传媒（SuiShiChuanMei）</a></td><td></td><td></td></tr>
-</table>
-
-## 信息阅读
-
-百科、小说漫画、学术文献与阅读工具类规则。
-
-<table>
-<tr><th>序号</th><th>国内（23）</th><th>序号</th><th>国外（12）</th></tr>
+<tr><td colspan="4"><strong>信息阅读（国内23／国外12）</strong> 百科、小说漫画、学术文献与阅读工具类规则。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partD/Dedao.rule">得到</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partW/Wikipedia.rule">维基</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partZ/ZhangYue.rule">掌阅</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/GlobalScholar.rule">全球学术</a></td></tr>
 <tr><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/Guokr.rule">果壳</a></td><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TaylorFrancis.rule">泰勒弗朗西斯</a></td></tr>
@@ -663,14 +583,7 @@ rules:
 <tr><td>21</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/InoReader.rule">Inoreader阅读器</a></td><td></td><td></td></tr>
 <tr><td>22</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/ScienceDirect.rule">ScienceDirect 科学文献</a></td><td></td><td></td></tr>
 <tr><td>23</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AnnasArchive.rule">Anna&#x27;s Archive电子书检索</a></td><td></td><td></td></tr>
-</table>
-
-## 网站
-
-搜索、门户与综合网站类规则。
-
-<table>
-<tr><th>序号</th><th>国内（16）</th><th>序号</th><th>国外（19）</th></tr>
+<tr><td colspan="4"><strong>网站（国内16／国外19）</strong> 搜索、门户与综合网站类规则。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/Baidu.rule">百度</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/Google.rule">谷歌</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/Bing.rule">必应</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partY/Yahoo.rule">雅虎</a></td></tr>
 <tr><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/Sohu.rule">搜狐</a></td><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partF/Fox.rule">福克斯</a></td></tr>
@@ -690,14 +603,7 @@ rules:
 <tr><td></td><td></td><td>17</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partW/WikiDot.rule">维基托管平台（WikiDot）</a></td></tr>
 <tr><td></td><td></td><td>18</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TaiWanGood.rule">台湾好（TaiWanGood）</a></td></tr>
 <tr><td></td><td></td><td>19</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/sourcegraph.rule">代码搜索平台（sourcegraph）</a></td></tr>
-</table>
-
-## 安防
-
-安防摄像头与智能家居安防类规则，一般选直连。
-
-<table>
-<tr><th>序号</th><th>国内（9）</th><th>序号</th><th>国外（1）</th></tr>
+<tr><td colspan="4"><strong>安防（国内9／国外1）</strong> 安防摄像头与智能家居安防类规则，一般选直连。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/SecurityCamera.rule">安防摄像头</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/Secom.rule">西科姆（Secom）</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partH/Hikvision.rule">海康威视</a></td><td></td><td></td></tr>
 <tr><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partL/LvMiLianChuang.rule">绿米联创</a></td><td></td><td></td></tr>
@@ -707,14 +613,7 @@ rules:
 <tr><td>7</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/Blurams.rule">Blurams 智能安防</a></td><td></td><td></td></tr>
 <tr><td>8</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partK/KingSmith.rule">金史密斯（KingSmith）</a></td><td></td><td></td></tr>
 <tr><td>9</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/ShiNongZhiKe.rule">识农智能科技（ShiNongZhiKe）</a></td><td></td><td></td></tr>
-</table>
-
-## 运营商
-
-电信运营商与宽带服务类规则。
-
-<table>
-<tr><th>序号</th><th>国内（8）</th><th>序号</th><th>国外（8）</th></tr>
+<tr><td colspan="4"><strong>运营商（国内8／国外8）</strong> 电信运营商与宽带服务类规则。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaMobile.rule">中国移动</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/ATT.rule">AT&T</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaTelecom.rule">中国电信</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partH/HKBN.rule">香港宽频</a></td></tr>
 <tr><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/ChinaUnicom.rule">中国联通</a></td><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/ATTWatchTV.rule">AT&T电视</a></td></tr>
@@ -723,14 +622,7 @@ rules:
 <tr><td>6</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CHT.rule">中华电信</a></td><td>6</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partV/Verizon.rule">威瑞森（Verizon）</a></td></tr>
 <tr><td>7</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/PCCW.rule">电讯盈科</a></td><td>7</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/Telekom.rule">德国电信（Telekom）</a></td></tr>
 <tr><td>8</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/SichuanDirect.rule">运营商分流</a></td><td>8</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/Ctexcel.rule">中国电信国际（Ctexcel）</a></td></tr>
-</table>
-
-## 工作
-
-办公协作、招聘、教育学习类规则。
-
-<table>
-<tr><th>序号</th><th>国内（61）</th><th>序号</th><th>国外（28）</th></tr>
+<tr><td colspan="4"><strong>工作（国内61／国外28）</strong> 办公协作、招聘、教育学习类规则。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partQ/QCC.rule">企查查</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/IBM.rule">IBM</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AiQiCha.rule">爱企查</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partE/Evernote.rule">印象笔记</a></td></tr>
 <tr><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partW/WPS.rule">WPS办公</a></td><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partH/HKU.rule">香港大学</a></td></tr>
@@ -792,14 +684,7 @@ rules:
 <tr><td>59</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partF/FreeCodeCamp.rule">FreeCodeCamp编程学习</a></td><td></td><td></td></tr>
 <tr><td>60</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/Teambition.rule">项目协作平台（Teambition）</a></td><td></td><td></td></tr>
 <tr><td>61</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/SMTiaoJiaoShi.rule">教师平台（SMTiaoJiaoShi）</a></td><td></td><td></td></tr>
-</table>
-
-## 工具
-
-浏览器、下载、开发与日常实用工具类规则。
-
-<table>
-<tr><th>序号</th><th>国内（101）</th><th>序号</th><th>国外（58）</th></tr>
+<tr><td colspan="4"><strong>工具（国内101／国外58）</strong> 浏览器、下载、开发与日常实用工具类规则。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/IPCheck.rule">IP检测</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AppleMail.rule">苹果邮箱</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partQ/Quark.rule">夸克</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partR/RedHat.rule">红帽</a></td></tr>
 <tr><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partX/Xunlei.rule">迅雷</a></td><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/GoogleEarth.rule">谷歌地球</a></td></tr>
@@ -901,14 +786,7 @@ rules:
 <tr><td>99</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/Marketing.rule">思杰马克丁软件（Marketing）</a></td><td></td><td></td></tr>
 <tr><td>100</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/BetterExplained.rule">BetterExplained数学编程</a></td><td></td><td></td></tr>
 <tr><td>101</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/Bootcss.rule">Bootstrap中文网（Bootcss）</a></td><td></td><td></td></tr>
-</table>
-
-## 系统工具
-
-云服务、CDN、证书、DNS 与系统级服务类规则。
-
-<table>
-<tr><th>序号</th><th>国内（145）</th><th>序号</th><th>国外（86）</th></tr>
+<tr><td colspan="4"><strong>系统工具（国内145／国外86）</strong> 云服务、CDN、证书、DNS 与系统级服务类规则。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/China.rule">国内直连</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TestFlight.rule">TestFlight</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/Cisco.rule">思科</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/Apple.rule">苹果服务</a></td></tr>
 <tr><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/Maocloud.rule">猫云</a></td><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/Microsoft.rule">微软服务</a></td></tr>
@@ -1054,14 +932,7 @@ rules:
 <tr><td>143</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partW/WeiZhiYunDong.rule">微至云动（WeiZhiYunDong）</a></td><td></td><td></td></tr>
 <tr><td>144</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CloudConvert.rule">在线格式转换（CloudConvert）</a></td><td></td><td></td></tr>
 <tr><td>145</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partL/LetsEncrypt.rule">Let&#x27;s Encrypt SSL证书</a></td><td></td><td></td></tr>
-</table>
-
-## 医疗
-
-医疗健康、健身与保健类规则。
-
-<table>
-<tr><th>序号</th><th>国内（8）</th><th>序号</th><th>国外（4）</th></tr>
+<tr><td colspan="4"><strong>医疗（国内8／国外4）</strong> 医疗健康、健身与保健类规则。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TaiKang.rule">泰康</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partE/Enfa.rule">美赞臣</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partD/DingXiangYuan.rule">丁香园</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partF/FitnessPlus.rule">苹果健身+</a></td></tr>
 <tr><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partD/Durex.rule">杜蕾斯</a></td><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partM/MeadJohnson.rule">美赞臣营养</a></td></tr>
@@ -1070,14 +941,7 @@ rules:
 <tr><td>6</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partN/Nurofen.rule">Nurofen布洛芬</a></td><td></td><td></td></tr>
 <tr><td>7</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/Strepsils.rule">Strepsils润喉</a></td><td></td><td></td></tr>
 <tr><td>8</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/Technogym.rule">Technogym健身</a></td><td></td><td></td></tr>
-</table>
-
-## 其他
-
-硬件厂商、天气、房产及其他未归入以上类别的规则。
-
-<table>
-<tr><th>序号</th><th>国内（60）</th><th>序号</th><th>国外（13）</th></tr>
+<tr><td colspan="4"><strong>其他（国内60／国外13）</strong> 硬件厂商、天气、房产及其他未归入以上类别的规则。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/ByteDance.rule">字节跳动</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partL/LG.rule">LG</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partX/XiaoMi.rule">小米</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partN/Nvidia.rule">英伟达</a></td></tr>
 <tr><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/Anker.rule">安克</a></td><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/Intel.rule">英特尔</a></td></tr>
