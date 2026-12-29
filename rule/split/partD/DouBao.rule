@@ -1,0 +1,5 @@
+# 豆包
+# 豆包AI助手，导入时自选策略，一般选直连
+# 规则数 1
+payload:
+  - DOMAIN-SUFFIX,doubao.com

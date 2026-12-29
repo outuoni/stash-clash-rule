@@ -1,0 +1,6 @@
+# 汽水音乐
+# 汽水音乐，导入时自选策略，一般选直连
+# 规则数 2
+payload:
+  - DOMAIN-SUFFIX,qishui.com
+  - DOMAIN-SUFFIX,music.douyin.com

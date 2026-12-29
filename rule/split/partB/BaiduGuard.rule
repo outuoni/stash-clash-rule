@@ -1,0 +1,6 @@
+# 百度卫士
+# 百度手机卫士与百度安全中心，导入时自选策略，一般选直连
+# 规则数 2
+payload:
+  - DOMAIN-SUFFIX,weishi.baidu.com
+  - DOMAIN-SUFFIX,anquan.baidu.com

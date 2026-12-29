@@ -1,0 +1,6 @@
+# 去哪儿旅行
+# 去哪儿旅行，导入时自选策略，一般选直连
+# 规则数 2
+payload:
+  - DOMAIN-SUFFIX,qunar.com
+  - DOMAIN-SUFFIX,qunarzz.com

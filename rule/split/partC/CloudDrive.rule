@@ -1,0 +1,33 @@
+# 常用云盘
+# 中国移动云盘、中国联通云盘、中国电信天翼云盘与魔盘、123云盘、阿里云盘、夸克网盘、百度网盘合集，导入时自选策略，一般选直连
+# 规则数 22
+payload:
+  # 中国移动云盘
+  - DOMAIN-SUFFIX,yun.139.com
+  - DOMAIN-SUFFIX,caiyun.139.com
+  - DOMAIN-SUFFIX,cmecloud.cn
+  # 中国联通云盘
+  - DOMAIN-SUFFIX,pan.wo.cn
+  # 中国电信天翼云盘与魔盘
+  - DOMAIN-SUFFIX,cloud.189.cn
+  - DOMAIN-SUFFIX,mopan.sc.189.cn
+  # 123云盘
+  - DOMAIN-SUFFIX,123pan.com
+  - DOMAIN-SUFFIX,123pan.cn
+  - DOMAIN-SUFFIX,123684.com
+  - DOMAIN-SUFFIX,123865.com
+  - DOMAIN-SUFFIX,123952.com
+  - DOMAIN-SUFFIX,123912.com
+  # 阿里云盘
+  - DOMAIN-SUFFIX,alipan.com
+  - DOMAIN-SUFFIX,aliyundrive.cloud
+  - DOMAIN-SUFFIX,aliyundrive.com
+  - DOMAIN-SUFFIX,aliyundrive.net
+  - DOMAIN-SUFFIX,yunpan.aliyun.com
+  # 夸克网盘
+  - DOMAIN-SUFFIX,quark.cn
+  - DOMAIN-SUFFIX,myquark.cn
+  # 百度网盘
+  - DOMAIN-SUFFIX,pan.baidu.com
+  - DOMAIN-SUFFIX,yun.baidu.com
+  - DOMAIN-SUFFIX,pcs.baidu.com

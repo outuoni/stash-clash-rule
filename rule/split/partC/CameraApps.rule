@@ -1,0 +1,9 @@
+# 相机合集
+# 轻颜相机、美颜相机、无他相机、美妆相机、水印相机、醒图合集，导入时自选策略，一般选直连
+# 规则数 5
+payload:
+  - DOMAIN-SUFFIX,ulikecam.com
+  - DOMAIN-SUFFIX,wuta-cam.com
+  - DOMAIN-SUFFIX,wuta-camera.com
+  - DOMAIN-SUFFIX,meitu.com
+  - DOMAIN-SUFFIX,beautyplus.com

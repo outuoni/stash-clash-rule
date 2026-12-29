@@ -1,0 +1,6 @@
+# 途虎养车
+# 途虎养车，导入时自选策略，一般选直连
+# 规则数 2
+payload:
+  - DOMAIN-SUFFIX,tuhu.cn
+  - DOMAIN-SUFFIX,tuhu.com
