@@ -1,0 +1,6 @@
+# 农业银行
+# 中国农业银行与信用卡，Stash/Clash 规则集，引用时自选策略，一般选直连
+# 共 2 条：农业银行官网域名 abchina.com 与 abchina.com.cn
+payload:
+  - DOMAIN-SUFFIX,abchina.com
+  - DOMAIN-SUFFIX,abchina.com.cn

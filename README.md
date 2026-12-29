@@ -367,7 +367,7 @@ rules:
 <tr><td>12</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/BOCOM.rule">交通银行</a></td><td></td><td></td></tr>
 <tr><td>13</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CEB.rule">光大银行</a></td><td></td><td></td></tr>
 <tr><td>14</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partE/Everbright.rule">光大集团</a></td><td></td><td></td></tr>
-<tr><td>15</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/ABC.rule">农业银行</a></td><td></td><td></td></tr>
+<tr><td>15</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/ABChina.rule">农业银行</a></td><td></td><td></td></tr>
 <tr><td>16</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/Schwab.rule">嘉信理财</a></td><td></td><td></td></tr>
 <tr><td>17</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/Barrons.rule">巴伦周刊</a></td><td></td><td></td></tr>
 <tr><td>18</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CGB.rule">广发银行</a></td><td></td><td></td></tr>
