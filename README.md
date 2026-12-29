@@ -1,7 +1,7 @@
 # Stash/Clash 代理规则
 
 Stash 与 Clash 通用的分流规则集（payload 格式，不带策略，引用时自选策略）。
-共 1454 个分类，左国内（879 个）、右国外（575 个），adrules 以国内为主、只列国内列（链接共 1454 条），索引为一整张四列表格、类别说明行写在表格内、左国内右国外，按文件名首字符分组存放于 `rule/split/partX/`。显示名按热门程度区分：热门的直接用中文名，冷门的用中文（原名）形式保留英文原名以便识别。
+共 1453 个分类，左国内（878 个）、右国外（575 个），adrules 以国内为主、只列国内列（链接共 1453 条），索引为一整张四列表格、类别说明行写在表格内、左国内右国外，按文件名首字符分组存放于 `rule/split/partX/`。显示名按热门程度区分：热门的直接用中文名，冷门的用中文（原名）形式保留英文原名以便识别。
 
 ## 使用方法
 
@@ -24,7 +24,7 @@ rules:
 以下为一整张四列表格（序号｜国内｜序号｜国外），类别说明行直接写在表格内，类别内序号顺位；引用时按需自选策略。
 
 <table>
-<tr><th>序号</th><th>国内（879）</th><th>序号</th><th>国外（575）</th></tr>
+<tr><th>序号</th><th>国内（878）</th><th>序号</th><th>国外（575）</th></tr>
 <tr><td colspan="4"><strong>去广告（国内11／国外5）</strong> 广告、追踪与隐私拦截类规则，引用时一般选 REJECT 拦截，adrules 与 AdGuardSDNSFilter 分列国内、国外首位。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/adrules.rule">adrules 广告拦截</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/AdGuardSDNSFilter.rule">AdGuardSDNS 广告拦截</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/Getui.rule">个推</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partW/Wteam.rule">Wteam广告</a></td></tr>
@@ -352,7 +352,7 @@ rules:
 <tr><td>12</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partL/Liberapay.rule">Liberapay赞助</a></td><td></td><td></td></tr>
 <tr><td>13</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/Stripe.rule">Stripe 支付服务</a></td><td></td><td></td></tr>
 <tr><td>14</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/Patreon.rule">Patreon创作者赞助</a></td><td></td><td></td></tr>
-<tr><td colspan="4"><strong>理财（国内49／国外5）</strong> 银行、证券、保险与加密货币金融类规则。</td></tr>
+<tr><td colspan="4"><strong>理财（国内48／国外5）</strong> 银行、证券、保险与加密货币金融类规则。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partX/XingYeBank.rule">兴业银行</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partO/OKX.rule">OKX交易所</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partH/HuaXiaBank.rule">华夏银行</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partL/Lighter.rule">Lighter交易所</a></td></tr>
 <tr><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CiticBank.rule">中信银行</a></td><td>3</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/Crypto.rule">加密货币（Crypto）</a></td></tr>
@@ -368,40 +368,39 @@ rules:
 <tr><td>13</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CEB.rule">光大银行</a></td><td></td><td></td></tr>
 <tr><td>14</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partE/Everbright.rule">光大集团</a></td><td></td><td></td></tr>
 <tr><td>15</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/ABC.rule">农业银行</a></td><td></td><td></td></tr>
-<tr><td>16</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/ABChina.rule">农业银行（2）</a></td><td></td><td></td></tr>
-<tr><td>17</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/Schwab.rule">嘉信理财</a></td><td></td><td></td></tr>
-<tr><td>18</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/Barrons.rule">巴伦周刊</a></td><td></td><td></td></tr>
-<tr><td>19</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CGB.rule">广发银行</a></td><td></td><td></td></tr>
-<tr><td>20</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CCB.rule">建设银行</a></td><td></td><td></td></tr>
-<tr><td>21</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CMB.rule">招商银行</a></td><td></td><td></td></tr>
-<tr><td>22</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partH/HSBC.rule">汇丰银行</a></td><td></td><td></td></tr>
-<tr><td>23</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/StandardChartered.rule">渣打银行</a></td><td></td><td></td></tr>
-<tr><td>24</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/IBKR.rule">盈透证券</a></td><td></td><td></td></tr>
-<tr><td>25</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partE/Economist.rule">经济学人</a></td><td></td><td></td></tr>
-<tr><td>26</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TigerFintech.rule">老虎证券</a></td><td></td><td></td></tr>
-<tr><td>27</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CapitalOnline.rule">资本在线</a></td><td></td><td></td></tr>
-<tr><td>28</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partL/LongBridge.rule">长桥证券</a></td><td></td><td></td></tr>
-<tr><td>29</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partN/N26.rule">N26银行</a></td><td></td><td></td></tr>
-<tr><td>30</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partO/OTPBank.rule">OTP银行</a></td><td></td><td></td></tr>
-<tr><td>31</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/Binance.rule">币安交易所</a></td><td></td><td></td></tr>
-<tr><td>32</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partN/Nexo.rule">Nexo借贷</a></td><td></td><td></td></tr>
-<tr><td>33</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/ICBC.rule">中国工商银行</a></td><td></td><td></td></tr>
-<tr><td>34</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/BankDirect.rule">金融银行直连</a></td><td></td><td></td></tr>
-<tr><td>35</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/BitSquare.rule">Bisq交易所</a></td><td></td><td></td></tr>
-<tr><td>36</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/IFast.rule">iFAST金融</a></td><td></td><td></td></tr>
-<tr><td>37</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/Bybit.rule">Bybit交易所</a></td><td></td><td></td></tr>
-<tr><td>38</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partF/FIBank.rule">FIBank银行</a></td><td></td><td></td></tr>
-<tr><td>39</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partO/OneKey.rule">OneKey钱包</a></td><td></td><td></td></tr>
-<tr><td>40</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/PSBC.rule">中国邮政储蓄银行</a></td><td></td><td></td></tr>
-<tr><td>41</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CreditDirect.rule">企业征信查询直连</a></td><td></td><td></td></tr>
-<tr><td>42</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/part8/8btc.rule">巴比特（8btc）</a></td><td></td><td></td></tr>
-<tr><td>43</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partD/Deribit.rule">Deribit期权</a></td><td></td><td></td></tr>
-<tr><td>44</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partK/Kraken.rule">Kraken交易所</a></td><td></td><td></td></tr>
-<tr><td>45</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partK/KuCoin.rule">KuCoin交易所</a></td><td></td><td></td></tr>
-<tr><td>46</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/SafePal.rule">SafePal钱包</a></td><td></td><td></td></tr>
-<tr><td>47</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/Coinone.rule">Coinone交易所</a></td><td></td><td></td></tr>
-<tr><td>48</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/GateIO.rule">Gate.io交易所</a></td><td></td><td></td></tr>
-<tr><td>49</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partR/RaiffeisenBank.rule">Raiffeisen银行</a></td><td></td><td></td></tr>
+<tr><td>16</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/Schwab.rule">嘉信理财</a></td><td></td><td></td></tr>
+<tr><td>17</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/Barrons.rule">巴伦周刊</a></td><td></td><td></td></tr>
+<tr><td>18</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CGB.rule">广发银行</a></td><td></td><td></td></tr>
+<tr><td>19</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CCB.rule">建设银行</a></td><td></td><td></td></tr>
+<tr><td>20</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CMB.rule">招商银行</a></td><td></td><td></td></tr>
+<tr><td>21</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partH/HSBC.rule">汇丰银行</a></td><td></td><td></td></tr>
+<tr><td>22</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/StandardChartered.rule">渣打银行</a></td><td></td><td></td></tr>
+<tr><td>23</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/IBKR.rule">盈透证券</a></td><td></td><td></td></tr>
+<tr><td>24</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partE/Economist.rule">经济学人</a></td><td></td><td></td></tr>
+<tr><td>25</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partT/TigerFintech.rule">老虎证券</a></td><td></td><td></td></tr>
+<tr><td>26</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CapitalOnline.rule">资本在线</a></td><td></td><td></td></tr>
+<tr><td>27</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partL/LongBridge.rule">长桥证券</a></td><td></td><td></td></tr>
+<tr><td>28</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partN/N26.rule">N26银行</a></td><td></td><td></td></tr>
+<tr><td>29</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partO/OTPBank.rule">OTP银行</a></td><td></td><td></td></tr>
+<tr><td>30</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/Binance.rule">币安交易所</a></td><td></td><td></td></tr>
+<tr><td>31</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partN/Nexo.rule">Nexo借贷</a></td><td></td><td></td></tr>
+<tr><td>32</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/ICBC.rule">中国工商银行</a></td><td></td><td></td></tr>
+<tr><td>33</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/BankDirect.rule">金融银行直连</a></td><td></td><td></td></tr>
+<tr><td>34</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/BitSquare.rule">Bisq交易所</a></td><td></td><td></td></tr>
+<tr><td>35</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partI/IFast.rule">iFAST金融</a></td><td></td><td></td></tr>
+<tr><td>36</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/Bybit.rule">Bybit交易所</a></td><td></td><td></td></tr>
+<tr><td>37</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partF/FIBank.rule">FIBank银行</a></td><td></td><td></td></tr>
+<tr><td>38</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partO/OneKey.rule">OneKey钱包</a></td><td></td><td></td></tr>
+<tr><td>39</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partP/PSBC.rule">中国邮政储蓄银行</a></td><td></td><td></td></tr>
+<tr><td>40</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/CreditDirect.rule">企业征信查询直连</a></td><td></td><td></td></tr>
+<tr><td>41</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/part8/8btc.rule">巴比特（8btc）</a></td><td></td><td></td></tr>
+<tr><td>42</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partD/Deribit.rule">Deribit期权</a></td><td></td><td></td></tr>
+<tr><td>43</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partK/Kraken.rule">Kraken交易所</a></td><td></td><td></td></tr>
+<tr><td>44</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partK/KuCoin.rule">KuCoin交易所</a></td><td></td><td></td></tr>
+<tr><td>45</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partS/SafePal.rule">SafePal钱包</a></td><td></td><td></td></tr>
+<tr><td>46</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partC/Coinone.rule">Coinone交易所</a></td><td></td><td></td></tr>
+<tr><td>47</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partG/GateIO.rule">Gate.io交易所</a></td><td></td><td></td></tr>
+<tr><td>48</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partR/RaiffeisenBank.rule">Raiffeisen银行</a></td><td></td><td></td></tr>
 <tr><td colspan="4"><strong>出行（国内37／国外6）</strong> 出行、地图、旅游预订、汽车与快递物流类规则。</td></tr>
 <tr><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partH/HelloBike.rule">哈啰出行</a></td><td>1</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partU/Uber.rule">优步</a></td></tr>
 <tr><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partB/Beike.rule">贝壳找房</a></td><td>2</td><td><a href="https://raw.githubusercontent.com/outuoni/stash-clash-rule/main/rule/split/partA/Airbnb.rule">爱彼迎</a></td></tr>
