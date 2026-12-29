@@ -1,6 +1,6 @@
 # 人工智能-国外
 # Stash/Clash 规则集，引用时自选策略
-# 规则数 405
+# 规则数 403
 payload:
   - DOMAIN-SUFFIX,302.ai
   - DOMAIN-SUFFIX,firefly.adobe.com
@@ -253,10 +253,8 @@ payload:
   - DOMAIN-SUFFIX,atmeta.com
   - DOMAIN-SUFFIX,llama.com
   - DOMAIN-SUFFIX,llamameta.net
-  - DOMAIN-SUFFIX,meta.ai
   - DOMAIN-SUFFIX,metaaiusercontent.com
   - DOMAIN-SUFFIX,metaaivm.com
-  - DOMAIN-SUFFIX,muse.ai
   - DOMAIN-SUFFIX,vibes.ai
   - DOMAIN-SUFFIX,midjourney.com
   - DOMAIN-SUFFIX,mistral.ai
