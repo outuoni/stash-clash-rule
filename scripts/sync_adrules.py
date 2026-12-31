@@ -17,7 +17,7 @@ SOURCES = [
         50000,
     ),
     (
-        "https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/AdGuardSDNSFilter.lsr",
+        "https://r.xuanj.workers.dev/loon-rule/main/rule/AdGuardSDNSFilter.lsr",
         "rule/split/partA/AdGuardSDNSFilter.rule",
         "AdGuardSDNS 广告拦截",
         50000,
